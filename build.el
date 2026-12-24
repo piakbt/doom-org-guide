@@ -9,9 +9,13 @@
 (defun b-src-block (block _contents _info)
   (format "```%s\n%s```\n" (or (org-element-property :language block) "")
           (org-remove-indentation (org-element-property :value block))))
+;; The text of an example block may lack the final newline, which would glue the
+;; closing fence to the last line and break the page on GitHub.
+(defun b-example-block (block _contents _info)
+  (format "```\n%s\n```\n" (string-trim-right (car (org-export-unravel-code block)) "\n+")))
 (org-export-define-derived-backend 'guide-md 'md
   :translate-alist '((src-block . b-src-block)
-                     (example-block . (lambda (b _c i) (format "```\n%s```\n" (car (org-export-unravel-code b)))))))
+                     (example-block . b-example-block)))
 (defun b-export (backend file plist)
   (with-temp-buffer
     (insert-file-contents (expand-file-name "doom-org-guide.org" b-dir))

@@ -251,7 +251,8 @@ a space.  For example:
     some text
 *** Third level
     more text
-* Another first (top) level headline```
+* Another first (top) level headline
+```
 
 Note that a headline named after `org-footnote-section`, which
 defaults to `Footnotes`, is considered as special.  A subtree with
@@ -478,7 +479,8 @@ before two blank lines.  An example:
      + I really like Miranda Otto.
   Important actors in this film are:
   - Elijah Wood :: He plays Frodo
-  - Sean Astin :: He plays Sam, Frodo's friend.```
+  - Sean Astin :: He plays Sam, Frodo's friend.
+```
 
 The following commands act on items when point is in the first line of
 an item (the line with the bullet or number).
@@ -530,7 +532,8 @@ as the first non-whitespace character is considered part of a table.
 | Name  | Phone | Age |
 |-------+-------+-----|
 | Peter |  1234 |  17 |
-| Anna  |  4321 |  25 |```
+| Anna  |  4321 |  25 |
+```
 
 Tables are mostly edited in **Insert** state.  A table is re-aligned
 automatically each time you press <kbd class="i" title="Insert state">TAB</kbd><sup>i</sup> or <kbd class="i" title="Insert state">RET</kbd><sup>i</sup>
@@ -945,7 +948,8 @@ following text anywhere in the file.
 ```
 #+TODO: TODO(t) | DONE(d)
 #+TODO: REPORT(r) BUG(b) KNOWNCAUSE(k) | FIXED(f)
-#+TODO: | CANCELED(c)```
+#+TODO: | CANCELED(c)
+```
 
 After changing one of these lines, use <kbd>C-c C-c</kbd> with the
 cursor still in the line to make the changes known to Org mode.
@@ -1055,7 +1059,8 @@ when pressing <kbd>RET</kbd> on the cookie.  For example:
 *** TODO Peter
 *** DONE Sarah
 ** TODO Buy food
-** DONE Talk to neighbor```
+** DONE Talk to neighbor
+```
 
 
 <a id="checkboxes"></a>
@@ -1074,7 +1079,8 @@ Here is an example of a checkbox list.
   - [-] call people [1/2]
     - [ ] Peter
     - [X] Sarah
-  - [X] order food```
+  - [X] order food
+```
 
 Checkboxes work hierarchically, so if a checkbox item has children
 that are checkboxes, toggling one of the children checkboxes makes the
@@ -1117,7 +1123,8 @@ For example, in the list
 ```
 * Meeting with the French group      :work:
 ** Summary by Frank                  :boss:notes:
-*** TODO Prepare slides for him      :action:```
+*** TODO Prepare slides for him      :action:
+```
 
 the final heading has the tags `work`, `boss`, `notes`, and `action`
 even though the final heading is not explicitly marked with those
@@ -1232,7 +1239,8 @@ and the value after it:
     :Composer:  J.S. Bach
     :Publisher: Deutsche Grammophon
     :NDisks:    1
-    :END:```
+    :END:
+```
 
 You may define the allowed values for a particular property `Xyz` by
 setting a property `Xyz_ALL`.  This special property is *inherited*,
@@ -1247,7 +1255,8 @@ disks in a box like this:
   :PROPERTIES:
   :NDisks_ALL:  1 2 3 4
   :Publisher_ALL: "Deutsche Grammophon" Philips EMI
-  :END:```
+  :END:
+```
 
 If you want to set properties that can be inherited by any entry in
 a file, use a line like:
@@ -1305,7 +1314,8 @@ the agenda (see [The Weekly/Daily Agenda](#the-weekly-daily-agenda)).  We distin
       <2006-11-02 Thu 20:00-22:00>
     * My days off
       <2006-11-03 Fri>
-      <2006-11-06 Mon>```
+      <2006-11-06 Mon>
+    ```
 
 -   **Timestamp with repeater interval:** A timestamp may contain a *repeater interval*, indicating that it
     applies not only on the given date, but again and again after
@@ -1314,7 +1324,8 @@ the agenda (see [The Weekly/Daily Agenda](#the-weekly-daily-agenda)).  We distin
     
     ```
     * Pick up Sam at school
-      <2007-05-16 Wed 12:30 +1w>```
+      <2007-05-16 Wed 12:30 +1w>
+    ```
 
 -   **Diary-style expression entries:** For more complex date specifications, Org mode supports using the
     special expression diary entries implemented in the Emacs Calendar
@@ -1322,13 +1333,15 @@ the agenda (see [The Weekly/Daily Agenda](#the-weekly-daily-agenda)).  We distin
     
     ```
     * 22:00-23:00 The nerd meeting on every 2nd Thursday of the month
-      <%%(diary-float t 4 2)>```
+      <%%(diary-float t 4 2)>
+    ```
 
 -   **Time range:** Time range is a timestamp having two time units connected by `-`
     
     ```
     * Discussion on climate change
-      <2006-11-02 Thu 10:00-12:00>```
+      <2006-11-02 Thu 10:00-12:00>
+    ```
 
 -   **Time/Date range:** Two timestamps connected by `--` denote a range.  In the agenda, the
     headline is shown on the first and last day of the range, and on any
@@ -1340,7 +1353,8 @@ the agenda (see [The Weekly/Daily Agenda](#the-weekly-daily-agenda)).  We distin
     ** Meeting in Amsterdam
        <2004-08-23 Mon>--<2004-08-26 Thu>
     ** This weeks committee meetings
-       <2004-08-23 Mon 10:00-11:00>--<2004-08-26 Thu 10:00-11:00>```
+       <2004-08-23 Mon 10:00-11:00>--<2004-08-26 Thu 10:00-11:00>
+    ```
 
 -   **Inactive timestamp:** Just like a plain timestamp, but with square brackets instead of
     angular ones.  These timestamps are inactive in the sense that they
@@ -1348,7 +1362,8 @@ the agenda (see [The Weekly/Daily Agenda](#the-weekly-daily-agenda)).  We distin
     
     ```
     * Gillian comes late for the fifth time
-      [2006-11-01 Wed]```
+      [2006-11-01 Wed]
+    ```
 
 
 <a id="creating-timestamps"></a>
@@ -1452,7 +1467,8 @@ planning:
     ```
     *** TODO write article about the Earth for the Guide
         DEADLINE: <2004-02-29 Sun>
-        The editor in charge is [[bbdb:Ford Prefect]]```
+        The editor in charge is [[bbdb:Ford Prefect]]
+    ```
 
 -   **<kbd>SPC m d s</kbd> (`org-schedule`):** Insert `SCHEDULED` keyword along with a stamp, in the line following
     the headline.
@@ -1467,7 +1483,8 @@ planning:
     
     ```
     *** TODO Call Trillian for a date on New Years Eve.
-        SCHEDULED: <2004-12-25 Sat>```
+        SCHEDULED: <2004-12-25 Sat>
+    ```
 
 Some tasks need to be repeated again and again.  Org mode helps to
 organize such tasks using a so-called repeater in a `DEADLINE`,
@@ -1475,7 +1492,8 @@ organize such tasks using a so-called repeater in a `DEADLINE`,
 
 ```
 ** TODO Pay the rent
-   DEADLINE: <2005-10-01 Sat +1m>```
+   DEADLINE: <2005-10-01 Sat +1m>
+```
 
 the `+1m` is a repeater; the intended interpretation is that the task
 has a deadline on `<2005-10-01>` and repeats itself every (one) month
@@ -1835,7 +1853,8 @@ diary expression entries directly in Org files:
   :CATEGORY: Ann
   :END:
 %%(org-anniversary 1956  5 14) Arthur Dent is %d years old
-%%(org-anniversary 1869 10  2) Mahatma Gandhi would be %d years old```
+%%(org-anniversary 1869 10  2) Mahatma Gandhi would be %d years old
+```
 
 Org can interact with Emacs appointments notification facility.  To
 add the appointments of your agenda files, use the command
@@ -2108,7 +2127,8 @@ can also be used to format poetry.
  Snow covers Emacs
 
     ---AlexSchroeder
-#+END_VERSE```
+#+END_VERSE
+```
 
 When quoting a passage from another document, it is customary to
 format this as a paragraph that is indented on both the left and the
@@ -2118,7 +2138,8 @@ right margin.  You can include quotations in Org documents like this:
 #+BEGIN_QUOTE
 Everything should be made as simple as possible,
 but not any simpler ---Albert Einstein
-#+END_QUOTE```
+#+END_QUOTE
+```
 
 If you would like to center some text, do it like this:
 
@@ -2126,7 +2147,8 @@ If you would like to center some text, do it like this:
 #+BEGIN_CENTER
 Everything should be made as simple as possible, \\
 but not any simpler
-#+END_CENTER```
+#+END_CENTER
+```
 
 
 <a id="emphasis-and-monospace"></a>
@@ -2157,7 +2179,8 @@ x=\sqrt{b}                              % even tables, figures
 \end{equation}                          % etc
 
 If $a^2=b$ and \( b=2 \), then the solution must be
-either $$ a=+\sqrt{2} $$ or \[ a=-\sqrt{2} \].```
+either $$ a=+\sqrt{2} $$ or \[ a=-\sqrt{2} \].
+```
 
 
 <a id="literal-examples"></a>
@@ -2171,7 +2194,8 @@ suited for source code and similar examples.
 ```
 #+BEGIN_EXAMPLE
   Some example from a text file.
-#+END_EXAMPLE```
+#+END_EXAMPLE
+```
 
 For simplicity when using small examples, you can also start the
 example lines with a colon followed by a space.  There may also be
@@ -2179,7 +2203,8 @@ additional whitespace before the colon:
 
 ```
 Here is an example
-   : Some example from a text file.```
+   : Some example from a text file.
+```
 
 If the example is source code from a programming language, or any
 other text that can be marked up by Font Lock in Emacs, you can ask
@@ -2190,7 +2215,8 @@ for the example to look like the fontified Emacs buffer.
   (defun org-xor (a b)
     "Exclusive or."
     (if a (not b) b))
- #+END_SRC```
+ #+END_SRC
+```
 
 To edit the example in a special buffer supporting this language, use
 <kbd>SPC m '</kbd> (`org-edit-special`).  Leave the editing buffer with
@@ -2214,7 +2240,8 @@ keywords as follows:
 ```
 #+CAPTION: This is the caption for the next figure link (or table)
 #+NAME:   fig:SED-HR4049
-[[./img/a.jpg]]```
+[[./img/a.jpg]]
+```
 
 To show or hide the image itself in the buffer, use <kbd>z i</kbd>
 (`org-toggle-inline-images`), or <kbd>RET</kbd> on a single link.
@@ -2232,7 +2259,8 @@ text.  For example:
 ```
 The Org website[fn:1] now looks a lot better than it used to.
 ...
-[fn:1] The link is: https://orgmode.org```
+[fn:1] The link is: https://orgmode.org
+```
 
 The following commands handle footnotes:
 
@@ -2338,7 +2366,8 @@ keyword:
 
 ```
 #+OPTIONS: toc:2          (only include two levels in TOC)
-#+OPTIONS: toc:nil        (no default TOC at all)```
+#+OPTIONS: toc:nil        (no default TOC at all)
+```
 
 Org normally inserts the table of contents directly before the first
 headline of the file.
@@ -2419,7 +2448,8 @@ For larger raw HTML code blocks, use these HTML export code blocks:
 
 #+BEGIN_EXPORT html
   All lines between these markers are exported literally
-#+END_EXPORT```
+#+END_EXPORT
+```
 
 
 <a id="latex-export"></a>
@@ -2462,7 +2492,8 @@ exports any code between begin and end markers:
 ```
 #+BEGIN_EXPORT latex
   any arbitrary LaTeX code
-#+END_EXPORT```
+#+END_EXPORT
+```
 
 
 <a id="icalendar-export"></a>
@@ -2543,7 +2574,8 @@ A source code block conforms to this structure:
 #+NAME: <name>
 #+BEGIN_SRC <language> <switches> <header arguments>
   <body>
-#+END_SRC```
+#+END_SRC
+```
 
 where:
 
@@ -2590,7 +2622,8 @@ priority.
     #+BEGIN_SRC haskell :results silent :exports code :var n=0
       fac 0 = 1
       fac n = n * fac (n-1)
-    #+END_SRC```
+    #+END_SRC
+    ```
     
     Code block header arguments can span multiple lines using `HEADER`
     keyword on each line.
@@ -2624,7 +2657,8 @@ results.
 #+END_SRC
 
 #+RESULTS:
-: 10```
+: 10
+```
 
 The following syntax is used to pass arguments to code blocks using
 the `var` header argument.
@@ -2730,7 +2764,8 @@ uses only one star and indents text to line with the heading:
     some text                    |          some text
 *** Third level                  |        * Third level
     more text                    |          more text
-* Another top level headline     |    * Another top level headline```
+* Another top level headline     |    * Another top level headline
+```
 
 **Doom enables this view by default.**  It is only a matter of display: the
 file on disk still contains all the stars and no indentation.  You can
@@ -2792,7 +2827,8 @@ looks like this:
 :PROPERTIES:
 :ID:       3c86a29e-a670-4839-88a0-9bf85f554469
 :END:
-#+title: Spaced repetition```
+#+title: Spaced repetition
+```
 
 -   **<kbd>SPC n r f</kbd> (`org-roam-node-find`):** Find a node by title, or create it.  Type a title that does not exist
     yet and press <kbd>RET</kbd>: a capture buffer opens for the new note.
