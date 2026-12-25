@@ -45,7 +45,7 @@ developers, the Free Software Foundation, or the Doom Emacs project.
   of this repository.  Adapted by Claude Opus 5.6 (Anthropic).  Keys,
   defaults and setup instructions were replaced with those of Doom Emacs;
   the sections "How to read the keys" and "Text objects" and the chapters
-  "Org-roam", "From stock keys to Doom keys" and "Known problems" were
+  "Cheat Sheet", "Org-roam", "From stock keys to Doom keys" and "Known problems" were
   added.  Based on commit =a58ac34= of the Org repository.
 - 2004--2026 :: /Org Mode Compact Guide/, by the Org Mode Developers,
   published by the Free Software Foundation, Inc.  Available at
@@ -172,6 +172,97 @@ adaptation, report them to the repository you got it from, not to the
 Org developers.  For problems with Org itself, first try to reproduce
 them without Doom, then see the [[https://orgmode.org/manual/Feedback.html][main manual]].
 
+* Cheat Sheet
+:PROPERTIES:
+:DESCRIPTION: The keys for every day, on one page.
+:END:
+
+The keys worth learning first.  They are meant for Normal state; the title of
+each table leads to the chapter that explains them.  If you forget the rest,
+{{{kbd(SPC m)}}} in an Org file and {{{kbd(SPC n)}}} anywhere open menus that list it.
+
+*[[*Capture, Refile, Archive][Write things down and find them]]*
+
+| What | Keys |
+|------+------|
+| Write down a task or a note, from anywhere | {{{kbd(SPC X)}}} |
+| Finish it / throw it away | {{{kbd(C-c C-c)}}} / {{{kbd(C-c C-k)}}} |
+| Open a file from your notes folder | {{{kbd(SPC n f)}}} |
+| Search the text of all notes | {{{kbd(SPC n s)}}} |
+| Move an entry to another heading or file | {{{kbd(SPC m r r)}}} |
+| Archive a finished tree | {{{kbd(SPC m A)}}} |
+
+*[[#motion][Move and fold]]*
+
+| What | Keys |
+|------+------|
+| Fold or unfold a heading | {{{kbd(TAB)}}} |
+| Fold or unfold the whole file | {{{kbd(S-TAB)}}} |
+| Next / previous heading of the same level | {{{kbd(] h)}}} / {{{kbd([ h)}}} |
+| Up to the parent heading | {{{kbd(z u)}}} |
+| Go to a heading in this file / in all agenda files | {{{kbd(SPC m .)}}} / {{{kbd(SPC m /)}}} |
+| Back to where you were | {{{kbd(C-o)}}} |
+
+*[[*Structure Editing][Headings and lists]]*
+
+| What | Keys |
+|------+------|
+| New heading or item below / above | {{{kbd(C-RET)}}} / {{{kbd(C-S-RET)}}} |
+| Raise or lower the level of a heading | {{{kbd(M-h)}}} / {{{kbd(M-l)}}} |
+| The same with everything below it | {{{kbd(M-H)}}} / {{{kbd(M-L)}}} |
+| Move a tree, item or table row up / down | {{{kbd(M-k)}}} / {{{kbd(M-j)}}} |
+| Show only this tree / everything again | {{{kbd(SPC m s n)}}} / {{{kbd(SPC m s N)}}} |
+
+*[[*TODO Items][Tasks]]*
+
+| What | Keys |
+|------+------|
+| Set the state of a task | {{{kbd(SPC m t)}}} |
+| Priority | {{{kbd(SPC m p p)}}} |
+| Tags | {{{kbd(SPC m q)}}} |
+| Tick a checkbox; do the obvious thing at the cursor | {{{kbd(SPC m x)}}} / {{{kbd(RET)}}} |
+
+*[[*Dates and Times][Dates and time]]*
+
+| What | Keys |
+|------+------|
+| Plan for a day / set a deadline | {{{kbd(SPC m d s)}}} / {{{kbd(SPC m d d)}}} |
+| Insert a date / a date the agenda ignores | {{{kbd(SPC m d t)}}} / {{{kbd(SPC m d T)}}} |
+| Start / stop the clock on a task | {{{kbd(SPC m c i)}}} / {{{kbd(SPC m c o)}}} |
+| Go to the task that is being timed | {{{kbd(SPC n o)}}} |
+
+*[[*Hyperlinks][Links, tables, code]]*
+
+| What | Keys |
+|------+------|
+| Remember a link to this place / insert a link | {{{kbd(SPC n l)}}} / {{{kbd(SPC m l l)}}} |
+| Follow a link, run a code block | {{{kbd(RET)}}} |
+| Edit a code block in its own buffer | {{{kbd(SPC m ')}}} |
+| Insert a table / tidy it up | {{{kbd(SPC m b c)}}} / {{{kbd(SPC m b a)}}} |
+| Insert a row / a column | {{{kbd(SPC m b i r)}}} / {{{kbd(SPC m b i c)}}} |
+| Export to HTML, PDF and others | {{{kbd(SPC m e)}}} |
+
+*[[*Agenda Views][The agenda]]*
+
+| What | Keys |
+|------+------|
+| Open the agenda menu, from anywhere | {{{kbd(SPC n a)}}} |
+| Open the task under the cursor | {{{kbd(RET)}}} |
+| Set its state | {{{kbd(t)}}} |
+| One day later / earlier | {{{kbd(L)}}} / {{{kbd(H)}}} |
+| Next / previous week or day | {{{kbd(])}}} / {{{kbd([)}}} |
+| Go to today | {{{kbd(.)}}} |
+| Refresh / leave | {{{kbd(g r)}}} / {{{kbd(q)}}} |
+
+*[[*Org-roam][Org-roam]]*
+
+| What | Keys |
+|------+------|
+| Find a note or create it | {{{kbd(SPC n r f)}}} |
+| Insert a link to a note | {{{kbd(SPC n r i)}}} |
+| Show what links here | {{{kbd(SPC n r r)}}} |
+| Today's note | {{{kbd(SPC n r d t)}}} |
+
 * Document Structure
 :PROPERTIES:
 :DESCRIPTION: A tree works like your brain.
@@ -289,6 +380,15 @@ The following commands jump to other headlines in the buffer.
 - {{{kbd(SPC m /)}}} (~consult-org-agenda~) :: Jump to any heading in your
   agenda files.
 
+More places to jump to are under {{{kbd(SPC m g)}}}.  {{{kbd(SPC m g g)}}} and
+{{{kbd(SPC m g G)}}} do the same as the two keys above.
+
+- {{{kbd(SPC m g c)}}} (~org-clock-goto~) :: The task that is being timed.
+- {{{kbd(SPC m g x)}}} (~org-capture-goto-last-stored~) :: The entry you captured
+  last.
+- {{{kbd(SPC m g r)}}} (~org-refile-goto-last-stored~) :: The entry you refiled
+  last.
+
 A second family moves by /element/ (paragraph, list, table, heading):
 
 - {{{kbd(g j)}}} (~org-forward-element~), {{{kbd(g k)}}} (~org-backward-element~) ::
@@ -355,6 +455,11 @@ A second family moves by /element/ (paragraph, list, table, heading):
 - {{{kbd(SPC m s n)}}} (~org-narrow-to-subtree~), {{{kbd(SPC m s N)}}} (~widen~) ::
 
   Narrow buffer to current subtree and widen it again.
+
+- {{{kbd(SPC m s b)}}} (~org-tree-to-indirect-buffer~) ::
+
+  Open the current subtree in a buffer of its own.  It is the same text: changes
+  appear in both places.  Close it with {{{kbd(SPC b k)}}} to return to the file.
 
 - {{{kbd(SPC m h)}}} (~org-toggle-heading~) ::
 
@@ -627,7 +732,7 @@ the next field.
 
   Insert a new row below or above and start typing in it.
 
-- {{{kbd(SPC m b -)}}} (~org-table-insert-hline~) ::
+- {{{kbd(SPC m b -)}}}, {{{kbd(SPC m b i h)}}} (~org-table-insert-hline~) ::
 
   Insert a horizontal line below current row.  With a prefix argument
   ({{{kbd(SPC u)}}}), the line is created above the current line.
@@ -647,6 +752,16 @@ the next field.
 - {{{kbd(SPC m b f)}}} (~org-table-edit-formulas~), {{{kbd(SPC m b r)}}} (~org-table-recalculate~) ::
 
   Edit the formulas of the table, or recalculate the current row.
+
+- {{{kbd(SPC m b R)}}} (~org-table-recalculate-buffer-tables~) ::
+
+  Recalculate all tables of the file.
+
+- {{{kbd(SPC m b p)}}} (~org-plot/gnuplot~) ::
+
+  Draw a graph of the table.  This needs the =+gnuplot= flag on the =org= line in
+  =init.el=, and the program Gnuplot.  A =#+PLOT:= line above the table says what
+  to draw.
 
 * Hyperlinks
 :PROPERTIES:
@@ -771,6 +886,21 @@ a link, then return to your notes and insert it.
 
   Copy the address of the link at point, or unlink it and keep the
   text.
+
+- {{{kbd(SPC m l S)}}} (~org-insert-last-stored-link~) ::
+
+  Insert the link you stored last, without asking.
+
+- {{{kbd(SPC m l c)}}} (~org-cliplink~) ::
+
+  Turn the web address on the clipboard into a link, with the title of the page
+  as its description.  Doom looks the title up on the web.
+
+- {{{kbd(SPC m l i)}}} (~org-id-store-link~) ::
+
+  Store a link to the current heading by its =ID=, and create the =ID= if there is
+  none.  Such a link still works after the heading is renamed or moved to another
+  file.  {{{kbd(SPC m I)}}} (~org-id-get-create~) only creates the =ID=.
 
 * TODO Items
 :PROPERTIES:
@@ -1495,7 +1625,8 @@ a project.
 
 - {{{kbd(SPC n c)}}} (~+org/toggle-last-clock~) ::
 
-  From any buffer: stop the running clock, or restart the last one.
+  From any buffer: stop the running clock, or restart the last one.  In an Org
+  file {{{kbd(SPC m c l)}}} does the same.
 
 - {{{kbd(SPC m c e)}}} (~org-clock-modify-effort-estimate~) ::
 
@@ -1653,6 +1784,23 @@ special command:
 - {{{kbd(SPC m r .)}}} (~+org/refile-to-current-file~), {{{kbd(SPC m r f)}}} (~+org/refile-to-file~) ::
 
   Refile only within this file, or to a file you choose.
+
+- {{{kbd(SPC m r l)}}} (~+org/refile-to-last-location~) ::
+
+  Refile to the same place as last time.  Handy when you sort a long list.
+
+- {{{kbd(SPC m r o)}}} (~+org/refile-to-other-window~), {{{kbd(SPC m r O)}}} (~+org/refile-to-other-buffer~) ::
+
+  Refile to an Org file that is visible in another window, or to any open one.
+
+- {{{kbd(SPC m r v)}}} (~+org/refile-to-visible~) ::
+
+  Refile below a heading that you can see: a label appears on each, and you type
+  the label.
+
+- {{{kbd(SPC m r c)}}} (~+org/refile-to-running-clock~) ::
+
+  Refile below the task that is being timed.
 
 - {{{kbd(SPC u SPC m r r)}}} (~org-refile~) ::
 
@@ -2015,6 +2163,10 @@ and {{{kbd(l)}}}, for example, no longer change the view.
 - {{{kbd(g d)}}} (~org-agenda-goto-date~) ::
 
   Prompt for a date and go there.
+
+- {{{kbd(g D r)}}}, {{{kbd(c r)}}} (~org-agenda-clockreport-mode~) ::
+
+  Show or hide a table with the clocked time of the period on display.
 
 - {{{kbd(g D l)}}} (~org-agenda-log-mode~) ::
 
@@ -2801,6 +2953,10 @@ figures---can accept a =:file FILENAME= header argument, in which case
 the results are saved to the named file, and a link to the file is
 inserted into the buffer.
 
+{{{kbd(SPC m k)}}} (~org-babel-remove-result~) removes the result of the block at
+point, and {{{kbd(SPC m K)}}} (~+org/remove-result-blocks~) removes all results
+below the cursor.
+
 ** Exporting code blocks
 :PROPERTIES:
 :UNNUMBERED: notoc
@@ -3058,6 +3214,57 @@ directories to the agenda:
 #+end_src
 
 The more files are listed, the slower the agenda opens.
+
+** Another diary: org-journal
+:PROPERTIES:
+:DESCRIPTION: An alternative to dailies.
+:KEYS: journal
+:END:
+
+[[https://github.com/bastibe/org-journal][Org-journal]] is a separate package for people who mainly want a diary.  It works
+without Org-roam.  You do not need both; this table may help you choose:
+
+|                       | Org-roam dailies               | Org-journal                             |
+|-----------------------+--------------------------------+-----------------------------------------|
+| A day is              | a note that others can link to | a file in =~/org/journal/=              |
+| A new entry           | uses a capture template        | is a heading with the current time      |
+| Unfinished tasks      | stay where they are            | move to the next day by themselves      |
+| Searching by period   | no                             | this week, month or year                |
+| Good for              | notes that grow into a network | a log of what happened                  |
+
+To enable it, add the =+journal= flag in =init.el=, run =doom sync= and restart
+Emacs:
+
+#+begin_src emacs-lisp
+(org +roam +journal)
+#+end_src
+
+- {{{kbd(SPC n j j)}}} (~org-journal-new-entry~) ::
+
+  Open today's file with a new entry that starts with the time.  Press
+  {{{kbd(A)}}} and write.  With {{{kbd(SPC u)}}} first, only open the
+  file.
+
+- {{{kbd(SPC n j J)}}} (~org-journal-new-scheduled-entry~) ::
+
+  Write a =TODO= entry for a day in the future.
+
+- {{{kbd(SPC n j s)}}} (~org-journal-search-forever~) ::
+
+  Search the whole journal.
+
+These work inside a journal file:
+
+- {{{kbd(SPC m j n)}}} (~org-journal-next-entry~), {{{kbd(SPC m j p)}}} (~org-journal-previous-entry~) ::
+
+  Go to the next or previous day.
+
+- {{{kbd(SPC m s w)}}} (~org-journal-search-calendar-week~), {{{kbd(SPC m s m)}}} (~org-journal-search-calendar-month~), {{{kbd(SPC m s y)}}} (~org-journal-search-calendar-year~) ::
+
+  Search this week, month or year.
+
+In journal files these search keys replace the subtree keys under
+{{{kbd(SPC m s)}}}.
 
 * From stock keys to Doom keys
 :PROPERTIES:

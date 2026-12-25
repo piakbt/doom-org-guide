@@ -12,7 +12,8 @@ What differs from the original:
 - Every key, default and setup step is Doom's. This matters most in the agenda,
   where Doom rearranges almost all single-letter keys.
 - Keys for Insert state are marked.
-- There is a new chapter on Org-roam, a table that converts stock Org keys to
+- There is a one-page cheat sheet, a new chapter on Org-roam (with a section on
+  Org-journal), a table that converts stock Org keys to
   Doom keys, and a list of known problems.
 
 ## Tested against a real Doom Emacs
@@ -20,7 +21,8 @@ What differs from the original:
 `test/check-bindings.el` reads every key and command pair from the guide and
 looks it up in a running Doom, in the right buffer and Evil state. The last run
 is in `test/report.txt`: Emacs 29.3, Org 9.8.13, Doom `49213b4` with modules
-`e32ae69`, default modules plus `+roam`. A few modules unrelated to Org were
+`e32ae69`, default modules plus `+roam`,
+`+journal` and `+gnuplot`. A few modules unrelated to Org were
 disabled for the test.
 
 To check the guide against your own setup:
@@ -41,7 +43,7 @@ Opus 5.6, an AI model by Anthropic, at the request of
 
 - **Adapting.** Keys, defaults and setup steps were replaced using Doom's source
   code and a running Doom.
-- **Checking.** A script compared 315 pairs of key and command with a running Doom,
+- **Checking.** A script compared 403 pairs of key and command with a running Doom,
   with no mismatches in the last run. A deliberately wrong entry was caught, so the
   script does find mistakes.
 - **Not checked.** Mac and Windows keys, and explanations that do not name a key and a

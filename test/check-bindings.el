@@ -8,6 +8,7 @@
 (setq org-directory gc-dir org-agenda-files (list gc-dir)
       org-roam-directory (expand-file-name "roam/" gc-dir))
 (make-directory (expand-file-name "roam/daily" gc-dir) t)
+(make-directory (expand-file-name "journal" gc-dir) t)
 
 ;; Commands that call another command, depending on what is at point.
 (defconst gc-delegates
@@ -87,6 +88,7 @@
   (pcase ctx
     ("agenda" (unless (derived-mode-p 'org-agenda-mode) (gc-open) (org-agenda nil "a")))
     ("capture" (let ((org-capture-templates '(("t" "t" entry (file "t.org") "* %?")))) (gc-open) (org-capture nil "t")))
+    ("journal" (gc-open) (let ((org-journal-carryover-items "")) (org-journal-new-entry nil)))
     (_ (gc-open)))
   (when (equal kind "rkbd")
     (switch-to-buffer (get-buffer-create "*roam-test*")) (org-roam-mode))
@@ -100,6 +102,29 @@
            (funcall fn))
     (when (equal ctx "capture") (org-capture-kill))
     (when (bound-and-true-p evil-local-mode) (unless (equal ctx "agenda") (evil-normal-state)))))
+
+;; Flags of the org module that some keys need.
+(defconst gc-flags '(("^org-journal-" . +journal) ("^org-plot/" . +gnuplot)))
+(defun gc-off (cmd)
+  "Return the flag that CMD needs, if it is not enabled."
+  (let ((f (cdr (seq-find (lambda (x) (string-match-p (car x) (symbol-name cmd))) gc-flags))))
+    (and f (not (eval (list 'modulep! :lang 'org f) t)) f)))
+
+(defun gc-sheet ()
+  "Pairs for the cheat sheet.  Its tables show no commands; test/cheat-sheet.txt has them."
+  (let (res shown)
+    (with-temp-buffer
+      (insert-file-contents (expand-file-name "doom-org-guide.org" gc-root))
+      (re-search-forward "^\\* Cheat Sheet") (re-search-forward "^| What")
+      (let ((end (save-excursion (re-search-forward "^\\* ") (point))))
+        (while (re-search-forward "{{{kbd(\\(.*?\\))}}}" end t) (push (string-replace "\\," "," (match-string 1)) shown))))
+    (with-temp-buffer
+      (insert-file-contents (expand-file-name "test/cheat-sheet.txt" gc-root))
+      (while (re-search-forward "^\\(.*?\\)\t\\(.*?\\)\t\\(.*\\)$" nil t)
+        (push (list "kbd" (match-string 2) (intern (match-string 3)) (if (equal (match-string 1) "any") "org" (match-string 1)) (line-number-at-pos)) res)))
+    (unless (equal (sort (copy-sequence shown) #'string<) (sort (mapcar #'cadr res) #'string<))
+      (error "The cheat sheet and test/cheat-sheet.txt list different keys"))
+    (nreverse res)))
 
 (defun gc-table ()
   "Check the stock-to-Doom table: both keys must run the same command."
@@ -128,19 +153,21 @@
   (let ((bad 0) (n 0) lines)
     (condition-case err
         (progn
-          (require 'org-roam) (require 'org-agenda)
+          (require 'org-roam) (require 'org-agenda) (require 'org-journal nil t)
+          (when (boundp 'org-journal-dir) (setq org-journal-dir (expand-file-name "journal/" gc-dir)))
           (dolist (l (gc-table))
             (setq n (1+ n))
             (when (string-prefix-p "BAD" l) (setq bad (1+ bad)))
             (push l lines))
-          (dolist (p (gc-pairs))
+          (dolist (p (append (gc-sheet) (gc-pairs)))
             (pcase-let* ((`(,kind ,key ,cmd ,ctx ,line) p)
-                         (r (condition-case e (gc-in kind ctx (lambda () (gc-lookup key cmd))) (error (list 'BAD e)))))
+                         (off (gc-off cmd))
+                         (r (condition-case e (if off (list 'skip (format "needs %s" off)) (gc-in kind ctx (lambda () (gc-lookup key cmd)))) (error (list 'BAD e)))))
               (setq n (1+ n))
-              (unless (eq (car r) 'ok) (setq bad (1+ bad)))
+              (unless (memq (car r) '(ok skip)) (setq bad (1+ bad)))
               (push (format "%-4s line %-5d %-8s %-5s %-18s %-42s %s" (car r) line ctx kind key cmd (or (cadr r) "")) lines))))
       (error (setq bad (1+ bad)) (push (format "ERROR %S" err) lines)))
-    (push (format "\n%d bindings checked, %d mismatches (Emacs %s, Org %s)" n bad emacs-version org-version) lines)
+    (push (format "\n%d bindings, %d skipped because a flag is off, %d mismatches (Emacs %s, Org %s)" n (seq-count (lambda (l) (string-prefix-p "skip" l)) lines) bad emacs-version org-version) lines)
     (with-temp-file (expand-file-name "test/report.txt" gc-root) (insert (string-join (nreverse lines) "\n") "\n"))
     (let ((kill-emacs-hook nil)) (kill-emacs (if (> bad 0) 1 0)))))
 (run-with-timer 3 nil #'gc-run)

@@ -1,0 +1,60 @@
+any	SPC X	org-capture
+capture	C-c C-c	org-capture-finalize
+capture	C-c C-k	org-capture-kill
+any	SPC n f	+default/find-in-notes
+any	SPC n s	+default/org-notes-search
+any	SPC m r r	org-refile
+any	SPC m A	org-archive-subtree-default
+org	TAB	org-cycle
+org	S-TAB	org-shifttab
+org	] h	org-forward-heading-same-level
+org	[ h	org-backward-heading-same-level
+org	z u	outline-up-heading
+org	SPC m .	consult-org-heading
+org	SPC m /	consult-org-agenda
+org	C-o	better-jumper-jump-backward
+org	C-RET	+org/insert-item-below
+org	C-S-RET	+org/insert-item-above
+org	M-h	org-metaleft
+org	M-l	org-metaright
+org	M-H	org-shiftmetaleft
+org	M-L	org-shiftmetaright
+org	M-k	org-metaup
+org	M-j	org-metadown
+org	SPC m s n	org-narrow-to-subtree
+org	SPC m s N	widen
+org	SPC m t	org-todo
+org	SPC m p p	org-priority
+org	SPC m q	org-set-tags-command
+org	SPC m x	org-toggle-checkbox
+org	RET	+org/dwim-at-point
+org	SPC m d s	org-schedule
+org	SPC m d d	org-deadline
+org	SPC m d t	org-time-stamp
+org	SPC m d T	org-time-stamp-inactive
+org	SPC m c i	org-clock-in
+org	SPC m c o	org-clock-out
+org	SPC n o	org-clock-goto
+org	SPC n l	org-store-link
+org	SPC m l l	org-insert-link
+org	RET	+org/dwim-at-point
+org	SPC m '	org-edit-special
+org	SPC m b c	org-table-create-or-convert-from-region
+org	SPC m b a	org-table-align
+org	SPC m b i r	org-table-insert-row
+org	SPC m b i c	org-table-insert-column
+org	SPC m e	org-export-dispatch
+any	SPC n a	org-agenda
+agenda	RET	org-agenda-switch-to
+agenda	t	org-agenda-todo
+agenda	L	org-agenda-do-date-later
+agenda	H	org-agenda-do-date-earlier
+agenda	]	org-agenda-later
+agenda	[	org-agenda-earlier
+agenda	.	org-agenda-goto-today
+agenda	g r	org-agenda-redo
+agenda	q	org-agenda-quit
+any	SPC n r f	org-roam-node-find
+any	SPC n r i	org-roam-node-insert
+any	SPC n r r	org-roam-buffer-toggle
+any	SPC n r d t	org-roam-dailies-goto-today

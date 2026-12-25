@@ -5,6 +5,7 @@
 -   [Copying](#copying)
 -   [History](#history)
 -   [Introduction](#introduction)
+-   [Cheat Sheet](#cheat-sheet)
 -   [Document Structure](#document-structure)
     -   [Headlines](#headlines)
     -   [Visibility Cycling](#visibility-cycling)
@@ -68,6 +69,7 @@
     -   [Tags, aliases and references](#tags-aliases-and-references)
     -   [Dailies](#dailies)
     -   [Org-roam and the agenda](#org-roam-and-the-agenda)
+    -   [Another diary: org-journal](#another-diary-org-journal)
 -   [From stock keys to Doom keys](#from-stock-keys-to-doom-keys)
 -   [Known problems](#known-problems)
 
@@ -105,7 +107,7 @@ developers, the Free Software Foundation, or the Doom Emacs project.
     of this repository.  Adapted by Claude Opus 5.6 (Anthropic).  Keys,
     defaults and setup instructions were replaced with those of Doom Emacs;
     the sections &ldquo;How to read the keys&rdquo; and &ldquo;Text objects&rdquo; and the chapters
-    &ldquo;Org-roam&rdquo;, &ldquo;From stock keys to Doom keys&rdquo; and &ldquo;Known problems&rdquo; were
+    &ldquo;Cheat Sheet&rdquo;, &ldquo;Org-roam&rdquo;, &ldquo;From stock keys to Doom keys&rdquo; and &ldquo;Known problems&rdquo; were
     added.  Based on commit `a58ac34` of the Org repository.
 -   **2004&ndash;2026:** *Org Mode Compact Guide*, by the Org Mode Developers,
     published by the Free Software Foundation, Inc.  Available at
@@ -223,6 +225,377 @@ Org developers.  For problems with Org itself, first try to reproduce
 them without Doom, then see the [main manual](https://orgmode.org/manual/Feedback.html).
 
 
+<a id="cheat-sheet"></a>
+
+# Cheat Sheet
+
+The keys worth learning first.  They are meant for Normal state; the title of
+each table leads to the chapter that explains them.  If you forget the rest,
+<kbd>SPC m</kbd> in an Org file and <kbd>SPC n</kbd> anywhere open menus that list it.
+
+**[Write things down and find them](#capture-refile-archive)**
+
+<table>
+
+
+<colgroup>
+<col  class="org-left">
+
+<col  class="org-left">
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">What</th>
+<th scope="col" class="org-left">Keys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Write down a task or a note, from anywhere</td>
+<td class="org-left"><kbd>SPC X</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Finish it / throw it away</td>
+<td class="org-left"><kbd>C-c C-c</kbd> / <kbd>C-c C-k</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Open a file from your notes folder</td>
+<td class="org-left"><kbd>SPC n f</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Search the text of all notes</td>
+<td class="org-left"><kbd>SPC n s</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Move an entry to another heading or file</td>
+<td class="org-left"><kbd>SPC m r r</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Archive a finished tree</td>
+<td class="org-left"><kbd>SPC m A</kbd></td>
+</tr>
+</tbody>
+</table>
+
+**[Move and fold](#motion)**
+
+<table>
+
+
+<colgroup>
+<col  class="org-left">
+
+<col  class="org-left">
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">What</th>
+<th scope="col" class="org-left">Keys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Fold or unfold a heading</td>
+<td class="org-left"><kbd>TAB</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Fold or unfold the whole file</td>
+<td class="org-left"><kbd>S-TAB</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Next / previous heading of the same level</td>
+<td class="org-left"><kbd>] h</kbd> / <kbd>[ h</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Up to the parent heading</td>
+<td class="org-left"><kbd>z u</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Go to a heading in this file / in all agenda files</td>
+<td class="org-left"><kbd>SPC m .</kbd> / <kbd>SPC m /</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Back to where you were</td>
+<td class="org-left"><kbd>C-o</kbd></td>
+</tr>
+</tbody>
+</table>
+
+**[Headings and lists](#structure-editing)**
+
+<table>
+
+
+<colgroup>
+<col  class="org-left">
+
+<col  class="org-left">
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">What</th>
+<th scope="col" class="org-left">Keys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">New heading or item below / above</td>
+<td class="org-left"><kbd>C-RET</kbd> / <kbd>C-S-RET</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Raise or lower the level of a heading</td>
+<td class="org-left"><kbd>M-h</kbd> / <kbd>M-l</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">The same with everything below it</td>
+<td class="org-left"><kbd>M-H</kbd> / <kbd>M-L</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Move a tree, item or table row up / down</td>
+<td class="org-left"><kbd>M-k</kbd> / <kbd>M-j</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Show only this tree / everything again</td>
+<td class="org-left"><kbd>SPC m s n</kbd> / <kbd>SPC m s N</kbd></td>
+</tr>
+</tbody>
+</table>
+
+**[Tasks](#todo-items)**
+
+<table>
+
+
+<colgroup>
+<col  class="org-left">
+
+<col  class="org-left">
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">What</th>
+<th scope="col" class="org-left">Keys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Set the state of a task</td>
+<td class="org-left"><kbd>SPC m t</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Priority</td>
+<td class="org-left"><kbd>SPC m p p</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Tags</td>
+<td class="org-left"><kbd>SPC m q</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Tick a checkbox; do the obvious thing at the cursor</td>
+<td class="org-left"><kbd>SPC m x</kbd> / <kbd>RET</kbd></td>
+</tr>
+</tbody>
+</table>
+
+**[Dates and time](#dates-and-times)**
+
+<table>
+
+
+<colgroup>
+<col  class="org-left">
+
+<col  class="org-left">
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">What</th>
+<th scope="col" class="org-left">Keys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Plan for a day / set a deadline</td>
+<td class="org-left"><kbd>SPC m d s</kbd> / <kbd>SPC m d d</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Insert a date / a date the agenda ignores</td>
+<td class="org-left"><kbd>SPC m d t</kbd> / <kbd>SPC m d T</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Start / stop the clock on a task</td>
+<td class="org-left"><kbd>SPC m c i</kbd> / <kbd>SPC m c o</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Go to the task that is being timed</td>
+<td class="org-left"><kbd>SPC n o</kbd></td>
+</tr>
+</tbody>
+</table>
+
+**[Links, tables, code](#hyperlinks)**
+
+<table>
+
+
+<colgroup>
+<col  class="org-left">
+
+<col  class="org-left">
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">What</th>
+<th scope="col" class="org-left">Keys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Remember a link to this place / insert a link</td>
+<td class="org-left"><kbd>SPC n l</kbd> / <kbd>SPC m l l</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Follow a link, run a code block</td>
+<td class="org-left"><kbd>RET</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Edit a code block in its own buffer</td>
+<td class="org-left"><kbd>SPC m '</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Insert a table / tidy it up</td>
+<td class="org-left"><kbd>SPC m b c</kbd> / <kbd>SPC m b a</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Insert a row / a column</td>
+<td class="org-left"><kbd>SPC m b i r</kbd> / <kbd>SPC m b i c</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Export to HTML, PDF and others</td>
+<td class="org-left"><kbd>SPC m e</kbd></td>
+</tr>
+</tbody>
+</table>
+
+**[The agenda](#agenda-views)**
+
+<table>
+
+
+<colgroup>
+<col  class="org-left">
+
+<col  class="org-left">
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">What</th>
+<th scope="col" class="org-left">Keys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Open the agenda menu, from anywhere</td>
+<td class="org-left"><kbd>SPC n a</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Open the task under the cursor</td>
+<td class="org-left"><kbd>RET</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Set its state</td>
+<td class="org-left"><kbd>t</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">One day later / earlier</td>
+<td class="org-left"><kbd>L</kbd> / <kbd>H</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Next / previous week or day</td>
+<td class="org-left"><kbd>]</kbd> / <kbd>[</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Go to today</td>
+<td class="org-left"><kbd>.</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Refresh / leave</td>
+<td class="org-left"><kbd>g r</kbd> / <kbd>q</kbd></td>
+</tr>
+</tbody>
+</table>
+
+**[Org-roam](#org-roam)**
+
+<table>
+
+
+<colgroup>
+<col  class="org-left">
+
+<col  class="org-left">
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">What</th>
+<th scope="col" class="org-left">Keys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Find a note or create it</td>
+<td class="org-left"><kbd>SPC n r f</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Insert a link to a note</td>
+<td class="org-left"><kbd>SPC n r i</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Show what links here</td>
+<td class="org-left"><kbd>SPC n r r</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Today&rsquo;s note</td>
+<td class="org-left"><kbd>SPC n r d t</kbd></td>
+</tr>
+</tbody>
+</table>
+
+
 <a id="document-structure"></a>
 
 # Document Structure
@@ -325,6 +698,15 @@ The following commands jump to other headlines in the buffer.
 -   **<kbd>SPC m /</kbd> (`consult-org-agenda`):** Jump to any heading in your
     agenda files.
 
+More places to jump to are under <kbd>SPC m g</kbd>.  <kbd>SPC m g g</kbd> and
+<kbd>SPC m g G</kbd> do the same as the two keys above.
+
+-   **<kbd>SPC m g c</kbd> (`org-clock-goto`):** The task that is being timed.
+-   **<kbd>SPC m g x</kbd> (`org-capture-goto-last-stored`):** The entry you captured
+    last.
+-   **<kbd>SPC m g r</kbd> (`org-refile-goto-last-stored`):** The entry you refiled
+    last.
+
 A second family moves by *element* (paragraph, list, table, heading):
 
 -   **<kbd>g j</kbd> (`org-forward-element`), <kbd>g k</kbd> (`org-backward-element`):** Next or previous element.
@@ -367,6 +749,9 @@ A second family moves by *element* (paragraph, list, table, heading):
 -   **<kbd>SPC m r r</kbd> (`org-refile`):** Refile entry or region to a different location.  See [Refile and Copy](#refile-and-copy).
 
 -   **<kbd>SPC m s n</kbd> (`org-narrow-to-subtree`), <kbd>SPC m s N</kbd> (`widen`):** Narrow buffer to current subtree and widen it again.
+
+-   **<kbd>SPC m s b</kbd> (`org-tree-to-indirect-buffer`):** Open the current subtree in a buffer of its own.  It is the same text: changes
+    appear in both places.  Close it with <kbd>SPC b k</kbd> to return to the file.
 
 -   **<kbd>SPC m h</kbd> (`org-toggle-heading`):** Turn a line of text into a heading, or back.
 
@@ -605,7 +990,7 @@ the next field.
 
 -   **<kbd>o</kbd> (`evil-org-open-below`), <kbd>O</kbd> (`evil-org-open-above`):** Insert a new row below or above and start typing in it.
 
--   **<kbd>SPC m b -</kbd> (`org-table-insert-hline`):** Insert a horizontal line below current row.  With a prefix argument
+-   **<kbd>SPC m b -</kbd>, <kbd>SPC m b i h</kbd> (`org-table-insert-hline`):** Insert a horizontal line below current row.  With a prefix argument
     (<kbd>SPC u</kbd>), the line is created above the current line.
 
 -   **<kbd>SPC m b i H</kbd> (`org-table-hline-and-move`):** Insert a horizontal line below current row, and move the point into
@@ -617,6 +1002,12 @@ the next field.
     table.
 
 -   **<kbd>SPC m b f</kbd> (`org-table-edit-formulas`), <kbd>SPC m b r</kbd> (`org-table-recalculate`):** Edit the formulas of the table, or recalculate the current row.
+
+-   **<kbd>SPC m b R</kbd> (`org-table-recalculate-buffer-tables`):** Recalculate all tables of the file.
+
+-   **<kbd>SPC m b p</kbd> (`org-plot/gnuplot`):** Draw a graph of the table.  This needs the `+gnuplot` flag on the `org` line in
+    `init.el`, and the program Gnuplot.  A `#+PLOT:` line above the table says what
+    to draw.
 
 
 <a id="hyperlinks"></a>
@@ -819,6 +1210,15 @@ a link, then return to your notes and insert it.
 
 -   **<kbd>SPC m l y</kbd> (`+org/yank-link`), <kbd>SPC m l d</kbd> (`+org/remove-link`):** Copy the address of the link at point, or unlink it and keep the
     text.
+
+-   **<kbd>SPC m l S</kbd> (`org-insert-last-stored-link`):** Insert the link you stored last, without asking.
+
+-   **<kbd>SPC m l c</kbd> (`org-cliplink`):** Turn the web address on the clipboard into a link, with the title of the page
+    as its description.  Doom looks the title up on the web.
+
+-   **<kbd>SPC m l i</kbd> (`org-id-store-link`):** Store a link to the current heading by its `ID`, and create the `ID` if there is
+    none.  Such a link still works after the heading is renamed or moved to another
+    file.  <kbd>SPC m I</kbd> (`org-id-get-create`) only creates the `ID`.
 
 
 <a id="todo-items"></a>
@@ -1517,7 +1917,8 @@ a project.
     computes the resulting time and inserts it after the time range as
     `=>HH:MM`.
 
--   **<kbd>SPC n c</kbd> (`+org/toggle-last-clock`):** From any buffer: stop the running clock, or restart the last one.
+-   **<kbd>SPC n c</kbd> (`+org/toggle-last-clock`):** From any buffer: stop the running clock, or restart the last one.  In an Org
+    file <kbd>SPC m c l</kbd> does the same.
 
 -   **<kbd>SPC m c e</kbd> (`org-clock-modify-effort-estimate`):** Update the effort estimate for the current clock task.
 
@@ -1712,6 +2113,15 @@ special command:
     `org-refile-targets` to change this.
 
 -   **<kbd>SPC m r .</kbd> (`+org/refile-to-current-file`), <kbd>SPC m r f</kbd> (`+org/refile-to-file`):** Refile only within this file, or to a file you choose.
+
+-   **<kbd>SPC m r l</kbd> (`+org/refile-to-last-location`):** Refile to the same place as last time.  Handy when you sort a long list.
+
+-   **<kbd>SPC m r o</kbd> (`+org/refile-to-other-window`), <kbd>SPC m r O</kbd> (`+org/refile-to-other-buffer`):** Refile to an Org file that is visible in another window, or to any open one.
+
+-   **<kbd>SPC m r v</kbd> (`+org/refile-to-visible`):** Refile below a heading that you can see: a label appears on each, and you type
+    the label.
+
+-   **<kbd>SPC m r c</kbd> (`+org/refile-to-running-clock`):** Refile below the task that is being timed.
 
 -   **<kbd>SPC u SPC m r r</kbd> (`org-refile`):** Use the refile interface to jump to a heading.
 
@@ -1995,6 +2405,8 @@ and <kbd>l</kbd>, for example, no longer change the view.
 -   **<kbd>.</kbd> (`org-agenda-goto-today`):** Go to today.
 
 -   **<kbd>g d</kbd> (`org-agenda-goto-date`):** Prompt for a date and go there.
+
+-   **<kbd>g D r</kbd>, <kbd>c r</kbd> (`org-agenda-clockreport-mode`):** Show or hide a table with the clocked time of the period on display.
 
 -   **<kbd>g D l</kbd> (`org-agenda-log-mode`):** Toggle Logbook mode.  In Logbook mode, entries that were marked as
     done while logging was on (see the variable `org-log-done`) are
@@ -2696,6 +3108,10 @@ figures&mdash;can accept a `:file FILENAME` header argument, in which case
 the results are saved to the named file, and a link to the file is
 inserted into the buffer.
 
+<kbd>SPC m k</kbd> (`org-babel-remove-result`) removes the result of the block at
+point, and <kbd>SPC m K</kbd> (`+org/remove-result-blocks`) removes all results
+below the cursor.
+
 
 ## Exporting code blocks
 
@@ -2915,6 +3331,88 @@ directories to the agenda:
 ```
 
 The more files are listed, the slower the agenda opens.
+
+
+<a id="another-diary-org-journal"></a>
+
+## Another diary: org-journal
+
+[Org-journal](https://github.com/bastibe/org-journal) is a separate package for people who mainly want a diary.  It works
+without Org-roam.  You do not need both; this table may help you choose:
+
+<table>
+
+
+<colgroup>
+<col  class="org-left">
+
+<col  class="org-left">
+
+<col  class="org-left">
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">&nbsp;</th>
+<th scope="col" class="org-left">Org-roam dailies</th>
+<th scope="col" class="org-left">Org-journal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">A day is</td>
+<td class="org-left">a note that others can link to</td>
+<td class="org-left">a file in <code>~/org/journal/</code></td>
+</tr>
+
+<tr>
+<td class="org-left">A new entry</td>
+<td class="org-left">uses a capture template</td>
+<td class="org-left">is a heading with the current time</td>
+</tr>
+
+<tr>
+<td class="org-left">Unfinished tasks</td>
+<td class="org-left">stay where they are</td>
+<td class="org-left">move to the next day by themselves</td>
+</tr>
+
+<tr>
+<td class="org-left">Searching by period</td>
+<td class="org-left">no</td>
+<td class="org-left">this week, month or year</td>
+</tr>
+
+<tr>
+<td class="org-left">Good for</td>
+<td class="org-left">notes that grow into a network</td>
+<td class="org-left">a log of what happened</td>
+</tr>
+</tbody>
+</table>
+
+To enable it, add the `+journal` flag in `init.el`, run `doom sync` and restart
+Emacs:
+
+```emacs-lisp
+(org +roam +journal)
+```
+
+-   **<kbd>SPC n j j</kbd> (`org-journal-new-entry`):** Open today&rsquo;s file with a new entry that starts with the time.  Press
+    <kbd>A</kbd> and write.  With <kbd>SPC u</kbd> first, only open the
+    file.
+
+-   **<kbd>SPC n j J</kbd> (`org-journal-new-scheduled-entry`):** Write a `TODO` entry for a day in the future.
+
+-   **<kbd>SPC n j s</kbd> (`org-journal-search-forever`):** Search the whole journal.
+
+These work inside a journal file:
+
+-   **<kbd>SPC m j n</kbd> (`org-journal-next-entry`), <kbd>SPC m j p</kbd> (`org-journal-previous-entry`):** Go to the next or previous day.
+
+-   **<kbd>SPC m s w</kbd> (`org-journal-search-calendar-week`), <kbd>SPC m s m</kbd> (`org-journal-search-calendar-month`), <kbd>SPC m s y</kbd> (`org-journal-search-calendar-year`):** Search this week, month or year.
+
+In journal files these search keys replace the subtree keys under
+<kbd>SPC m s</kbd>.
 
 
 <a id="from-stock-keys-to-doom-keys"></a>

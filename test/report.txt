@@ -29,6 +29,66 @@ ok   table C-c C-x C-i    org-clock-in                   SPC m c i    org-clock-
 ok   table C-c C-x C-o    org-clock-out                  SPC m c o    org-clock-out                clock out
 ok   table C-c C-x C-j    org-clock-goto                 SPC m c g    org-clock-goto               go to clocked task
 ok   table C-c C-x f      org-footnote-action            SPC m f      org-footnote-action          footnote
+ok   line 1     org      kbd   SPC X              org-capture                                
+ok   line 2     capture  kbd   C-c C-c            org-capture-finalize                       
+ok   line 3     capture  kbd   C-c C-k            org-capture-kill                           
+ok   line 4     org      kbd   SPC n f            +default/find-in-notes                     
+ok   line 5     org      kbd   SPC n s            +default/org-notes-search                  
+ok   line 6     org      kbd   SPC m r r          org-refile                                 
+ok   line 7     org      kbd   SPC m A            org-archive-subtree-default                
+ok   line 8     org      kbd   TAB                org-cycle                                  
+ok   line 9     org      kbd   S-TAB              org-shifttab                               
+ok   line 10    org      kbd   ] h                org-forward-heading-same-level             
+ok   line 11    org      kbd   [ h                org-backward-heading-same-level            
+ok   line 12    org      kbd   z u                outline-up-heading                         
+ok   line 13    org      kbd   SPC m .            consult-org-heading                        
+ok   line 14    org      kbd   SPC m /            consult-org-agenda                         
+ok   line 15    org      kbd   C-o                better-jumper-jump-backward                
+ok   line 16    org      kbd   C-RET              +org/insert-item-below                     
+ok   line 17    org      kbd   C-S-RET            +org/insert-item-above                     
+ok   line 18    org      kbd   M-h                org-metaleft                               
+ok   line 19    org      kbd   M-l                org-metaright                              
+ok   line 20    org      kbd   M-H                org-shiftmetaleft                          
+ok   line 21    org      kbd   M-L                org-shiftmetaright                         
+ok   line 22    org      kbd   M-k                org-metaup                                 
+ok   line 23    org      kbd   M-j                org-metadown                               
+ok   line 24    org      kbd   SPC m s n          org-narrow-to-subtree                      
+ok   line 25    org      kbd   SPC m s N          widen                                      
+ok   line 26    org      kbd   SPC m t            org-todo                                   
+ok   line 27    org      kbd   SPC m p p          org-priority                               
+ok   line 28    org      kbd   SPC m q            org-set-tags-command                       
+ok   line 29    org      kbd   SPC m x            org-toggle-checkbox                        
+ok   line 30    org      kbd   RET                +org/dwim-at-point                         
+ok   line 31    org      kbd   SPC m d s          org-schedule                               
+ok   line 32    org      kbd   SPC m d d          org-deadline                               
+ok   line 33    org      kbd   SPC m d t          org-time-stamp                             
+ok   line 34    org      kbd   SPC m d T          org-time-stamp-inactive                    
+ok   line 35    org      kbd   SPC m c i          org-clock-in                               
+ok   line 36    org      kbd   SPC m c o          org-clock-out                              
+ok   line 37    org      kbd   SPC n o            org-clock-goto                             
+ok   line 38    org      kbd   SPC n l            org-store-link                             
+ok   line 39    org      kbd   SPC m l l          org-insert-link                            
+ok   line 40    org      kbd   RET                +org/dwim-at-point                         
+ok   line 41    org      kbd   SPC m '            org-edit-special                           
+ok   line 42    org      kbd   SPC m b c          org-table-create-or-convert-from-region    
+ok   line 43    org      kbd   SPC m b a          org-table-align                            
+ok   line 44    org      kbd   SPC m b i r        org-table-insert-row                       
+ok   line 45    org      kbd   SPC m b i c        org-table-insert-column                    
+ok   line 46    org      kbd   SPC m e            org-export-dispatch                        
+ok   line 47    org      kbd   SPC n a            org-agenda                                 
+ok   line 48    agenda   kbd   RET                org-agenda-switch-to                       
+ok   line 49    agenda   kbd   t                  org-agenda-todo                            
+ok   line 50    agenda   kbd   L                  org-agenda-do-date-later                   
+ok   line 51    agenda   kbd   H                  org-agenda-do-date-earlier                 
+ok   line 52    agenda   kbd   ]                  org-agenda-later                           
+ok   line 53    agenda   kbd   [                  org-agenda-earlier                         
+ok   line 54    agenda   kbd   .                  org-agenda-goto-today                      
+ok   line 55    agenda   kbd   g r                org-agenda-redo                            
+ok   line 56    agenda   kbd   q                  org-agenda-quit                            
+ok   line 57    org      kbd   SPC n r f          org-roam-node-find                         
+ok   line 58    org      kbd   SPC n r i          org-roam-node-insert                       
+ok   line 59    org      kbd   SPC n r r          org-roam-buffer-toggle                     
+ok   line 60    org      kbd   SPC n r d t        org-roam-dailies-goto-today                
 ok   line 99    org      kbd   SPC h k            helpful-key                                
 ok   line 100   org      kbd   SPC h w            where-is                                   
 ok   line 101   org      kbd   SPC h b b          embark-bindings                            
@@ -39,279 +99,307 @@ ok   line 158   org      kbd   SPC X              org-capture
 ok   line 158   org      kbd   SPC n n            org-capture                                
 ok   line 160   org      kbd   SPC n f            +default/find-in-notes                     
 ok   line 162   org      kbd   SPC n s            +default/org-notes-search                  
-ok   line 222   org      kbd   TAB                org-cycle                                  
-ok   line 222   org      kbd   z a                +org/toggle-fold                           
-ok   line 231   org      kbd   z O                org-fold-show-subtree                      
-ok   line 235   org      kbd   z o                +org/open-fold                             
-ok   line 235   org      kbd   z c                +org/close-fold                            
-ok   line 239   org      kbd   S-TAB              org-shifttab                               
-ok   line 239   org      kbd   z A                org-shifttab                               
-ok   line 249   org      kbd   z M                +org/close-all-folds                       
-ok   line 249   org      kbd   z R                +org/open-all-folds                        
-ok   line 253   org      kbd   z m                +org/hide-next-fold-level                  
-ok   line 253   org      kbd   z r                +org/show-next-fold-level                  
-ok   line 279   org      kbd   ] ]                org-next-visible-heading                   
-ok   line 280   org      kbd   [ [                org-previous-visible-heading               
-ok   line 281   org      kbd   ] h                org-forward-heading-same-level             
-ok   line 281   org      kbd   C-j                org-forward-heading-same-level             
-ok   line 283   org      kbd   [ h                org-backward-heading-same-level            
-ok   line 283   org      kbd   C-k                org-backward-heading-same-level            
-ok   line 285   org      kbd   z u                outline-up-heading                         
-ok   line 287   org      kbd   SPC m .            consult-org-heading                        
-ok   line 289   org      kbd   SPC m /            consult-org-agenda                         
-ok   line 294   org      kbd   g j                org-forward-element                        
-ok   line 294   org      kbd   g k                org-backward-element                       
-ok   line 296   org      kbd   g h                org-up-element                             
-ok   line 296   org      kbd   g l                org-down-element                           
-ok   line 298   org      kbd   g H                evil-org-top                               
-ok   line 307   org      kbd   C-RET              +org/insert-item-below                     
-ok   line 313   org      kbd   C-S-RET            +org/insert-item-above                     
-ok   line 317   org      ikbd  M-RET              org-meta-return                            
-ok   line 323   org      ikbd  M-S-RET            org-insert-todo-heading                    
-ok   line 327   org      kbd   C-M-RET            org-insert-subheading                      
-ok   line 331   org      kbd   M-h                org-metaleft                               
-ok   line 331   org      kbd   M-l                org-metaright                              
-ok   line 337   org      kbd   M-H                org-shiftmetaleft                          
-ok   line 337   org      kbd   M-L                org-shiftmetaright                         
-ok   line 342   org      kbd   M-k                org-metaup                                 
-ok   line 342   org      kbd   M-j                org-metadown                               
-ok   line 347   org      kbd   SPC m s d          org-cut-subtree                            
-ok   line 351   org      kbd   SPC m r r          org-refile                                 
-ok   line 355   org      kbd   SPC m s n          org-narrow-to-subtree                      
-ok   line 355   org      kbd   SPC m s N          widen                                      
-ok   line 359   org      kbd   SPC m h            org-toggle-heading                         
-ok   line 398   org      kbd   SPC m s s          org-sparse-tree                            
-ok   line 403   org      kbd   SPC m s s r        org-occur                                  (via org-sparse-tree r)
-ok   line 454   org      kbd   TAB                org-cycle                                  
-ok   line 458   org      kbd   C-RET              +org/insert-item-below                     
-ok   line 458   org      kbd   C-S-RET            +org/insert-item-above                     
-ok   line 463   org      ikbd  M-RET              org-meta-return                            
-ok   line 469   org      ikbd  M-S-RET            org-insert-todo-heading                    
-ok   line 473   org      kbd   M-k                org-metaup                                 
-ok   line 473   org      kbd   M-j                org-metadown                               
-ok   line 479   org      kbd   M-h                org-metaleft                               
-ok   line 479   org      kbd   M-l                org-metaright                              
-ok   line 484   org      kbd   M-H                org-shiftmetaleft                          
-ok   line 484   org      kbd   M-L                org-shiftmetaright                         
-ok   line 489   org      kbd   RET                +org/dwim-at-point                         
-ok   line 489   org      kbd   SPC m x            org-toggle-checkbox                        
-ok   line 494   org      kbd   SPC m -            org-ctrl-c-minus                           
-ok   line 500   org      kbd   SPC m i            org-toggle-item                            
-ok   line 549   org      kbd   SPC m b c          org-table-create-or-convert-from-region    
-ok   line 566   org      kbd   SPC m b a          org-table-align                            
-ok   line 570   org      ikbd  TAB                org-table-next-field                       delegates
-ok   line 570   org      ikbd  C-l                org-table-next-field                       
-ok   line 575   org      ikbd  S-TAB              org-table-previous-field                   delegates
-ok   line 575   org      ikbd  C-h                org-table-previous-field                   
-ok   line 579   org      ikbd  RET                org-table-next-row                         delegates
-ok   line 579   org      ikbd  C-j                org-table-next-row                         
-ok   line 583   org      ikbd  C-k                +org/table-previous-row                    
-ok   line 587   org      kbd   RET                +org/dwim-at-point                         
-ok   line 592   org      kbd   C-S-k              org-shiftup                                
-ok   line 592   org      kbd   C-S-j              org-shiftdown                              
-ok   line 592   org      kbd   C-S-h              org-shiftleft                              
-ok   line 592   org      kbd   C-S-l              org-shiftright                             
-ok   line 602   org      kbd   M-h                org-metaleft                               
-ok   line 602   org      kbd   M-l                org-metaright                              
-ok   line 606   org      kbd   M-H                org-shiftmetaleft                          
-ok   line 606   org      kbd   SPC m b d c        org-table-delete-column                    
-ok   line 610   org      kbd   M-L                org-shiftmetaright                         
-ok   line 610   org      kbd   SPC m b i c        org-table-insert-column                    
-ok   line 614   org      kbd   M-k                org-metaup                                 
-ok   line 614   org      kbd   M-j                org-metadown                               
-ok   line 618   org      kbd   M-K                org-shiftmetaup                            
-ok   line 618   org      kbd   SPC m b d r        org-table-kill-row                         
-ok   line 622   org      kbd   M-J                org-shiftmetadown                          
-ok   line 622   org      kbd   SPC m b i r        org-table-insert-row                       
-ok   line 626   org      kbd   o                  evil-org-open-below                        
-ok   line 626   org      kbd   O                  evil-org-open-above                        
-ok   line 630   org      kbd   SPC m b -          org-table-insert-hline                     
-ok   line 635   org      kbd   SPC m b i H        org-table-hline-and-move                   
-ok   line 640   org      kbd   SPC m b s          org-table-sort-lines                       
-ok   line 647   org      kbd   SPC m b f          org-table-edit-formulas                    
-ok   line 647   org      kbd   SPC m b r          org-table-recalculate                      
-ok   line 674   org      kbd   SPC m l t          org-toggle-link-display                    
-ok   line 738   org      kbd   SPC n l            org-store-link                             
-ok   line 743   org      kbd   SPC m l l          org-insert-link                            
-ok   line 756   org      kbd   RET                +org/dwim-at-point                         
-ok   line 760   org      kbd   C-c C-o            org-open-at-point                          
-ok   line 762   org      kbd   C-o                better-jumper-jump-backward                
-ok   line 766   org      kbd   ] l                org-next-link                              
-ok   line 766   org      kbd   [ l                org-previous-link                          
-ok   line 770   org      kbd   SPC m l y          +org/yank-link                             
-ok   line 770   org      kbd   SPC m l d          +org/remove-link                           
-ok   line 803   org      kbd   SPC m t            org-todo                                   
-ok   line 813   org      kbd   RET                +org/dwim-at-point                         
-ok   line 817   org      kbd   C-S-l              org-shiftright                             
-ok   line 817   org      kbd   C-S-h              org-shiftleft                              
-ok   line 822   org      kbd   SPC m s s t        org-show-todo-tree                         (via org-sparse-tree t)
-ok   line 828   org      kbd   SPC n t            org-todo-list                              
-ok   line 834   org      ikbd  M-S-RET            org-insert-todo-heading                    
-ok   line 904   org      kbd   SPC u SPC m t      org-todo                                   
-ok   line 980   org      kbd   SPC m p p          org-priority                               
-ok   line 986   org      kbd   SPC m p u          org-priority-up                            
-ok   line 986   org      kbd   SPC m p d          org-priority-down                          
-ok   line 1041  org      kbd   RET                +org/dwim-at-point                         
-ok   line 1041  org      kbd   SPC m x            org-toggle-checkbox                        
-ok   line 1045  org      kbd   SPC u SPC m x      org-toggle-checkbox                        
-ok   line 1049  org      ikbd  M-S-RET            org-insert-todo-heading                    
-ok   line 1105  org      kbd   SPC m q            org-set-tags-command                       
-ok   line 1163  org      kbd   C-c C-x q          org-toggle-tags-groups                     
-ok   line 1170  org      kbd   SPC m s s m        org-match-sparse-tree                      (via org-sparse-tree m)
-ok   line 1176  org      kbd   SPC n m            org-tags-view                              
-ok   line 1181  org      kbd   SPC n a M          org-tags-view                              (via org-agenda M)
-ok   line 1239  org      kbd   SPC m o            org-set-property                           
-ok   line 1365  org      kbd   SPC m d t          org-timestamp                              
-ok   line 1373  org      kbd   SPC m d T          org-timestamp-inactive                     
-ok   line 1378  org      kbd   C-S-h              org-shiftleft                              
-ok   line 1378  org      kbd   C-S-l              org-shiftright                             
-ok   line 1382  org      kbd   C-S-k              org-shiftup                                
-ok   line 1382  org      kbd   C-S-j              org-shiftdown                              
-ok   line 1395  org      kbd   RET                +org/dwim-at-point                         
-ok   line 1423  org      kbd   SPC m d d          org-deadline                               
-ok   line 1443  org      kbd   SPC m d s          org-schedule                               
-ok   line 1482  org      kbd   SPC m c i          org-clock-in                               
-ok   line 1489  org      kbd   SPC m c o          org-clock-out                              
-ok   line 1496  org      kbd   SPC n c            +org/toggle-last-clock                     
-ok   line 1500  org      kbd   SPC m c e          org-clock-modify-effort-estimate           
-ok   line 1504  org      kbd   SPC m c c          org-clock-cancel                           
-ok   line 1504  org      kbd   SPC n C            org-clock-cancel                           
-ok   line 1509  org      kbd   SPC m c g          org-clock-goto                             
-ok   line 1509  org      kbd   SPC n o            org-clock-goto                             
-ok   line 1515  org      kbd   SPC m c R          org-clock-report                           
-ok   line 1559  capture  kbd   SPC X              org-capture                                
-ok   line 1559  capture  kbd   SPC n n            org-capture                                
-ok   line 1572  capture  kbd   C-c C-c            org-capture-finalize                       
-ok   line 1572  capture  kbd   Z Z                org-capture-finalize                       
-ok   line 1578  capture  kbd   C-c C-w            org-capture-refile                         
-ok   line 1584  capture  kbd   C-c C-k            org-capture-kill                           
-ok   line 1584  capture  kbd   Z Q                org-capture-kill                           
-ok   line 1589  capture  kbd   SPC n N            org-capture-goto-target                    
-ok   line 1642  org      kbd   SPC m r r          org-refile                                 
-ok   line 1653  org      kbd   SPC m r .          +org/refile-to-current-file                
-ok   line 1653  org      kbd   SPC m r f          +org/refile-to-file                        
-ok   line 1657  org      kbd   SPC u SPC m r r    org-refile                                 
-ok   line 1661  org      kbd   SPC m g r          org-refile-goto-last-stored                
-ok   line 1665  org      kbd   C-c M-w            org-refile-copy                            
-ok   line 1683  org      kbd   SPC m A            org-archive-subtree-default                
-ok   line 1683  org      kbd   SPC m s A          org-archive-subtree-default                
-ok   line 1688  org      kbd   C-c $              org-archive-subtree                        
-ok   line 1741  org      kbd   C-c [              org-agenda-file-to-front                   
-ok   line 1745  org      kbd   C-c ]              org-remove-file                            
-ok   line 1749  org      kbd   C-'                org-cycle-agenda-files                     
-ok   line 1800  org      kbd   SPC n a a          org-agenda-list                            (via org-agenda a)
-ok   line 1845  org      kbd   SPC n t            org-todo-list                              
-ok   line 1845  org      kbd   SPC m T            org-todo-list                              
-ok   line 1850  org      kbd   SPC n a T          org-todo-list                              (via org-agenda T)
-ok   line 1865  org      kbd   SPC n m            org-tags-view                              
-ok   line 1873  org      kbd   SPC n a M          org-tags-view                              (via org-agenda M)
-ok   line 1913  org      kbd   SPC n v            org-search-view                            
-ok   line 1932  org      kbd   SPC n s            +default/org-notes-search                  
-ok   line 1959  agenda   kbd   j                  org-agenda-next-line                       
-ok   line 1959  agenda   kbd   k                  org-agenda-previous-line                   
-ok   line 1963  agenda   kbd   g j                org-agenda-next-item                       
-ok   line 1963  agenda   kbd   C-j                org-agenda-next-item                       
-ok   line 1963  agenda   kbd   g k                org-agenda-previous-item                   
-ok   line 1963  agenda   kbd   C-k                org-agenda-previous-item                   
-ok   line 1973  agenda   kbd   C-SPC              org-agenda-show-and-scroll-up              
-ok   line 1978  agenda   kbd   TAB                org-agenda-goto                            
-ok   line 1978  agenda   kbd   S-RET              org-agenda-goto                            
-ok   line 1982  agenda   kbd   RET                org-agenda-switch-to                       
-ok   line 1992  agenda   kbd   o                  delete-other-windows                       
-ok   line 1996  agenda   kbd   g D d              org-agenda-day-view                        (via org-agenda-view-mode-dispatch d)
-ok   line 1996  agenda   kbd   g D w              org-agenda-week-view                       (via org-agenda-view-mode-dispatch w)
-ok   line 2001  agenda   kbd   ]                  org-agenda-later                           
-ok   line 2007  agenda   kbd   [                  org-agenda-earlier                         
-ok   line 2011  agenda   kbd   .                  org-agenda-goto-today                      
-ok   line 2015  agenda   kbd   g d                org-agenda-goto-date                       
-ok   line 2019  agenda   kbd   g D l              org-agenda-log-mode                        (via org-agenda-view-mode-dispatch l)
-ok   line 2027  agenda   kbd   s t                org-agenda-filter-by-tag                   
-ok   line 2027  agenda   kbd   s c                org-agenda-filter-by-category              
-ok   line 2027  agenda   kbd   s r                org-agenda-filter-by-regexp                
-ok   line 2030  agenda   kbd   S                  org-agenda-filter-remove-all               
-ok   line 2032  agenda   kbd   g r                org-agenda-redo                            
-ok   line 2032  agenda   kbd   g R                org-agenda-redo-all                        
-ok   line 2037  agenda   kbd   C-x C-s            org-save-all-org-buffers                   
-ok   line 2048  agenda   kbd   t                  org-agenda-todo                            
-ok   line 2053  agenda   kbd   u                  org-agenda-undo                            
-ok   line 2057  agenda   kbd   d d                org-agenda-kill                            
-ok   line 2062  agenda   kbd   SPC m r            org-agenda-refile                          
-ok   line 2066  agenda   kbd   d A                org-agenda-archive                         
-ok   line 2070  agenda   kbd   SPC m d s          org-agenda-schedule                        
-ok   line 2075  agenda   kbd   SPC m d d          org-agenda-deadline                        
-ok   line 2080  agenda   kbd   L                  org-agenda-do-date-later                   
-ok   line 2080  agenda   kbd   H                  org-agenda-do-date-earlier                 
-ok   line 2085  agenda   kbd   K                  org-agenda-priority-up                     
-ok   line 2085  agenda   kbd   J                  org-agenda-priority-down                   
-ok   line 2089  agenda   kbd   c t                org-agenda-set-tags                        
-ok   line 2089  agenda   kbd   SPC m q            org-agenda-set-tags                        
-ok   line 2093  agenda   kbd   a                  org-agenda-add-note                        
-ok   line 2097  agenda   kbd   m                  org-agenda-bulk-toggle                     
-ok   line 2097  agenda   kbd   x                  org-agenda-bulk-action                     
-ok   line 2101  agenda   kbd   I                  org-agenda-clock-in                        
-ok   line 2105  agenda   kbd   O                  org-agenda-clock-out                       
-ok   line 2109  agenda   kbd   X                  org-agenda-clock-cancel                    
-ok   line 2113  agenda   kbd   c g                org-agenda-clock-goto                      
-ok   line 2123  agenda   kbd   q                  org-agenda-quit                            
-ok   line 2123  agenda   kbd   Z Z                org-agenda-quit                            
-ok   line 2127  agenda   kbd   Z Q                org-agenda-exit                            
-ok   line 2299  org      kbd   SPC m '            org-edit-special                           
-ok   line 2324  org      kbd   z i                org-toggle-inline-images                   
-ok   line 2344  org      kbd   SPC m f            org-footnote-action                        
-ok   line 2352  org      kbd   RET                +org/dwim-at-point                         
-ok   line 2374  org      kbd   SPC m e            org-export-dispatch                        
-ok   line 2383  org      kbd   SPC n y            +org/export-to-clipboard                   
-ok   line 2384  org      kbd   SPC n Y            +org/export-to-clipboard-as-rich-text      
-ok   line 2462  org      kbd   C-c ;              org-toggle-comment                         
-ok   line 2476  org      kbd   SPC m e t a        org-ascii-export-to-ascii                  (via org-export-dispatch t a)
-ok   line 2476  org      kbd   SPC m e t u        org-ascii-export-to-ascii                  (via org-export-dispatch t u)
-ok   line 2491  org      kbd   SPC m e h h        org-html-export-to-html                    (via org-export-dispatch h h)
-ok   line 2528  org      kbd   SPC m e l l        org-latex-export-to-latex                  (via org-export-dispatch l l)
-ok   line 2533  org      kbd   SPC m e l p        org-latex-export-to-pdf                    (via org-export-dispatch l p)
-ok   line 2573  org      kbd   SPC m e c f        org-icalendar-export-to-ics                (via org-export-dispatch c f)
-ok   line 2578  org      kbd   SPC m e c c        org-icalendar-combine-agenda-files         (via org-export-dispatch c c)
-ok   line 2616  org      kbd   SPC m P p          org-publish                                
-ok   line 2621  org      kbd   SPC m P P          org-publish-current-project                
-ok   line 2625  org      kbd   SPC m P f          org-publish-current-file                   
-ok   line 2629  org      kbd   SPC m P a          org-publish-all                            
-ok   line 2671  org      kbd   SPC m '            org-edit-special                           
-ok   line 2721  org      kbd   RET                +org/dwim-at-point                         
-ok   line 2721  org      kbd   C-c C-c            org-ctrl-c-ctrl-c                          
-ok   line 2726  org      kbd   SPC m k            org-babel-remove-result                    
-ok   line 2730  org      kbd   ] c                org-babel-next-src-block                   
-ok   line 2730  org      kbd   [ c                org-babel-previous-src-block               
-ok   line 2823  org      kbd   C-c C-v t          org-babel-tangle                           
-ok   line 2858  org      kbd   C-c C-,            org-insert-structure-template              
-ok   line 2858  org      kbd   C-c C-x s          org-insert-structure-template              
-ok   line 2933  org      kbd   SPC n r s          org-roam-db-sync                           
-ok   line 2951  org      kbd   SPC n r f          org-roam-node-find                         
-ok   line 2958  org      kbd   SPC n r n          org-roam-capture                           
-ok   line 2962  org      kbd   SPC m m I          org-id-get-create                          
-ok   line 2967  org      kbd   SPC m m r          org-roam-refile                            
-ok   line 2971  org      kbd   SPC n r a          org-roam-node-random                       
-ok   line 2980  org      kbd   SPC n r i          org-roam-node-insert                       
-ok   line 2980  org      ikbd  M-SPC n r i        org-roam-node-insert                       
-ok   line 2986  org      kbd   RET                +org/dwim-at-point                         
-ok   line 2986  org      kbd   C-o                better-jumper-jump-backward                
-ok   line 2990  org      kbd   SPC n r r          org-roam-buffer-toggle                     
-ok   line 3000  org      rkbd  RET                org-roam-buffer-visit-thing                
-ok   line 3001  org      rkbd  C-j                magit-section-forward                      
-ok   line 3001  org      rkbd  C-k                magit-section-backward                     
-ok   line 3003  org      rkbd  z a                magit-section-toggle                       
-ok   line 3010  org      kbd   SPC m m o t        org-roam-tag-add                           
-ok   line 3010  org      kbd   SPC m m o T        org-roam-tag-remove                        
-ok   line 3015  org      kbd   SPC m m o a        org-roam-alias-add                         
-ok   line 3015  org      kbd   SPC m m o A        org-roam-alias-remove                      
-ok   line 3019  org      kbd   SPC m m o r        org-roam-ref-add                           
-ok   line 3019  org      kbd   SPC m m o R        org-roam-ref-remove                        
-ok   line 3023  org      kbd   SPC n r F          org-roam-ref-find                          
-ok   line 3034  org      kbd   SPC n r d t        org-roam-dailies-goto-today                
-ok   line 3036  org      kbd   SPC n r d T        org-roam-dailies-capture-today             
-ok   line 3038  org      kbd   SPC n r d y        org-roam-dailies-goto-yesterday            
-ok   line 3038  org      kbd   SPC n r d m        org-roam-dailies-goto-tomorrow             
-ok   line 3040  org      kbd   SPC n r d d        org-roam-dailies-goto-date                 
-ok   line 3041  org      kbd   SPC n r d b        org-roam-dailies-goto-previous-note        
-ok   line 3041  org      kbd   SPC n r d f        org-roam-dailies-goto-next-note            
-ok   line 3105  org      kbd   SPC h w            where-is                                   
+ok   line 313   org      kbd   TAB                org-cycle                                  
+ok   line 313   org      kbd   z a                +org/toggle-fold                           
+ok   line 322   org      kbd   z O                org-fold-show-subtree                      
+ok   line 326   org      kbd   z o                +org/open-fold                             
+ok   line 326   org      kbd   z c                +org/close-fold                            
+ok   line 330   org      kbd   S-TAB              org-shifttab                               
+ok   line 330   org      kbd   z A                org-shifttab                               
+ok   line 340   org      kbd   z M                +org/close-all-folds                       
+ok   line 340   org      kbd   z R                +org/open-all-folds                        
+ok   line 344   org      kbd   z m                +org/hide-next-fold-level                  
+ok   line 344   org      kbd   z r                +org/show-next-fold-level                  
+ok   line 370   org      kbd   ] ]                org-next-visible-heading                   
+ok   line 371   org      kbd   [ [                org-previous-visible-heading               
+ok   line 372   org      kbd   ] h                org-forward-heading-same-level             
+ok   line 372   org      kbd   C-j                org-forward-heading-same-level             
+ok   line 374   org      kbd   [ h                org-backward-heading-same-level            
+ok   line 374   org      kbd   C-k                org-backward-heading-same-level            
+ok   line 376   org      kbd   z u                outline-up-heading                         
+ok   line 378   org      kbd   SPC m .            consult-org-heading                        
+ok   line 380   org      kbd   SPC m /            consult-org-agenda                         
+ok   line 386   org      kbd   SPC m g c          org-clock-goto                             
+ok   line 387   org      kbd   SPC m g x          org-capture-goto-last-stored               
+ok   line 389   org      kbd   SPC m g r          org-refile-goto-last-stored                
+ok   line 394   org      kbd   g j                org-forward-element                        
+ok   line 394   org      kbd   g k                org-backward-element                       
+ok   line 396   org      kbd   g h                org-up-element                             
+ok   line 396   org      kbd   g l                org-down-element                           
+ok   line 398   org      kbd   g H                evil-org-top                               
+ok   line 407   org      kbd   C-RET              +org/insert-item-below                     
+ok   line 413   org      kbd   C-S-RET            +org/insert-item-above                     
+ok   line 417   org      ikbd  M-RET              org-meta-return                            
+ok   line 423   org      ikbd  M-S-RET            org-insert-todo-heading                    
+ok   line 427   org      kbd   C-M-RET            org-insert-subheading                      
+ok   line 431   org      kbd   M-h                org-metaleft                               
+ok   line 431   org      kbd   M-l                org-metaright                              
+ok   line 437   org      kbd   M-H                org-shiftmetaleft                          
+ok   line 437   org      kbd   M-L                org-shiftmetaright                         
+ok   line 442   org      kbd   M-k                org-metaup                                 
+ok   line 442   org      kbd   M-j                org-metadown                               
+ok   line 447   org      kbd   SPC m s d          org-cut-subtree                            
+ok   line 451   org      kbd   SPC m r r          org-refile                                 
+ok   line 455   org      kbd   SPC m s n          org-narrow-to-subtree                      
+ok   line 455   org      kbd   SPC m s N          widen                                      
+ok   line 459   org      kbd   SPC m s b          org-tree-to-indirect-buffer                
+ok   line 464   org      kbd   SPC m h            org-toggle-heading                         
+ok   line 503   org      kbd   SPC m s s          org-sparse-tree                            
+ok   line 508   org      kbd   SPC m s s r        org-occur                                  (via org-sparse-tree r)
+ok   line 559   org      kbd   TAB                org-cycle                                  
+ok   line 563   org      kbd   C-RET              +org/insert-item-below                     
+ok   line 563   org      kbd   C-S-RET            +org/insert-item-above                     
+ok   line 568   org      ikbd  M-RET              org-meta-return                            
+ok   line 574   org      ikbd  M-S-RET            org-insert-todo-heading                    
+ok   line 578   org      kbd   M-k                org-metaup                                 
+ok   line 578   org      kbd   M-j                org-metadown                               
+ok   line 584   org      kbd   M-h                org-metaleft                               
+ok   line 584   org      kbd   M-l                org-metaright                              
+ok   line 589   org      kbd   M-H                org-shiftmetaleft                          
+ok   line 589   org      kbd   M-L                org-shiftmetaright                         
+ok   line 594   org      kbd   RET                +org/dwim-at-point                         
+ok   line 594   org      kbd   SPC m x            org-toggle-checkbox                        
+ok   line 599   org      kbd   SPC m -            org-ctrl-c-minus                           
+ok   line 605   org      kbd   SPC m i            org-toggle-item                            
+ok   line 654   org      kbd   SPC m b c          org-table-create-or-convert-from-region    
+ok   line 671   org      kbd   SPC m b a          org-table-align                            
+ok   line 675   org      ikbd  TAB                org-table-next-field                       delegates
+ok   line 675   org      ikbd  C-l                org-table-next-field                       
+ok   line 680   org      ikbd  S-TAB              org-table-previous-field                   delegates
+ok   line 680   org      ikbd  C-h                org-table-previous-field                   
+ok   line 684   org      ikbd  RET                org-table-next-row                         delegates
+ok   line 684   org      ikbd  C-j                org-table-next-row                         
+ok   line 688   org      ikbd  C-k                +org/table-previous-row                    
+ok   line 692   org      kbd   RET                +org/dwim-at-point                         
+ok   line 697   org      kbd   C-S-k              org-shiftup                                
+ok   line 697   org      kbd   C-S-j              org-shiftdown                              
+ok   line 697   org      kbd   C-S-h              org-shiftleft                              
+ok   line 697   org      kbd   C-S-l              org-shiftright                             
+ok   line 707   org      kbd   M-h                org-metaleft                               
+ok   line 707   org      kbd   M-l                org-metaright                              
+ok   line 711   org      kbd   M-H                org-shiftmetaleft                          
+ok   line 711   org      kbd   SPC m b d c        org-table-delete-column                    
+ok   line 715   org      kbd   M-L                org-shiftmetaright                         
+ok   line 715   org      kbd   SPC m b i c        org-table-insert-column                    
+ok   line 719   org      kbd   M-k                org-metaup                                 
+ok   line 719   org      kbd   M-j                org-metadown                               
+ok   line 723   org      kbd   M-K                org-shiftmetaup                            
+ok   line 723   org      kbd   SPC m b d r        org-table-kill-row                         
+ok   line 727   org      kbd   M-J                org-shiftmetadown                          
+ok   line 727   org      kbd   SPC m b i r        org-table-insert-row                       
+ok   line 731   org      kbd   o                  evil-org-open-below                        
+ok   line 731   org      kbd   O                  evil-org-open-above                        
+ok   line 735   org      kbd   SPC m b -          org-table-insert-hline                     
+ok   line 735   org      kbd   SPC m b i h        org-table-insert-hline                     
+ok   line 740   org      kbd   SPC m b i H        org-table-hline-and-move                   
+ok   line 745   org      kbd   SPC m b s          org-table-sort-lines                       
+ok   line 752   org      kbd   SPC m b f          org-table-edit-formulas                    
+ok   line 752   org      kbd   SPC m b r          org-table-recalculate                      
+ok   line 756   org      kbd   SPC m b R          org-table-recalculate-buffer-tables        
+ok   line 760   org      kbd   SPC m b p          org-plot/gnuplot                           
+ok   line 789   org      kbd   SPC m l t          org-toggle-link-display                    
+ok   line 853   org      kbd   SPC n l            org-store-link                             
+ok   line 858   org      kbd   SPC m l l          org-insert-link                            
+ok   line 871   org      kbd   RET                +org/dwim-at-point                         
+ok   line 875   org      kbd   C-c C-o            org-open-at-point                          
+ok   line 877   org      kbd   C-o                better-jumper-jump-backward                
+ok   line 881   org      kbd   ] l                org-next-link                              
+ok   line 881   org      kbd   [ l                org-previous-link                          
+ok   line 885   org      kbd   SPC m l y          +org/yank-link                             
+ok   line 885   org      kbd   SPC m l d          +org/remove-link                           
+ok   line 890   org      kbd   SPC m l S          org-insert-last-stored-link                
+ok   line 894   org      kbd   SPC m l c          org-cliplink                               
+ok   line 899   org      kbd   SPC m l i          org-id-store-link                          
+ok   line 903   org      kbd   SPC m I            org-id-get-create                          
+ok   line 933   org      kbd   SPC m t            org-todo                                   
+ok   line 943   org      kbd   RET                +org/dwim-at-point                         
+ok   line 947   org      kbd   C-S-l              org-shiftright                             
+ok   line 947   org      kbd   C-S-h              org-shiftleft                              
+ok   line 952   org      kbd   SPC m s s t        org-show-todo-tree                         (via org-sparse-tree t)
+ok   line 958   org      kbd   SPC n t            org-todo-list                              
+ok   line 964   org      ikbd  M-S-RET            org-insert-todo-heading                    
+ok   line 1034  org      kbd   SPC u SPC m t      org-todo                                   
+ok   line 1110  org      kbd   SPC m p p          org-priority                               
+ok   line 1116  org      kbd   SPC m p u          org-priority-up                            
+ok   line 1116  org      kbd   SPC m p d          org-priority-down                          
+ok   line 1171  org      kbd   RET                +org/dwim-at-point                         
+ok   line 1171  org      kbd   SPC m x            org-toggle-checkbox                        
+ok   line 1175  org      kbd   SPC u SPC m x      org-toggle-checkbox                        
+ok   line 1179  org      ikbd  M-S-RET            org-insert-todo-heading                    
+ok   line 1235  org      kbd   SPC m q            org-set-tags-command                       
+ok   line 1293  org      kbd   C-c C-x q          org-toggle-tags-groups                     
+ok   line 1300  org      kbd   SPC m s s m        org-match-sparse-tree                      (via org-sparse-tree m)
+ok   line 1306  org      kbd   SPC n m            org-tags-view                              
+ok   line 1311  org      kbd   SPC n a M          org-tags-view                              (via org-agenda M)
+ok   line 1369  org      kbd   SPC m o            org-set-property                           
+ok   line 1495  org      kbd   SPC m d t          org-timestamp                              
+ok   line 1503  org      kbd   SPC m d T          org-timestamp-inactive                     
+ok   line 1508  org      kbd   C-S-h              org-shiftleft                              
+ok   line 1508  org      kbd   C-S-l              org-shiftright                             
+ok   line 1512  org      kbd   C-S-k              org-shiftup                                
+ok   line 1512  org      kbd   C-S-j              org-shiftdown                              
+ok   line 1525  org      kbd   RET                +org/dwim-at-point                         
+ok   line 1553  org      kbd   SPC m d d          org-deadline                               
+ok   line 1573  org      kbd   SPC m d s          org-schedule                               
+ok   line 1612  org      kbd   SPC m c i          org-clock-in                               
+ok   line 1619  org      kbd   SPC m c o          org-clock-out                              
+ok   line 1626  org      kbd   SPC n c            +org/toggle-last-clock                     
+ok   line 1631  org      kbd   SPC m c e          org-clock-modify-effort-estimate           
+ok   line 1635  org      kbd   SPC m c c          org-clock-cancel                           
+ok   line 1635  org      kbd   SPC n C            org-clock-cancel                           
+ok   line 1640  org      kbd   SPC m c g          org-clock-goto                             
+ok   line 1640  org      kbd   SPC n o            org-clock-goto                             
+ok   line 1646  org      kbd   SPC m c R          org-clock-report                           
+ok   line 1690  capture  kbd   SPC X              org-capture                                
+ok   line 1690  capture  kbd   SPC n n            org-capture                                
+ok   line 1703  capture  kbd   C-c C-c            org-capture-finalize                       
+ok   line 1703  capture  kbd   Z Z                org-capture-finalize                       
+ok   line 1709  capture  kbd   C-c C-w            org-capture-refile                         
+ok   line 1715  capture  kbd   C-c C-k            org-capture-kill                           
+ok   line 1715  capture  kbd   Z Q                org-capture-kill                           
+ok   line 1720  capture  kbd   SPC n N            org-capture-goto-target                    
+ok   line 1773  org      kbd   SPC m r r          org-refile                                 
+ok   line 1784  org      kbd   SPC m r .          +org/refile-to-current-file                
+ok   line 1784  org      kbd   SPC m r f          +org/refile-to-file                        
+ok   line 1788  org      kbd   SPC m r l          +org/refile-to-last-location               
+ok   line 1792  org      kbd   SPC m r o          +org/refile-to-other-window                
+ok   line 1792  org      kbd   SPC m r O          +org/refile-to-other-buffer                
+ok   line 1796  org      kbd   SPC m r v          +org/refile-to-visible                     
+ok   line 1801  org      kbd   SPC m r c          +org/refile-to-running-clock               
+ok   line 1805  org      kbd   SPC u SPC m r r    org-refile                                 
+ok   line 1809  org      kbd   SPC m g r          org-refile-goto-last-stored                
+ok   line 1813  org      kbd   C-c M-w            org-refile-copy                            
+ok   line 1831  org      kbd   SPC m A            org-archive-subtree-default                
+ok   line 1831  org      kbd   SPC m s A          org-archive-subtree-default                
+ok   line 1836  org      kbd   C-c $              org-archive-subtree                        
+ok   line 1889  org      kbd   C-c [              org-agenda-file-to-front                   
+ok   line 1893  org      kbd   C-c ]              org-remove-file                            
+ok   line 1897  org      kbd   C-'                org-cycle-agenda-files                     
+ok   line 1948  org      kbd   SPC n a a          org-agenda-list                            (via org-agenda a)
+ok   line 1993  org      kbd   SPC n t            org-todo-list                              
+ok   line 1993  org      kbd   SPC m T            org-todo-list                              
+ok   line 1998  org      kbd   SPC n a T          org-todo-list                              (via org-agenda T)
+ok   line 2013  org      kbd   SPC n m            org-tags-view                              
+ok   line 2021  org      kbd   SPC n a M          org-tags-view                              (via org-agenda M)
+ok   line 2061  org      kbd   SPC n v            org-search-view                            
+ok   line 2080  org      kbd   SPC n s            +default/org-notes-search                  
+ok   line 2107  agenda   kbd   j                  org-agenda-next-line                       
+ok   line 2107  agenda   kbd   k                  org-agenda-previous-line                   
+ok   line 2111  agenda   kbd   g j                org-agenda-next-item                       
+ok   line 2111  agenda   kbd   C-j                org-agenda-next-item                       
+ok   line 2111  agenda   kbd   g k                org-agenda-previous-item                   
+ok   line 2111  agenda   kbd   C-k                org-agenda-previous-item                   
+ok   line 2121  agenda   kbd   C-SPC              org-agenda-show-and-scroll-up              
+ok   line 2126  agenda   kbd   TAB                org-agenda-goto                            
+ok   line 2126  agenda   kbd   S-RET              org-agenda-goto                            
+ok   line 2130  agenda   kbd   RET                org-agenda-switch-to                       
+ok   line 2140  agenda   kbd   o                  delete-other-windows                       
+ok   line 2144  agenda   kbd   g D d              org-agenda-day-view                        (via org-agenda-view-mode-dispatch d)
+ok   line 2144  agenda   kbd   g D w              org-agenda-week-view                       (via org-agenda-view-mode-dispatch w)
+ok   line 2149  agenda   kbd   ]                  org-agenda-later                           
+ok   line 2155  agenda   kbd   [                  org-agenda-earlier                         
+ok   line 2159  agenda   kbd   .                  org-agenda-goto-today                      
+ok   line 2163  agenda   kbd   g d                org-agenda-goto-date                       
+ok   line 2167  agenda   kbd   g D r              org-agenda-clockreport-mode                (via org-agenda-view-mode-dispatch r)
+ok   line 2167  agenda   kbd   c r                org-agenda-clockreport-mode                
+ok   line 2171  agenda   kbd   g D l              org-agenda-log-mode                        (via org-agenda-view-mode-dispatch l)
+ok   line 2179  agenda   kbd   s t                org-agenda-filter-by-tag                   
+ok   line 2179  agenda   kbd   s c                org-agenda-filter-by-category              
+ok   line 2179  agenda   kbd   s r                org-agenda-filter-by-regexp                
+ok   line 2182  agenda   kbd   S                  org-agenda-filter-remove-all               
+ok   line 2184  agenda   kbd   g r                org-agenda-redo                            
+ok   line 2184  agenda   kbd   g R                org-agenda-redo-all                        
+ok   line 2189  agenda   kbd   C-x C-s            org-save-all-org-buffers                   
+ok   line 2200  agenda   kbd   t                  org-agenda-todo                            
+ok   line 2205  agenda   kbd   u                  org-agenda-undo                            
+ok   line 2209  agenda   kbd   d d                org-agenda-kill                            
+ok   line 2214  agenda   kbd   SPC m r            org-agenda-refile                          
+ok   line 2218  agenda   kbd   d A                org-agenda-archive                         
+ok   line 2222  agenda   kbd   SPC m d s          org-agenda-schedule                        
+ok   line 2227  agenda   kbd   SPC m d d          org-agenda-deadline                        
+ok   line 2232  agenda   kbd   L                  org-agenda-do-date-later                   
+ok   line 2232  agenda   kbd   H                  org-agenda-do-date-earlier                 
+ok   line 2237  agenda   kbd   K                  org-agenda-priority-up                     
+ok   line 2237  agenda   kbd   J                  org-agenda-priority-down                   
+ok   line 2241  agenda   kbd   c t                org-agenda-set-tags                        
+ok   line 2241  agenda   kbd   SPC m q            org-agenda-set-tags                        
+ok   line 2245  agenda   kbd   a                  org-agenda-add-note                        
+ok   line 2249  agenda   kbd   m                  org-agenda-bulk-toggle                     
+ok   line 2249  agenda   kbd   x                  org-agenda-bulk-action                     
+ok   line 2253  agenda   kbd   I                  org-agenda-clock-in                        
+ok   line 2257  agenda   kbd   O                  org-agenda-clock-out                       
+ok   line 2261  agenda   kbd   X                  org-agenda-clock-cancel                    
+ok   line 2265  agenda   kbd   c g                org-agenda-clock-goto                      
+ok   line 2275  agenda   kbd   q                  org-agenda-quit                            
+ok   line 2275  agenda   kbd   Z Z                org-agenda-quit                            
+ok   line 2279  agenda   kbd   Z Q                org-agenda-exit                            
+ok   line 2451  org      kbd   SPC m '            org-edit-special                           
+ok   line 2476  org      kbd   z i                org-toggle-inline-images                   
+ok   line 2496  org      kbd   SPC m f            org-footnote-action                        
+ok   line 2504  org      kbd   RET                +org/dwim-at-point                         
+ok   line 2526  org      kbd   SPC m e            org-export-dispatch                        
+ok   line 2535  org      kbd   SPC n y            +org/export-to-clipboard                   
+ok   line 2536  org      kbd   SPC n Y            +org/export-to-clipboard-as-rich-text      
+ok   line 2614  org      kbd   C-c ;              org-toggle-comment                         
+ok   line 2628  org      kbd   SPC m e t a        org-ascii-export-to-ascii                  (via org-export-dispatch t a)
+ok   line 2628  org      kbd   SPC m e t u        org-ascii-export-to-ascii                  (via org-export-dispatch t u)
+ok   line 2643  org      kbd   SPC m e h h        org-html-export-to-html                    (via org-export-dispatch h h)
+ok   line 2680  org      kbd   SPC m e l l        org-latex-export-to-latex                  (via org-export-dispatch l l)
+ok   line 2685  org      kbd   SPC m e l p        org-latex-export-to-pdf                    (via org-export-dispatch l p)
+ok   line 2725  org      kbd   SPC m e c f        org-icalendar-export-to-ics                (via org-export-dispatch c f)
+ok   line 2730  org      kbd   SPC m e c c        org-icalendar-combine-agenda-files         (via org-export-dispatch c c)
+ok   line 2768  org      kbd   SPC m P p          org-publish                                
+ok   line 2773  org      kbd   SPC m P P          org-publish-current-project                
+ok   line 2777  org      kbd   SPC m P f          org-publish-current-file                   
+ok   line 2781  org      kbd   SPC m P a          org-publish-all                            
+ok   line 2823  org      kbd   SPC m '            org-edit-special                           
+ok   line 2873  org      kbd   RET                +org/dwim-at-point                         
+ok   line 2873  org      kbd   C-c C-c            org-ctrl-c-ctrl-c                          
+ok   line 2878  org      kbd   SPC m k            org-babel-remove-result                    
+ok   line 2882  org      kbd   ] c                org-babel-next-src-block                   
+ok   line 2882  org      kbd   [ c                org-babel-previous-src-block               
+ok   line 2956  org      kbd   SPC m k            org-babel-remove-result                    
+ok   line 2957  org      kbd   SPC m K            +org/remove-result-blocks                  
+ok   line 2979  org      kbd   C-c C-v t          org-babel-tangle                           
+ok   line 3014  org      kbd   C-c C-,            org-insert-structure-template              
+ok   line 3014  org      kbd   C-c C-x s          org-insert-structure-template              
+ok   line 3089  org      kbd   SPC n r s          org-roam-db-sync                           
+ok   line 3107  org      kbd   SPC n r f          org-roam-node-find                         
+ok   line 3114  org      kbd   SPC n r n          org-roam-capture                           
+ok   line 3118  org      kbd   SPC m m I          org-id-get-create                          
+ok   line 3123  org      kbd   SPC m m r          org-roam-refile                            
+ok   line 3127  org      kbd   SPC n r a          org-roam-node-random                       
+ok   line 3136  org      kbd   SPC n r i          org-roam-node-insert                       
+ok   line 3136  org      ikbd  M-SPC n r i        org-roam-node-insert                       
+ok   line 3142  org      kbd   RET                +org/dwim-at-point                         
+ok   line 3142  org      kbd   C-o                better-jumper-jump-backward                
+ok   line 3146  org      kbd   SPC n r r          org-roam-buffer-toggle                     
+ok   line 3156  org      rkbd  RET                org-roam-buffer-visit-thing                
+ok   line 3157  org      rkbd  C-j                magit-section-forward                      
+ok   line 3157  org      rkbd  C-k                magit-section-backward                     
+ok   line 3159  org      rkbd  z a                magit-section-toggle                       
+ok   line 3166  org      kbd   SPC m m o t        org-roam-tag-add                           
+ok   line 3166  org      kbd   SPC m m o T        org-roam-tag-remove                        
+ok   line 3171  org      kbd   SPC m m o a        org-roam-alias-add                         
+ok   line 3171  org      kbd   SPC m m o A        org-roam-alias-remove                      
+ok   line 3175  org      kbd   SPC m m o r        org-roam-ref-add                           
+ok   line 3175  org      kbd   SPC m m o R        org-roam-ref-remove                        
+ok   line 3179  org      kbd   SPC n r F          org-roam-ref-find                          
+ok   line 3190  org      kbd   SPC n r d t        org-roam-dailies-goto-today                
+ok   line 3192  org      kbd   SPC n r d T        org-roam-dailies-capture-today             
+ok   line 3194  org      kbd   SPC n r d y        org-roam-dailies-goto-yesterday            
+ok   line 3194  org      kbd   SPC n r d m        org-roam-dailies-goto-tomorrow             
+ok   line 3196  org      kbd   SPC n r d d        org-roam-dailies-goto-date                 
+ok   line 3197  org      kbd   SPC n r d b        org-roam-dailies-goto-previous-note        
+ok   line 3197  org      kbd   SPC n r d f        org-roam-dailies-goto-next-note            
+ok   line 3242  journal  kbd   SPC n j j          org-journal-new-entry                      
+ok   line 3248  journal  kbd   SPC n j J          org-journal-new-scheduled-entry            
+ok   line 3252  journal  kbd   SPC n j s          org-journal-search-forever                 
+ok   line 3258  journal  kbd   SPC m j n          org-journal-next-entry                     
+ok   line 3258  journal  kbd   SPC m j p          org-journal-previous-entry                 
+ok   line 3262  journal  kbd   SPC m s w          org-journal-search-calendar-week           
+ok   line 3262  journal  kbd   SPC m s m          org-journal-search-calendar-month          
+ok   line 3262  journal  kbd   SPC m s y          org-journal-search-calendar-year           
+ok   line 3312  org      kbd   SPC h w            where-is                                   
 
-315 bindings checked, 0 mismatches (Emacs 29.3, Org 9.8.13)
+403 bindings, 0 skipped because a flag is off, 0 mismatches (Emacs 29.3, Org 9.8.13)

@@ -43,6 +43,7 @@ body.ref #table-of-contents a{text-decoration:none}}
 <li><a href="#copying">Copying</a></li>
 <li><a href="#history">History</a></li>
 <li><a href="#introduction">Introduction</a></li>
+<li><a href="#cheat-sheet">Cheat Sheet</a></li>
 <li><a href="#document-structure">Document Structure</a>
 <ul>
 <li><a href="#headlines">Headlines</a></li>
@@ -128,6 +129,7 @@ body.ref #table-of-contents a{text-decoration:none}}
 <li><a href="#tags-aliases-and-references">Tags, aliases and references</a></li>
 <li><a href="#dailies">Dailies</a></li>
 <li><a href="#org-roam-and-the-agenda">Org-roam and the agenda</a></li>
+<li><a href="#another-diary-org-journal">Another diary: org-journal</a></li>
 </ul>
 </li>
 <li><a href="#from-stock-keys-to-doom-keys">From stock keys to Doom keys</a></li>
@@ -178,7 +180,7 @@ developers, the Free Software Foundation, or the Doom Emacs project.
 of this repository.  Adapted by Claude Opus 5.6 (Anthropic).  Keys,
 defaults and setup instructions were replaced with those of Doom Emacs;
 the sections &ldquo;How to read the keys&rdquo; and &ldquo;Text objects&rdquo; and the chapters
-&ldquo;Org-roam&rdquo;, &ldquo;From stock keys to Doom keys&rdquo; and &ldquo;Known problems&rdquo; were
+&ldquo;Cheat Sheet&rdquo;, &ldquo;Org-roam&rdquo;, &ldquo;From stock keys to Doom keys&rdquo; and &ldquo;Known problems&rdquo; were
 added.  Based on commit <code>a58ac34</code> of the Org repository.</dd>
 <dt>2004&ndash;2026</dt><dd><i>Org Mode Compact Guide</i>, by the Org Mode Developers,
 published by the Free Software Foundation, Inc.  Available at
@@ -339,6 +341,394 @@ them without Doom, then see the <a href="https://orgmode.org/manual/Feedback.htm
 </div>
 </div>
 </div>
+<div id="outline-container-cheat-sheet" class="outline-2">
+<h2 id="cheat-sheet">Cheat Sheet</h2>
+<div class="outline-text-2" id="text-cheat-sheet">
+<p>
+The keys worth learning first.  They are meant for Normal state; the title of
+each table leads to the chapter that explains them.  If you forget the rest,
+<kbd>SPC m</kbd> in an Org file and <kbd>SPC n</kbd> anywhere open menus that list it.
+</p>
+
+<p>
+<b><a href="#capture-refile-archive">Write things down and find them</a></b>
+</p>
+
+<table>
+
+
+<colgroup>
+<col  class="org-left">
+
+<col  class="org-left">
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">What</th>
+<th scope="col" class="org-left">Keys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Write down a task or a note, from anywhere</td>
+<td class="org-left"><kbd>SPC X</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Finish it / throw it away</td>
+<td class="org-left"><kbd>C-c C-c</kbd> / <kbd>C-c C-k</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Open a file from your notes folder</td>
+<td class="org-left"><kbd>SPC n f</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Search the text of all notes</td>
+<td class="org-left"><kbd>SPC n s</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Move an entry to another heading or file</td>
+<td class="org-left"><kbd>SPC m r r</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Archive a finished tree</td>
+<td class="org-left"><kbd>SPC m A</kbd></td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<b><a href="#motion">Move and fold</a></b>
+</p>
+
+<table>
+
+
+<colgroup>
+<col  class="org-left">
+
+<col  class="org-left">
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">What</th>
+<th scope="col" class="org-left">Keys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Fold or unfold a heading</td>
+<td class="org-left"><kbd>TAB</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Fold or unfold the whole file</td>
+<td class="org-left"><kbd>S-TAB</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Next / previous heading of the same level</td>
+<td class="org-left"><kbd>] h</kbd> / <kbd>[ h</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Up to the parent heading</td>
+<td class="org-left"><kbd>z u</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Go to a heading in this file / in all agenda files</td>
+<td class="org-left"><kbd>SPC m .</kbd> / <kbd>SPC m /</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Back to where you were</td>
+<td class="org-left"><kbd>C-o</kbd></td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<b><a href="#structure-editing">Headings and lists</a></b>
+</p>
+
+<table>
+
+
+<colgroup>
+<col  class="org-left">
+
+<col  class="org-left">
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">What</th>
+<th scope="col" class="org-left">Keys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">New heading or item below / above</td>
+<td class="org-left"><kbd>C-RET</kbd> / <kbd>C-S-RET</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Raise or lower the level of a heading</td>
+<td class="org-left"><kbd>M-h</kbd> / <kbd>M-l</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">The same with everything below it</td>
+<td class="org-left"><kbd>M-H</kbd> / <kbd>M-L</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Move a tree, item or table row up / down</td>
+<td class="org-left"><kbd>M-k</kbd> / <kbd>M-j</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Show only this tree / everything again</td>
+<td class="org-left"><kbd>SPC m s n</kbd> / <kbd>SPC m s N</kbd></td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<b><a href="#todo-items">Tasks</a></b>
+</p>
+
+<table>
+
+
+<colgroup>
+<col  class="org-left">
+
+<col  class="org-left">
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">What</th>
+<th scope="col" class="org-left">Keys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Set the state of a task</td>
+<td class="org-left"><kbd>SPC m t</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Priority</td>
+<td class="org-left"><kbd>SPC m p p</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Tags</td>
+<td class="org-left"><kbd>SPC m q</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Tick a checkbox; do the obvious thing at the cursor</td>
+<td class="org-left"><kbd>SPC m x</kbd> / <kbd>RET</kbd></td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<b><a href="#dates-and-times">Dates and time</a></b>
+</p>
+
+<table>
+
+
+<colgroup>
+<col  class="org-left">
+
+<col  class="org-left">
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">What</th>
+<th scope="col" class="org-left">Keys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Plan for a day / set a deadline</td>
+<td class="org-left"><kbd>SPC m d s</kbd> / <kbd>SPC m d d</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Insert a date / a date the agenda ignores</td>
+<td class="org-left"><kbd>SPC m d t</kbd> / <kbd>SPC m d T</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Start / stop the clock on a task</td>
+<td class="org-left"><kbd>SPC m c i</kbd> / <kbd>SPC m c o</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Go to the task that is being timed</td>
+<td class="org-left"><kbd>SPC n o</kbd></td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<b><a href="#hyperlinks">Links, tables, code</a></b>
+</p>
+
+<table>
+
+
+<colgroup>
+<col  class="org-left">
+
+<col  class="org-left">
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">What</th>
+<th scope="col" class="org-left">Keys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Remember a link to this place / insert a link</td>
+<td class="org-left"><kbd>SPC n l</kbd> / <kbd>SPC m l l</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Follow a link, run a code block</td>
+<td class="org-left"><kbd>RET</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Edit a code block in its own buffer</td>
+<td class="org-left"><kbd>SPC m '</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Insert a table / tidy it up</td>
+<td class="org-left"><kbd>SPC m b c</kbd> / <kbd>SPC m b a</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Insert a row / a column</td>
+<td class="org-left"><kbd>SPC m b i r</kbd> / <kbd>SPC m b i c</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Export to HTML, PDF and others</td>
+<td class="org-left"><kbd>SPC m e</kbd></td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<b><a href="#agenda-views">The agenda</a></b>
+</p>
+
+<table>
+
+
+<colgroup>
+<col  class="org-left">
+
+<col  class="org-left">
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">What</th>
+<th scope="col" class="org-left">Keys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Open the agenda menu, from anywhere</td>
+<td class="org-left"><kbd>SPC n a</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Open the task under the cursor</td>
+<td class="org-left"><kbd>RET</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Set its state</td>
+<td class="org-left"><kbd>t</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">One day later / earlier</td>
+<td class="org-left"><kbd>L</kbd> / <kbd>H</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Next / previous week or day</td>
+<td class="org-left"><kbd>]</kbd> / <kbd>[</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Go to today</td>
+<td class="org-left"><kbd>.</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Refresh / leave</td>
+<td class="org-left"><kbd>g r</kbd> / <kbd>q</kbd></td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<b><a href="#org-roam">Org-roam</a></b>
+</p>
+
+<table>
+
+
+<colgroup>
+<col  class="org-left">
+
+<col  class="org-left">
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">What</th>
+<th scope="col" class="org-left">Keys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Find a note or create it</td>
+<td class="org-left"><kbd>SPC n r f</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Insert a link to a note</td>
+<td class="org-left"><kbd>SPC n r i</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Show what links here</td>
+<td class="org-left"><kbd>SPC n r r</kbd></td>
+</tr>
+
+<tr>
+<td class="org-left">Today&rsquo;s note</td>
+<td class="org-left"><kbd>SPC n r d t</kbd></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
 <div id="outline-container-document-structure" class="outline-2">
 <h2 id="document-structure">Document Structure</h2>
 <div class="outline-text-2" id="text-document-structure">
@@ -361,7 +751,7 @@ Org start on the left margin<sup><a id="fnr.1" class="footref" href="#fn.1" role
 a space.  For example:
 </p>
 
-<pre class="example" id="org2b015b3">
+<pre class="example" id="orgbf1eec8">
 * First (top) level headline
 ** Second level
 *** Third level
@@ -470,6 +860,19 @@ agenda files.</dd>
 </dl>
 
 <p>
+More places to jump to are under <kbd>SPC m g</kbd>.  <kbd>SPC m g g</kbd> and
+<kbd>SPC m g G</kbd> do the same as the two keys above.
+</p>
+
+<dl class="org-dl">
+<dt><kbd>SPC m g c</kbd> (<code>org-clock-goto</code>)</dt><dd>The task that is being timed.</dd>
+<dt><kbd>SPC m g x</kbd> (<code>org-capture-goto-last-stored</code>)</dt><dd>The entry you captured
+last.</dd>
+<dt><kbd>SPC m g r</kbd> (<code>org-refile-goto-last-stored</code>)</dt><dd>The entry you refiled
+last.</dd>
+</dl>
+
+<p>
 A second family moves by <i>element</i> (paragraph, list, table, heading):
 </p>
 
@@ -517,6 +920,9 @@ same level.</dd>
 <dt><kbd>SPC m r r</kbd> (<code>org-refile</code>)</dt><dd>Refile entry or region to a different location.  See <a href="#refile-and-copy">Refile and Copy</a>.</dd>
 
 <dt><kbd>SPC m s n</kbd> (<code>org-narrow-to-subtree</code>), <kbd>SPC m s N</kbd> (<code>widen</code>)</dt><dd>Narrow buffer to current subtree and widen it again.</dd>
+
+<dt><kbd>SPC m s b</kbd> (<code>org-tree-to-indirect-buffer</code>)</dt><dd>Open the current subtree in a buffer of its own.  It is the same text: changes
+appear in both places.  Close it with <kbd>SPC b k</kbd> to return to the file.</dd>
 
 <dt><kbd>SPC m h</kbd> (<code>org-toggle-heading</code>)</dt><dd>Turn a line of text into a heading, or back.</dd>
 </dl>
@@ -646,7 +1052,7 @@ its bullet/number, or less.  A list ends when all items are closed, or
 before two blank lines.  An example:
 </p>
 
-<pre class="example" id="org0205de3">
+<pre class="example" id="org086c875">
 * Lord of the Rings
   My favorite scenes are (in this order)
   1. The attack of the Rohirrim
@@ -712,7 +1118,7 @@ as the first non-whitespace character is considered part of a table.
 <code>|</code> is also the column separator.  A table might look like this:
 </p>
 
-<pre class="example" id="orgd503b64">
+<pre class="example" id="orgf281756">
 | Name  | Phone | Age |
 |-------+-------+-----|
 | Peter |  1234 |  17 |
@@ -808,7 +1214,7 @@ cell.  In a terminal, use <kbd>S-UP</kbd> and friends in Normal state.</dd>
 
 <dt><kbd>o</kbd> (<code>evil-org-open-below</code>), <kbd>O</kbd> (<code>evil-org-open-above</code>)</dt><dd>Insert a new row below or above and start typing in it.</dd>
 
-<dt><kbd>SPC m b -</kbd> (<code>org-table-insert-hline</code>)</dt><dd>Insert a horizontal line below current row.  With a prefix argument
+<dt><kbd>SPC m b -</kbd>, <kbd>SPC m b i h</kbd> (<code>org-table-insert-hline</code>)</dt><dd>Insert a horizontal line below current row.  With a prefix argument
 (<kbd>SPC u</kbd>), the line is created above the current line.</dd>
 
 <dt><kbd>SPC m b i H</kbd> (<code>org-table-hline-and-move</code>)</dt><dd>Insert a horizontal line below current row, and move the point into
@@ -820,6 +1226,12 @@ range between the nearest horizontal separator lines, or the entire
 table.</dd>
 
 <dt><kbd>SPC m b f</kbd> (<code>org-table-edit-formulas</code>), <kbd>SPC m b r</kbd> (<code>org-table-recalculate</code>)</dt><dd>Edit the formulas of the table, or recalculate the current row.</dd>
+
+<dt><kbd>SPC m b R</kbd> (<code>org-table-recalculate-buffer-tables</code>)</dt><dd>Recalculate all tables of the file.</dd>
+
+<dt><kbd>SPC m b p</kbd> (<code>org-plot/gnuplot</code>)</dt><dd>Draw a graph of the table.  This needs the <code>+gnuplot</code> flag on the <code>org</code> line in
+<code>init.el</code>, and the program Gnuplot.  A <code>#+PLOT:</code> line above the table says what
+to draw.</dd>
 </dl>
 </div>
 </div>
@@ -1056,6 +1468,15 @@ toggles the inline preview instead; use <kbd>C-c C-o</kbd>
 
 <dt><kbd>SPC m l y</kbd> (<code>+org/yank-link</code>), <kbd>SPC m l d</kbd> (<code>+org/remove-link</code>)</dt><dd>Copy the address of the link at point, or unlink it and keep the
 text.</dd>
+
+<dt><kbd>SPC m l S</kbd> (<code>org-insert-last-stored-link</code>)</dt><dd>Insert the link you stored last, without asking.</dd>
+
+<dt><kbd>SPC m l c</kbd> (<code>org-cliplink</code>)</dt><dd>Turn the web address on the clipboard into a link, with the title of the page
+as its description.  Doom looks the title up on the web.</dd>
+
+<dt><kbd>SPC m l i</kbd> (<code>org-id-store-link</code>)</dt><dd>Store a link to the current heading by its <code>ID</code>, and create the <code>ID</code> if there is
+none.  Such a link still works after the heading is renamed or moved to another
+file.  <kbd>SPC m I</kbd> (<code>org-id-get-create</code>) only creates the <code>ID</code>.</dd>
 </dl>
 </div>
 </div>
@@ -1212,7 +1633,7 @@ To define TODO keywords that are valid only in a single file, use the
 following text anywhere in the file.
 </p>
 
-<pre class="example" id="org93d0a9e">
+<pre class="example" id="org0c755f6">
 #+TODO: TODO(t) | DONE(d)
 #+TODO: REPORT(r) BUG(b) KNOWNCAUSE(k) | FIXED(f)
 #+TODO: | CANCELED(c)
@@ -1355,7 +1776,7 @@ cookies are updated each time the TODO status of a child changes, or
 when pressing <kbd>RET</kbd> on the cookie.  For example:
 </p>
 
-<pre class="example" id="org14bc367">
+<pre class="example" id="org9170085">
 * Organize Party [33%]
 ** TODO Call people [1/2]
 *** TODO Peter
@@ -1379,7 +1800,7 @@ a task into a number of simple steps.
 Here is an example of a checkbox list.
 </p>
 
-<pre class="example" id="org5f74918">
+<pre class="example" id="orgc7cabd9">
 * TODO Organize party [2/4]
   - [-] call people [1/2]
     - [ ] Peter
@@ -1437,7 +1858,7 @@ a heading has a certain tag, all subheadings inherit the tag as well.
 For example, in the list
 </p>
 
-<pre class="example" id="orga69febe">
+<pre class="example" id="org84ddf53">
 * Meeting with the French group      :work:
 ** Summary by Frank                  :boss:notes:
 *** TODO Prepare slides for him      :action:
@@ -1591,7 +2012,7 @@ specified on a single line, with the key (surrounded by colons) first,
 and the value after it:
 </p>
 
-<pre class="example" id="org8db088b">
+<pre class="example" id="orgd9d0649">
 * CD collection
 ** Classic
 *** Goldberg Variations
@@ -1613,7 +2034,7 @@ with the CD collection, we can pre-define publishers and the number of
 disks in a box like this:
 </p>
 
-<pre class="example" id="org0efc7bd">
+<pre class="example" id="org64e07ed">
 * CD collection
   :PROPERTIES:
   :NDisks_ALL:  1 2 3 4
@@ -1686,7 +2107,7 @@ just like writing down an appointment or event in a paper agenda.
 There can be multiple timestamps in an item.
 </p>
 
-<pre class="example" id="org7446c5b">
+<pre class="example" id="org49b747e">
 * Meet Peter at the movies
   &lt;2006-11-01 Wed 19:15&gt;
 * Discussion on climate change
@@ -1703,7 +2124,7 @@ a certain interval of N hours (h), days (d), weeks (w), months (m),
 or years (y).  The following shows up in the agenda every Wednesday:
 </p>
 
-<pre class="example" id="org6cc08a1">
+<pre class="example" id="org33725fd">
 * Pick up Sam at school
   &lt;2007-05-16 Wed 12:30 +1w&gt;
 </pre></dd>
@@ -1714,7 +2135,7 @@ special expression diary entries implemented in the Emacs Calendar
 package.  For example, with optional time:
 </p>
 
-<pre class="example" id="orga6b1b69">
+<pre class="example" id="orgc72cfca">
 * 22:00-23:00 The nerd meeting on every 2nd Thursday of the month
   &lt;%%(diary-float t 4 2)&gt;
 </pre></dd>
@@ -1723,7 +2144,7 @@ package.  For example, with optional time:
 Time range is a timestamp having two time units connected by <code>-</code>
 </p>
 
-<pre class="example" id="org36069b8">
+<pre class="example" id="orgf3f9f07">
 * Discussion on climate change
   &lt;2006-11-02 Thu 10:00-12:00&gt;
 </pre></dd>
@@ -1736,7 +2157,7 @@ specifies just the dates of the range while the second example
 specifies a time range for each date.
 </p>
 
-<pre class="example" id="orgca9a034">
+<pre class="example" id="orgc59e6cd">
 ** Meeting in Amsterdam
    &lt;2004-08-23 Mon&gt;--&lt;2004-08-26 Thu&gt;
 ** This weeks committee meetings
@@ -1749,7 +2170,7 @@ angular ones.  These timestamps are inactive in the sense that they
 do <i>not</i> trigger an entry to show up in the agenda.
 </p>
 
-<pre class="example" id="orgc1f3ad3">
+<pre class="example" id="orga467534">
 * Gillian comes late for the fifth time
   [2006-11-01 Wed]
 </pre></dd>
@@ -1873,7 +2294,7 @@ before the due date, and continuing until the entry is marked as
 done.  An example:
 </p>
 
-<pre class="example" id="org5037b73">
+<pre class="example" id="org7ddfd42">
 *** TODO write article about the Earth for the Guide
     DEADLINE: &lt;2004-02-29 Sun&gt;
     The editor in charge is [[bbdb:Ford Prefect]]
@@ -1896,7 +2317,7 @@ compilation for <i>today</i>, until the entry is marked as done, i.e.,
 the task is automatically forwarded until completed.
 </p>
 
-<pre class="example" id="orgd79b67a">
+<pre class="example" id="org6ea9117">
 *** TODO Call Trillian for a date on New Years Eve.
     SCHEDULED: &lt;2004-12-25 Sat&gt;
 </pre></dd>
@@ -1908,7 +2329,7 @@ organize such tasks using a so-called repeater in a <code>DEADLINE</code>,
 <code>SCHEDULED</code>, or plain timestamps.  In the following example:
 </p>
 
-<pre class="example" id="org6c806d5">
+<pre class="example" id="org12b5a0b">
 ** TODO Pay the rent
    DEADLINE: &lt;2005-10-01 Sat +1m&gt;
 </pre>
@@ -1939,7 +2360,8 @@ same location where the clock was last started.  It also directly
 computes the resulting time and inserts it after the time range as
 <code>=&gt;HH:MM</code>.</dd>
 
-<dt><kbd>SPC n c</kbd> (<code>+org/toggle-last-clock</code>)</dt><dd>From any buffer: stop the running clock, or restart the last one.</dd>
+<dt><kbd>SPC n c</kbd> (<code>+org/toggle-last-clock</code>)</dt><dd>From any buffer: stop the running clock, or restart the last one.  In an Org
+file <kbd>SPC m c l</kbd> does the same.</dd>
 
 <dt><kbd>SPC m c e</kbd> (<code>org-clock-modify-effort-estimate</code>)</dt><dd>Update the effort estimate for the current clock task.</dd>
 
@@ -2168,6 +2590,15 @@ agenda files are considered to be targets.  See the variable
 
 <dt><kbd>SPC m r .</kbd> (<code>+org/refile-to-current-file</code>), <kbd>SPC m r f</kbd> (<code>+org/refile-to-file</code>)</dt><dd>Refile only within this file, or to a file you choose.</dd>
 
+<dt><kbd>SPC m r l</kbd> (<code>+org/refile-to-last-location</code>)</dt><dd>Refile to the same place as last time.  Handy when you sort a long list.</dd>
+
+<dt><kbd>SPC m r o</kbd> (<code>+org/refile-to-other-window</code>), <kbd>SPC m r O</kbd> (<code>+org/refile-to-other-buffer</code>)</dt><dd>Refile to an Org file that is visible in another window, or to any open one.</dd>
+
+<dt><kbd>SPC m r v</kbd> (<code>+org/refile-to-visible</code>)</dt><dd>Refile below a heading that you can see: a label appears on each, and you type
+the label.</dd>
+
+<dt><kbd>SPC m r c</kbd> (<code>+org/refile-to-running-clock</code>)</dt><dd>Refile below the task that is being timed.</dd>
+
 <dt><kbd>SPC u SPC m r r</kbd> (<code>org-refile</code>)</dt><dd>Use the refile interface to jump to a heading.</dd>
 
 <dt><kbd>SPC m g r</kbd> (<code>org-refile-goto-last-stored</code>)</dt><dd>Jump to the location where <code>org-refile</code> last moved a tree to.</dd>
@@ -2328,7 +2759,7 @@ Org mode understands the syntax of the diary and allows you to use
 diary expression entries directly in Org files:
 </p>
 
-<pre class="example" id="org139f685">
+<pre class="example" id="orgae7cd2d">
 * Holidays
   :PROPERTIES:
   :CATEGORY: Holiday
@@ -2518,6 +2949,8 @@ week.</dd>
 
 <dt><kbd>g d</kbd> (<code>org-agenda-goto-date</code>)</dt><dd>Prompt for a date and go there.</dd>
 
+<dt><kbd>g D r</kbd>, <kbd>c r</kbd> (<code>org-agenda-clockreport-mode</code>)</dt><dd>Show or hide a table with the clocked time of the period on display.</dd>
+
 <dt><kbd>g D l</kbd> (<code>org-agenda-log-mode</code>)</dt><dd>Toggle Logbook mode.  In Logbook mode, entries that were marked as
 done while logging was on (see the variable <code>org-log-done</code>) are
 shown in the agenda, as are entries that have been clocked on that
@@ -2662,7 +3095,7 @@ but otherwise use normal formatting, you can use this construct, which
 can also be used to format poetry.
 </p>
 
-<pre class="example" id="org57a0f72">
+<pre class="example" id="orgb352b03">
 #+BEGIN_VERSE
  Great clouds overhead
  Tiny black birds rise and fall
@@ -2678,7 +3111,7 @@ format this as a paragraph that is indented on both the left and the
 right margin.  You can include quotations in Org documents like this:
 </p>
 
-<pre class="example" id="orgaa59144">
+<pre class="example" id="org3b590a9">
 #+BEGIN_QUOTE
 Everything should be made as simple as possible,
 but not any simpler ---Albert Einstein
@@ -2689,7 +3122,7 @@ but not any simpler ---Albert Einstein
 If you would like to center some text, do it like this:
 </p>
 
-<pre class="example" id="orgb106c09">
+<pre class="example" id="org7bf491f">
 #+BEGIN_CENTER
 Everything should be made as simple as possible, \\
 but not any simpler
@@ -2718,7 +3151,7 @@ code into its files.  You can directly use TeX-like syntax for special
 symbols, enter formulas and entire LaTeX environments.
 </p>
 
-<pre class="example" id="org32f3246">
+<pre class="example" id="orgd1e7c5f">
 The radius of the sun is R_sun = 6.96 x 10^8 m.  On the other hand,
 the radius of Alpha Centauri is R_{Alpha Centauri} = 1.28 x R_{sun}.
 
@@ -2740,7 +3173,7 @@ markup.  Such examples are typeset in monospace, so this is well
 suited for source code and similar examples.
 </p>
 
-<pre class="example" id="org15cc1e6">
+<pre class="example" id="orgb9ae1b3">
 #+BEGIN_EXAMPLE
   Some example from a text file.
 #+END_EXAMPLE
@@ -2752,7 +3185,7 @@ example lines with a colon followed by a space.  There may also be
 additional whitespace before the colon:
 </p>
 
-<pre class="example" id="org2347c0e">
+<pre class="example" id="org20c332f">
 Here is an example
    : Some example from a text file.
 </pre>
@@ -2763,7 +3196,7 @@ other text that can be marked up by Font Lock in Emacs, you can ask
 for the example to look like the fontified Emacs buffer.
 </p>
 
-<pre class="example" id="org6d330ed">
+<pre class="example" id="org5b9f9fa">
 #+BEGIN_SRC emacs-lisp
   (defun org-xor (a b)
     "Exclusive or."
@@ -2797,7 +3230,7 @@ link is on a line by itself and precede it with <code>CAPTION</code> and <code>N
 keywords as follows:
 </p>
 
-<pre class="example" id="org822ce3b">
+<pre class="example" id="orgd1bb8d8">
 #+CAPTION: This is the caption for the next figure link (or table)
 #+NAME:   fig:SED-HR4049
 [[./img/a.jpg]]
@@ -2819,7 +3252,7 @@ footnote reference is simply the marker in square brackets, inside
 text.  For example:
 </p>
 
-<pre class="example" id="org9c853dd">
+<pre class="example" id="org74b916a">
 The Org website[fn:1] now looks a lot better than it used to.
 ...
 [fn:1] The link is: https://orgmode.org
@@ -2947,7 +3380,7 @@ on a per file basis, using the following <code>toc</code> item in <code>OPTIONS<
 keyword:
 </p>
 
-<pre class="example" id="org286aed2">
+<pre class="example" id="org82f1744">
 #+OPTIONS: toc:2          (only include two levels in TOC)
 #+OPTIONS: toc:nil        (no default TOC at all)
 </pre>
@@ -3054,7 +3487,7 @@ can insert that HTML code in the output, use this inline syntax:
 For larger raw HTML code blocks, use these HTML export code blocks:
 </p>
 
-<pre class="example" id="org38e6653">
+<pre class="example" id="org9198668">
 #+HTML: Literal HTML code for export
 
 #+BEGIN_EXPORT html
@@ -3117,7 +3550,7 @@ Inserting as an export block in the Org file, where the backend
 exports any code between begin and end markers:
 </p>
 
-<pre class="example" id="org7f40485">
+<pre class="example" id="org1c48dc7">
 #+BEGIN_EXPORT latex
   any arbitrary LaTeX code
 #+END_EXPORT
@@ -3215,7 +3648,7 @@ blocks and their results in several formats.
 A source code block conforms to this structure:
 </p>
 
-<pre class="example" id="org20f904e">
+<pre class="example" id="org76a6a88">
 #+NAME: &lt;name&gt;
 #+BEGIN_SRC &lt;language&gt; &lt;switches&gt; &lt;header arguments&gt;
   &lt;body&gt;
@@ -3275,7 +3708,7 @@ Header arguments are most commonly set at the source code block
 level, on the <code>BEGIN_SRC</code> line:
 </p>
 
-<pre class="example" id="org0366f57">
+<pre class="example" id="org6d4b7e9">
 #+NAME: factorial
 #+BEGIN_SRC haskell :results silent :exports code :var n=0
   fac 0 = 1
@@ -3323,7 +3756,7 @@ languages see the <a href="https://orgmode.org/manual/Languages.html">manual</a>
 results.
 </p>
 
-<pre class="example" id="org0167067">
+<pre class="example" id="org5a7d71e">
 #+BEGIN_SRC emacs-lisp
   (+ 1 2 3 4)
 #+END_SRC
@@ -3379,6 +3812,12 @@ Code blocks which output results to files&mdash;e.g.: graphs, diagrams and
 figures&mdash;can accept a <code>:file FILENAME</code> header argument, in which case
 the results are saved to the named file, and a link to the file is
 inserted into the buffer.
+</p>
+
+<p>
+<kbd>SPC m k</kbd> (<code>org-babel-remove-result</code>) removes the result of the block at
+point, and <kbd>SPC m K</kbd> (<code>+org/remove-result-blocks</code>) removes all results
+below the cursor.
 </p>
 </div>
 </div>
@@ -3465,7 +3904,7 @@ indentation scheme, as shown on the right in the following table.  It
 uses only one star and indents text to line with the heading:
 </p>
 
-<pre class="example" id="org5fb08ee">
+<pre class="example" id="org95f0b8f">
 * Top level headline             |    * Top level headline
 ** Second level                  |      * Second level
 *** Third level                  |        * Third level
@@ -3547,7 +3986,7 @@ usually a whole file, but it can also be a single headline.  A new file
 looks like this:
 </p>
 
-<pre class="example" id="org0bb35c3">
+<pre class="example" id="orga45399b">
 :PROPERTIES:
 :ID:       3c86a29e-a670-4839-88a0-9bf85f554469
 :END:
@@ -3655,6 +4094,100 @@ directories to the agenda:
 
 <p>
 The more files are listed, the slower the agenda opens.
+</p>
+</div>
+</div>
+<div id="outline-container-another-diary-org-journal" class="outline-3">
+<h3 id="another-diary-org-journal">Another diary: org-journal</h3>
+<div class="outline-text-3" id="text-another-diary-org-journal">
+<p>
+<a href="https://github.com/bastibe/org-journal">Org-journal</a> is a separate package for people who mainly want a diary.  It works
+without Org-roam.  You do not need both; this table may help you choose:
+</p>
+
+<table>
+
+
+<colgroup>
+<col  class="org-left">
+
+<col  class="org-left">
+
+<col  class="org-left">
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">&nbsp;</th>
+<th scope="col" class="org-left">Org-roam dailies</th>
+<th scope="col" class="org-left">Org-journal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">A day is</td>
+<td class="org-left">a note that others can link to</td>
+<td class="org-left">a file in <code>~/org/journal/</code></td>
+</tr>
+
+<tr>
+<td class="org-left">A new entry</td>
+<td class="org-left">uses a capture template</td>
+<td class="org-left">is a heading with the current time</td>
+</tr>
+
+<tr>
+<td class="org-left">Unfinished tasks</td>
+<td class="org-left">stay where they are</td>
+<td class="org-left">move to the next day by themselves</td>
+</tr>
+
+<tr>
+<td class="org-left">Searching by period</td>
+<td class="org-left">no</td>
+<td class="org-left">this week, month or year</td>
+</tr>
+
+<tr>
+<td class="org-left">Good for</td>
+<td class="org-left">notes that grow into a network</td>
+<td class="org-left">a log of what happened</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+To enable it, add the <code>+journal</code> flag in <code>init.el</code>, run <code>doom sync</code> and restart
+Emacs:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-emacs-lisp"><code>(org +roam +journal)
+</code></pre>
+</div>
+
+<dl class="org-dl">
+<dt><kbd>SPC n j j</kbd> (<code>org-journal-new-entry</code>)</dt><dd>Open today&rsquo;s file with a new entry that starts with the time.  Press
+<kbd>A</kbd> and write.  With <kbd>SPC u</kbd> first, only open the
+file.</dd>
+
+<dt><kbd>SPC n j J</kbd> (<code>org-journal-new-scheduled-entry</code>)</dt><dd>Write a <code>TODO</code> entry for a day in the future.</dd>
+
+<dt><kbd>SPC n j s</kbd> (<code>org-journal-search-forever</code>)</dt><dd>Search the whole journal.</dd>
+</dl>
+
+<p>
+These work inside a journal file:
+</p>
+
+<dl class="org-dl">
+<dt><kbd>SPC m j n</kbd> (<code>org-journal-next-entry</code>), <kbd>SPC m j p</kbd> (<code>org-journal-previous-entry</code>)</dt><dd>Go to the next or previous day.</dd>
+
+<dt><kbd>SPC m s w</kbd> (<code>org-journal-search-calendar-week</code>), <kbd>SPC m s m</kbd> (<code>org-journal-search-calendar-month</code>), <kbd>SPC m s y</kbd> (<code>org-journal-search-calendar-year</code>)</dt><dd>Search this week, month or year.</dd>
+</dl>
+
+<p>
+In journal files these search keys replace the subtree keys under
+<kbd>SPC m s</kbd>.
 </p>
 </div>
 </div>
