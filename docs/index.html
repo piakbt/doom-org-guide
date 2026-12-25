@@ -23,10 +23,15 @@ blockquote{margin:1.2rem 0;padding:.3rem 1rem;border:1px solid var(--line);borde
 table{border-collapse:collapse;margin:1rem 0;display:block;overflow-x:auto;border:0}th,td{padding:.4rem .8rem .4rem 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 #table-of-contents{margin:2rem 0}#table-of-contents h2{border:0;margin:0;padding:0;font-size:1.1rem}#table-of-contents ul{list-style:none;padding-left:1.1rem;margin:.2rem 0}#text-table-of-contents>ul{padding:0}#text-table-of-contents>ul>li{margin:.4rem 0}
 .footpara{display:inline}.footdef{margin:.5rem 0}
+nav.top{display:flex;gap:1rem;flex-wrap:wrap;font-size:.92rem;margin-bottom:1.5rem}
+@media(min-width:1180px){body.ref #content{max-width:none;margin:0 0 0 21rem;padding:2rem 3rem 5rem}body.ref #content>*{max-width:52rem}
+body.ref #table-of-contents{position:fixed;left:0;top:0;bottom:0;width:20rem;margin:0;padding:1.5rem 1rem 2rem 1.5rem;overflow-y:auto;border-right:1px solid var(--line);font-size:.88rem;line-height:1.4}
+body.ref #table-of-contents a{text-decoration:none}}
 </style>
 </head>
-<body>
+<body class="ref">
 <div id="content" class="content">
+<nav class="top"><a href="https://piakbt.github.io/doom-emacs-guide/doom-emacs-tutorial.html">Doom tutorial</a> <a href="https://piakbt.github.io/doom-emacs-guide/doom-emacs-reference.html">Doom reference</a> <strong>Org guide</strong> <a href="https://piakbt.github.io/doom-org-manual/">Org manual</a> <a href="https://piakbt.github.io/doom-org-roam-manual/">Org-roam manual</a></nav>
 <h1 class="title">Org Mode Compact Guide for Doom Emacs
 <br>
 <span class="subtitle">An unofficial adaptation of the Org Mode Compact Guide</span>
@@ -103,7 +108,7 @@ table{border-collapse:collapse;margin:1rem 0;display:block;overflow-x:auto;borde
 <ul>
 <li><a href="#the-export-dispatcher">The Export Dispatcher</a></li>
 <li><a href="#export-settings">Export Settings</a></li>
-<li><a href="#table-of-contents">Table of Contents</a></li>
+<li><a href="#table-of-contents-2">Table of Contents</a></li>
 <li><a href="#include-files">Include Files</a></li>
 <li><a href="#comment-lines">Comment Lines</a></li>
 <li><a href="#ascii-utf-8-export">ASCII/UTF-8 Export</a></li>
@@ -356,7 +361,7 @@ Org start on the left margin<sup><a id="fnr.1" class="footref" href="#fn.1" role
 a space.  For example:
 </p>
 
-<pre class="example" id="orgea39504">
+<pre class="example" id="org2b015b3">
 * First (top) level headline
 ** Second level
 *** Third level
@@ -641,7 +646,7 @@ its bullet/number, or less.  A list ends when all items are closed, or
 before two blank lines.  An example:
 </p>
 
-<pre class="example" id="orgf29e8fd">
+<pre class="example" id="org0205de3">
 * Lord of the Rings
   My favorite scenes are (in this order)
   1. The attack of the Rohirrim
@@ -707,7 +712,7 @@ as the first non-whitespace character is considered part of a table.
 <code>|</code> is also the column separator.  A table might look like this:
 </p>
 
-<pre class="example" id="org90beda9">
+<pre class="example" id="orgd503b64">
 | Name  | Phone | Age |
 |-------+-------+-----|
 | Peter |  1234 |  17 |
@@ -1207,7 +1212,7 @@ To define TODO keywords that are valid only in a single file, use the
 following text anywhere in the file.
 </p>
 
-<pre class="example" id="org64b486a">
+<pre class="example" id="org93d0a9e">
 #+TODO: TODO(t) | DONE(d)
 #+TODO: REPORT(r) BUG(b) KNOWNCAUSE(k) | FIXED(f)
 #+TODO: | CANCELED(c)
@@ -1350,7 +1355,7 @@ cookies are updated each time the TODO status of a child changes, or
 when pressing <kbd>RET</kbd> on the cookie.  For example:
 </p>
 
-<pre class="example" id="org8106f19">
+<pre class="example" id="org14bc367">
 * Organize Party [33%]
 ** TODO Call people [1/2]
 *** TODO Peter
@@ -1374,7 +1379,7 @@ a task into a number of simple steps.
 Here is an example of a checkbox list.
 </p>
 
-<pre class="example" id="org48065d4">
+<pre class="example" id="org5f74918">
 * TODO Organize party [2/4]
   - [-] call people [1/2]
     - [ ] Peter
@@ -1432,7 +1437,7 @@ a heading has a certain tag, all subheadings inherit the tag as well.
 For example, in the list
 </p>
 
-<pre class="example" id="org3ceaa7e">
+<pre class="example" id="orga69febe">
 * Meeting with the French group      :work:
 ** Summary by Frank                  :boss:notes:
 *** TODO Prepare slides for him      :action:
@@ -1586,7 +1591,7 @@ specified on a single line, with the key (surrounded by colons) first,
 and the value after it:
 </p>
 
-<pre class="example" id="orgfd518b5">
+<pre class="example" id="org8db088b">
 * CD collection
 ** Classic
 *** Goldberg Variations
@@ -1608,7 +1613,7 @@ with the CD collection, we can pre-define publishers and the number of
 disks in a box like this:
 </p>
 
-<pre class="example" id="orgda543b7">
+<pre class="example" id="org0efc7bd">
 * CD collection
   :PROPERTIES:
   :NDisks_ALL:  1 2 3 4
@@ -1681,7 +1686,7 @@ just like writing down an appointment or event in a paper agenda.
 There can be multiple timestamps in an item.
 </p>
 
-<pre class="example" id="org6ff182b">
+<pre class="example" id="org7446c5b">
 * Meet Peter at the movies
   &lt;2006-11-01 Wed 19:15&gt;
 * Discussion on climate change
@@ -1698,7 +1703,7 @@ a certain interval of N hours (h), days (d), weeks (w), months (m),
 or years (y).  The following shows up in the agenda every Wednesday:
 </p>
 
-<pre class="example" id="orga94d881">
+<pre class="example" id="org6cc08a1">
 * Pick up Sam at school
   &lt;2007-05-16 Wed 12:30 +1w&gt;
 </pre></dd>
@@ -1709,7 +1714,7 @@ special expression diary entries implemented in the Emacs Calendar
 package.  For example, with optional time:
 </p>
 
-<pre class="example" id="org9bcddf3">
+<pre class="example" id="orga6b1b69">
 * 22:00-23:00 The nerd meeting on every 2nd Thursday of the month
   &lt;%%(diary-float t 4 2)&gt;
 </pre></dd>
@@ -1718,7 +1723,7 @@ package.  For example, with optional time:
 Time range is a timestamp having two time units connected by <code>-</code>
 </p>
 
-<pre class="example" id="org695e308">
+<pre class="example" id="org36069b8">
 * Discussion on climate change
   &lt;2006-11-02 Thu 10:00-12:00&gt;
 </pre></dd>
@@ -1731,7 +1736,7 @@ specifies just the dates of the range while the second example
 specifies a time range for each date.
 </p>
 
-<pre class="example" id="orgf9b351e">
+<pre class="example" id="orgca9a034">
 ** Meeting in Amsterdam
    &lt;2004-08-23 Mon&gt;--&lt;2004-08-26 Thu&gt;
 ** This weeks committee meetings
@@ -1744,7 +1749,7 @@ angular ones.  These timestamps are inactive in the sense that they
 do <i>not</i> trigger an entry to show up in the agenda.
 </p>
 
-<pre class="example" id="orgb5cffc4">
+<pre class="example" id="orgc1f3ad3">
 * Gillian comes late for the fifth time
   [2006-11-01 Wed]
 </pre></dd>
@@ -1868,7 +1873,7 @@ before the due date, and continuing until the entry is marked as
 done.  An example:
 </p>
 
-<pre class="example" id="org54495cd">
+<pre class="example" id="org5037b73">
 *** TODO write article about the Earth for the Guide
     DEADLINE: &lt;2004-02-29 Sun&gt;
     The editor in charge is [[bbdb:Ford Prefect]]
@@ -1891,7 +1896,7 @@ compilation for <i>today</i>, until the entry is marked as done, i.e.,
 the task is automatically forwarded until completed.
 </p>
 
-<pre class="example" id="org8246bb3">
+<pre class="example" id="orgd79b67a">
 *** TODO Call Trillian for a date on New Years Eve.
     SCHEDULED: &lt;2004-12-25 Sat&gt;
 </pre></dd>
@@ -1903,7 +1908,7 @@ organize such tasks using a so-called repeater in a <code>DEADLINE</code>,
 <code>SCHEDULED</code>, or plain timestamps.  In the following example:
 </p>
 
-<pre class="example" id="org0dc8523">
+<pre class="example" id="org6c806d5">
 ** TODO Pay the rent
    DEADLINE: &lt;2005-10-01 Sat +1m&gt;
 </pre>
@@ -2323,7 +2328,7 @@ Org mode understands the syntax of the diary and allows you to use
 diary expression entries directly in Org files:
 </p>
 
-<pre class="example" id="orgbe9f4be">
+<pre class="example" id="org139f685">
 * Holidays
   :PROPERTIES:
   :CATEGORY: Holiday
@@ -2657,7 +2662,7 @@ but otherwise use normal formatting, you can use this construct, which
 can also be used to format poetry.
 </p>
 
-<pre class="example" id="org90b9f2a">
+<pre class="example" id="org57a0f72">
 #+BEGIN_VERSE
  Great clouds overhead
  Tiny black birds rise and fall
@@ -2673,7 +2678,7 @@ format this as a paragraph that is indented on both the left and the
 right margin.  You can include quotations in Org documents like this:
 </p>
 
-<pre class="example" id="orgdccd20e">
+<pre class="example" id="orgaa59144">
 #+BEGIN_QUOTE
 Everything should be made as simple as possible,
 but not any simpler ---Albert Einstein
@@ -2684,7 +2689,7 @@ but not any simpler ---Albert Einstein
 If you would like to center some text, do it like this:
 </p>
 
-<pre class="example" id="org9c12d2d">
+<pre class="example" id="orgb106c09">
 #+BEGIN_CENTER
 Everything should be made as simple as possible, \\
 but not any simpler
@@ -2713,7 +2718,7 @@ code into its files.  You can directly use TeX-like syntax for special
 symbols, enter formulas and entire LaTeX environments.
 </p>
 
-<pre class="example" id="org515cf3e">
+<pre class="example" id="org32f3246">
 The radius of the sun is R_sun = 6.96 x 10^8 m.  On the other hand,
 the radius of Alpha Centauri is R_{Alpha Centauri} = 1.28 x R_{sun}.
 
@@ -2735,7 +2740,7 @@ markup.  Such examples are typeset in monospace, so this is well
 suited for source code and similar examples.
 </p>
 
-<pre class="example" id="orgb686b58">
+<pre class="example" id="org15cc1e6">
 #+BEGIN_EXAMPLE
   Some example from a text file.
 #+END_EXAMPLE
@@ -2747,7 +2752,7 @@ example lines with a colon followed by a space.  There may also be
 additional whitespace before the colon:
 </p>
 
-<pre class="example" id="org80cadb4">
+<pre class="example" id="org2347c0e">
 Here is an example
    : Some example from a text file.
 </pre>
@@ -2758,7 +2763,7 @@ other text that can be marked up by Font Lock in Emacs, you can ask
 for the example to look like the fontified Emacs buffer.
 </p>
 
-<pre class="example" id="org94347c5">
+<pre class="example" id="org6d330ed">
 #+BEGIN_SRC emacs-lisp
   (defun org-xor (a b)
     "Exclusive or."
@@ -2792,7 +2797,7 @@ link is on a line by itself and precede it with <code>CAPTION</code> and <code>N
 keywords as follows:
 </p>
 
-<pre class="example" id="orgdb515d2">
+<pre class="example" id="org822ce3b">
 #+CAPTION: This is the caption for the next figure link (or table)
 #+NAME:   fig:SED-HR4049
 [[./img/a.jpg]]
@@ -2814,7 +2819,7 @@ footnote reference is simply the marker in square brackets, inside
 text.  For example:
 </p>
 
-<pre class="example" id="org28e4d0e">
+<pre class="example" id="org9c853dd">
 The Org website[fn:1] now looks a lot better than it used to.
 ...
 [fn:1] The link is: https://orgmode.org
@@ -2930,9 +2935,9 @@ pressing <kbd>#</kbd>.
 </p>
 </div>
 </div>
-<div id="outline-container-table-of-contents" class="outline-3">
-<h3 id="table-of-contents">Table of Contents</h3>
-<div class="outline-text-3" id="text-table-of-contents">
+<div id="outline-container-table-of-contents-2" class="outline-3">
+<h3 id="table-of-contents-2">Table of Contents</h3>
+<div class="outline-text-3" id="text-table-of-contents-2">
 <p>
 The table of contents includes all headlines in the document.  Its
 depth is therefore the same as the headline levels in the file.  If
@@ -2942,7 +2947,7 @@ on a per file basis, using the following <code>toc</code> item in <code>OPTIONS<
 keyword:
 </p>
 
-<pre class="example" id="orgdb032d4">
+<pre class="example" id="org286aed2">
 #+OPTIONS: toc:2          (only include two levels in TOC)
 #+OPTIONS: toc:nil        (no default TOC at all)
 </pre>
@@ -3049,7 +3054,7 @@ can insert that HTML code in the output, use this inline syntax:
 For larger raw HTML code blocks, use these HTML export code blocks:
 </p>
 
-<pre class="example" id="org26fb99b">
+<pre class="example" id="org38e6653">
 #+HTML: Literal HTML code for export
 
 #+BEGIN_EXPORT html
@@ -3112,7 +3117,7 @@ Inserting as an export block in the Org file, where the backend
 exports any code between begin and end markers:
 </p>
 
-<pre class="example" id="orgc371c70">
+<pre class="example" id="org7f40485">
 #+BEGIN_EXPORT latex
   any arbitrary LaTeX code
 #+END_EXPORT
@@ -3210,7 +3215,7 @@ blocks and their results in several formats.
 A source code block conforms to this structure:
 </p>
 
-<pre class="example" id="org37f5bf1">
+<pre class="example" id="org20f904e">
 #+NAME: &lt;name&gt;
 #+BEGIN_SRC &lt;language&gt; &lt;switches&gt; &lt;header arguments&gt;
   &lt;body&gt;
@@ -3270,7 +3275,7 @@ Header arguments are most commonly set at the source code block
 level, on the <code>BEGIN_SRC</code> line:
 </p>
 
-<pre class="example" id="orgaa56d0d">
+<pre class="example" id="org0366f57">
 #+NAME: factorial
 #+BEGIN_SRC haskell :results silent :exports code :var n=0
   fac 0 = 1
@@ -3318,7 +3323,7 @@ languages see the <a href="https://orgmode.org/manual/Languages.html">manual</a>
 results.
 </p>
 
-<pre class="example" id="org3c2eadd">
+<pre class="example" id="org0167067">
 #+BEGIN_SRC emacs-lisp
   (+ 1 2 3 4)
 #+END_SRC
@@ -3460,7 +3465,7 @@ indentation scheme, as shown on the right in the following table.  It
 uses only one star and indents text to line with the heading:
 </p>
 
-<pre class="example" id="org1f239d7">
+<pre class="example" id="org5fb08ee">
 * Top level headline             |    * Top level headline
 ** Second level                  |      * Second level
 *** Third level                  |        * Third level
@@ -3542,7 +3547,7 @@ usually a whole file, but it can also be a single headline.  A new file
 looks like this:
 </p>
 
-<pre class="example" id="org5fc84c4">
+<pre class="example" id="org0bb35c3">
 :PROPERTIES:
 :ID:       3c86a29e-a670-4839-88a0-9bf85f554469
 :END:

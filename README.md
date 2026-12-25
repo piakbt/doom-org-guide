@@ -4,7 +4,8 @@ The official [Org Mode Compact Guide](https://orgmode.org/orgguide.html),
 rewritten for Doom Emacs with its default Evil (Vim) bindings, so you do not
 have to translate `C-c C-t` into `SPC m t` in your head.
 
-**[Read the guide](doom-org-guide.md)**, or open `docs/index.html` in a browser.
+**[Read the guide](doom-org-guide.md)** here, or
+**[as a website](https://piakbt.github.io/doom-org-guide/)**.
 
 What differs from the original:
 
@@ -25,6 +26,12 @@ disabled for the test.
 To check the guide against your own setup:
 
     test/run.sh
+
+## Related guides
+
+- [doom-emacs-guide](https://github.com/piakbt/doom-emacs-guide): Doom Emacs itself: a tutorial and a reference
+- [doom-org-manual](https://github.com/piakbt/doom-org-manual): the full Org manual
+- [doom-org-roam-manual](https://github.com/piakbt/doom-org-roam-manual): Org-roam, linked notes
 
 ## How this was made
 

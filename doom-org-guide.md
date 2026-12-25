@@ -51,7 +51,7 @@
 -   [Exporting](#exporting)
     -   [The Export Dispatcher](#the-export-dispatcher)
     -   [Export Settings](#export-settings)
-    -   [Table of Contents](#table-of-contents)
+    -   [Table of Contents](#table-of-contents-2)
     -   [Include Files](#include-files)
     -   [Comment Lines](#comment-lines)
     -   [ASCII/UTF-8 Export](#ascii-utf-8-export)
@@ -2353,7 +2353,7 @@ Option keyword sets can be inserted from the export dispatcher (see
 pressing <kbd>#</kbd>.
 
 
-<a id="table-of-contents"></a>
+<a id="table-of-contents-2"></a>
 
 ## Table of Contents
 
