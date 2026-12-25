@@ -233,6 +233,17 @@ The keys worth learning first.  They are meant for Normal state; the title of
 each table leads to the chapter that explains them.  If you forget the rest,
 <kbd>SPC m</kbd> in an Org file and <kbd>SPC n</kbd> anywhere open menus that list it.
 
+**Read the keys as words.**  Doom&rsquo;s menus are named, and most letters are the first
+letter of the name: <kbd>SPC n r f</kbd> is *notes, roam, find*.  The last column
+spells this out.  <kbd>m</kbd> opens the menu of the current major *mode*, here Org.
+The rules behind it are in
+[Keys as words](https://piakbt.github.io/doom-emacs-guide/doom-emacs-reference.html#keys-as-words).
+
+**Capture or scratch?**  <kbd>SPC X</kbd> (capital) captures a note and *files* it in
+your Org files.  <kbd>SPC x</kbd> opens the *scratch buffer*, a draft pad that belongs to
+no file.  Its text is kept, but it is not among your notes, and the agenda does not
+see it.
+
 **[Write things down and find them](#capture-refile-archive)**
 
 <table>
@@ -242,42 +253,51 @@ each table leads to the chapter that explains them.  If you forget the rest,
 <col  class="org-left">
 
 <col  class="org-left">
+
+<col  class="org-left">
 </colgroup>
 <thead>
 <tr>
 <th scope="col" class="org-left">What</th>
 <th scope="col" class="org-left">Keys</th>
+<th scope="col" class="org-left">Remember</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="org-left">Write down a task or a note, from anywhere</td>
+<td class="org-left">Capture: write down a task or a note, from anywhere</td>
 <td class="org-left"><kbd>SPC X</kbd></td>
+<td class="org-left">not a word; small <code>x</code> is scratch</td>
 </tr>
 
 <tr>
 <td class="org-left">Finish it / throw it away</td>
 <td class="org-left"><kbd>C-c C-c</kbd> / <kbd>C-c C-k</kbd></td>
+<td class="org-left">Emacs&rsquo; usual pair: do it / kill it</td>
 </tr>
 
 <tr>
 <td class="org-left">Open a file from your notes folder</td>
 <td class="org-left"><kbd>SPC n f</kbd></td>
+<td class="org-left"><b>n</b>otes, <b>f</b>ind</td>
 </tr>
 
 <tr>
 <td class="org-left">Search the text of all notes</td>
 <td class="org-left"><kbd>SPC n s</kbd></td>
+<td class="org-left"><b>n</b>otes, <b>s</b>earch</td>
 </tr>
 
 <tr>
 <td class="org-left">Move an entry to another heading or file</td>
 <td class="org-left"><kbd>SPC m r r</kbd></td>
+<td class="org-left"><b>m</b>ode, <b>r</b>efile, <b>r</b>efile</td>
 </tr>
 
 <tr>
 <td class="org-left">Archive a finished tree</td>
 <td class="org-left"><kbd>SPC m A</kbd></td>
+<td class="org-left"><b>m</b>ode, <b>A</b>rchive</td>
 </tr>
 </tbody>
 </table>
@@ -291,42 +311,51 @@ each table leads to the chapter that explains them.  If you forget the rest,
 <col  class="org-left">
 
 <col  class="org-left">
+
+<col  class="org-left">
 </colgroup>
 <thead>
 <tr>
 <th scope="col" class="org-left">What</th>
 <th scope="col" class="org-left">Keys</th>
+<th scope="col" class="org-left">Remember</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td class="org-left">Fold or unfold a heading</td>
 <td class="org-left"><kbd>TAB</kbd></td>
+<td class="org-left">&nbsp;</td>
 </tr>
 
 <tr>
 <td class="org-left">Fold or unfold the whole file</td>
 <td class="org-left"><kbd>S-TAB</kbd></td>
+<td class="org-left">Shift: the whole file</td>
 </tr>
 
 <tr>
 <td class="org-left">Next / previous heading of the same level</td>
 <td class="org-left"><kbd>] h</kbd> / <kbd>[ h</kbd></td>
+<td class="org-left"><b>h</b>eading</td>
 </tr>
 
 <tr>
 <td class="org-left">Up to the parent heading</td>
 <td class="org-left"><kbd>z u</kbd></td>
+<td class="org-left"><b>u</b>p</td>
 </tr>
 
 <tr>
 <td class="org-left">Go to a heading in this file / in all agenda files</td>
 <td class="org-left"><kbd>SPC m .</kbd> / <kbd>SPC m /</kbd></td>
+<td class="org-left">&nbsp;</td>
 </tr>
 
 <tr>
 <td class="org-left">Back to where you were</td>
 <td class="org-left"><kbd>C-o</kbd></td>
+<td class="org-left"><b>o</b>ld place</td>
 </tr>
 </tbody>
 </table>
@@ -340,37 +369,45 @@ each table leads to the chapter that explains them.  If you forget the rest,
 <col  class="org-left">
 
 <col  class="org-left">
+
+<col  class="org-left">
 </colgroup>
 <thead>
 <tr>
 <th scope="col" class="org-left">What</th>
 <th scope="col" class="org-left">Keys</th>
+<th scope="col" class="org-left">Remember</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td class="org-left">New heading or item below / above</td>
 <td class="org-left"><kbd>C-RET</kbd> / <kbd>C-S-RET</kbd></td>
+<td class="org-left">&nbsp;</td>
 </tr>
 
 <tr>
 <td class="org-left">Raise or lower the level of a heading</td>
 <td class="org-left"><kbd>M-h</kbd> / <kbd>M-l</kbd></td>
+<td class="org-left">Vim&rsquo;s left / right</td>
 </tr>
 
 <tr>
 <td class="org-left">The same with everything below it</td>
 <td class="org-left"><kbd>M-H</kbd> / <kbd>M-L</kbd></td>
+<td class="org-left">Shift: the whole tree</td>
 </tr>
 
 <tr>
 <td class="org-left">Move a tree, item or table row up / down</td>
 <td class="org-left"><kbd>M-k</kbd> / <kbd>M-j</kbd></td>
+<td class="org-left">Vim&rsquo;s up / down</td>
 </tr>
 
 <tr>
 <td class="org-left">Show only this tree / everything again</td>
 <td class="org-left"><kbd>SPC m s n</kbd> / <kbd>SPC m s N</kbd></td>
+<td class="org-left"><b>m</b>ode, <b>s</b>ubtree, <b>n</b>arrow; capital: the opposite</td>
 </tr>
 </tbody>
 </table>
@@ -384,32 +421,39 @@ each table leads to the chapter that explains them.  If you forget the rest,
 <col  class="org-left">
 
 <col  class="org-left">
+
+<col  class="org-left">
 </colgroup>
 <thead>
 <tr>
 <th scope="col" class="org-left">What</th>
 <th scope="col" class="org-left">Keys</th>
+<th scope="col" class="org-left">Remember</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td class="org-left">Set the state of a task</td>
 <td class="org-left"><kbd>SPC m t</kbd></td>
+<td class="org-left"><b>m</b>ode, <b>t</b>odo</td>
 </tr>
 
 <tr>
 <td class="org-left">Priority</td>
 <td class="org-left"><kbd>SPC m p p</kbd></td>
+<td class="org-left"><b>m</b>ode, <b>p</b>riority, <b>p</b>riority</td>
 </tr>
 
 <tr>
 <td class="org-left">Tags</td>
 <td class="org-left"><kbd>SPC m q</kbd></td>
+<td class="org-left">not a word; think <b>q</b>uick labels</td>
 </tr>
 
 <tr>
 <td class="org-left">Tick a checkbox; do the obvious thing at the cursor</td>
 <td class="org-left"><kbd>SPC m x</kbd> / <kbd>RET</kbd></td>
+<td class="org-left">an <b>x</b> in the box</td>
 </tr>
 </tbody>
 </table>
@@ -423,32 +467,39 @@ each table leads to the chapter that explains them.  If you forget the rest,
 <col  class="org-left">
 
 <col  class="org-left">
+
+<col  class="org-left">
 </colgroup>
 <thead>
 <tr>
 <th scope="col" class="org-left">What</th>
 <th scope="col" class="org-left">Keys</th>
+<th scope="col" class="org-left">Remember</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td class="org-left">Plan for a day / set a deadline</td>
 <td class="org-left"><kbd>SPC m d s</kbd> / <kbd>SPC m d d</kbd></td>
+<td class="org-left"><b>m</b>ode, <b>d</b>ate, <b>s</b>chedule / <b>d</b>eadline</td>
 </tr>
 
 <tr>
 <td class="org-left">Insert a date / a date the agenda ignores</td>
 <td class="org-left"><kbd>SPC m d t</kbd> / <kbd>SPC m d T</kbd></td>
+<td class="org-left"><b>m</b>ode, <b>d</b>ate, <b>t</b>ime; capital: inactive</td>
 </tr>
 
 <tr>
 <td class="org-left">Start / stop the clock on a task</td>
 <td class="org-left"><kbd>SPC m c i</kbd> / <kbd>SPC m c o</kbd></td>
+<td class="org-left"><b>m</b>ode, <b>c</b>lock, <b>i</b>n / <b>o</b>ut</td>
 </tr>
 
 <tr>
 <td class="org-left">Go to the task that is being timed</td>
 <td class="org-left"><kbd>SPC n o</kbd></td>
+<td class="org-left"><b>n</b>otes, <b>o</b>ngoing clock</td>
 </tr>
 </tbody>
 </table>
@@ -462,42 +513,51 @@ each table leads to the chapter that explains them.  If you forget the rest,
 <col  class="org-left">
 
 <col  class="org-left">
+
+<col  class="org-left">
 </colgroup>
 <thead>
 <tr>
 <th scope="col" class="org-left">What</th>
 <th scope="col" class="org-left">Keys</th>
+<th scope="col" class="org-left">Remember</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td class="org-left">Remember a link to this place / insert a link</td>
 <td class="org-left"><kbd>SPC n l</kbd> / <kbd>SPC m l l</kbd></td>
+<td class="org-left"><b>n</b>otes, <b>l</b>ink / <b>m</b>ode, <b>l</b>ink, <b>l</b>ink</td>
 </tr>
 
 <tr>
 <td class="org-left">Follow a link, run a code block</td>
 <td class="org-left"><kbd>RET</kbd></td>
+<td class="org-left">&nbsp;</td>
 </tr>
 
 <tr>
 <td class="org-left">Edit a code block in its own buffer</td>
 <td class="org-left"><kbd>SPC m '</kbd></td>
+<td class="org-left">the quote marks a block</td>
 </tr>
 
 <tr>
 <td class="org-left">Insert a table / tidy it up</td>
 <td class="org-left"><kbd>SPC m b c</kbd> / <kbd>SPC m b a</kbd></td>
+<td class="org-left"><b>m</b>ode, ta<b>b</b>le, <b>c</b>reate / <b>a</b>lign</td>
 </tr>
 
 <tr>
 <td class="org-left">Insert a row / a column</td>
 <td class="org-left"><kbd>SPC m b i r</kbd> / <kbd>SPC m b i c</kbd></td>
+<td class="org-left"><b>m</b>ode, ta<b>b</b>le, <b>i</b>nsert, <b>r</b>ow / <b>c</b>olumn</td>
 </tr>
 
 <tr>
 <td class="org-left">Export to HTML, PDF and others</td>
 <td class="org-left"><kbd>SPC m e</kbd></td>
+<td class="org-left"><b>m</b>ode, <b>e</b>xport</td>
 </tr>
 </tbody>
 </table>
@@ -511,47 +571,57 @@ each table leads to the chapter that explains them.  If you forget the rest,
 <col  class="org-left">
 
 <col  class="org-left">
+
+<col  class="org-left">
 </colgroup>
 <thead>
 <tr>
 <th scope="col" class="org-left">What</th>
 <th scope="col" class="org-left">Keys</th>
+<th scope="col" class="org-left">Remember</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td class="org-left">Open the agenda menu, from anywhere</td>
 <td class="org-left"><kbd>SPC n a</kbd></td>
+<td class="org-left"><b>n</b>otes, <b>a</b>genda</td>
 </tr>
 
 <tr>
 <td class="org-left">Open the task under the cursor</td>
 <td class="org-left"><kbd>RET</kbd></td>
+<td class="org-left">&nbsp;</td>
 </tr>
 
 <tr>
 <td class="org-left">Set its state</td>
 <td class="org-left"><kbd>t</kbd></td>
+<td class="org-left"><b>t</b>odo</td>
 </tr>
 
 <tr>
 <td class="org-left">One day later / earlier</td>
 <td class="org-left"><kbd>L</kbd> / <kbd>H</kbd></td>
+<td class="org-left">Vim&rsquo;s right / left</td>
 </tr>
 
 <tr>
 <td class="org-left">Next / previous week or day</td>
 <td class="org-left"><kbd>]</kbd> / <kbd>[</kbd></td>
+<td class="org-left">&nbsp;</td>
 </tr>
 
 <tr>
 <td class="org-left">Go to today</td>
 <td class="org-left"><kbd>.</kbd></td>
+<td class="org-left">&nbsp;</td>
 </tr>
 
 <tr>
 <td class="org-left">Refresh / leave</td>
 <td class="org-left"><kbd>g r</kbd> / <kbd>q</kbd></td>
+<td class="org-left"><b>r</b>efresh / <b>q</b>uit</td>
 </tr>
 </tbody>
 </table>
@@ -565,32 +635,39 @@ each table leads to the chapter that explains them.  If you forget the rest,
 <col  class="org-left">
 
 <col  class="org-left">
+
+<col  class="org-left">
 </colgroup>
 <thead>
 <tr>
 <th scope="col" class="org-left">What</th>
 <th scope="col" class="org-left">Keys</th>
+<th scope="col" class="org-left">Remember</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td class="org-left">Find a note or create it</td>
 <td class="org-left"><kbd>SPC n r f</kbd></td>
+<td class="org-left"><b>n</b>otes, <b>r</b>oam, <b>f</b>ind</td>
 </tr>
 
 <tr>
 <td class="org-left">Insert a link to a note</td>
 <td class="org-left"><kbd>SPC n r i</kbd></td>
+<td class="org-left"><b>n</b>otes, <b>r</b>oam, <b>i</b>nsert</td>
 </tr>
 
 <tr>
 <td class="org-left">Show what links here</td>
 <td class="org-left"><kbd>SPC n r r</kbd></td>
+<td class="org-left"><b>n</b>otes, <b>r</b>oam, <b>r</b>oam</td>
 </tr>
 
 <tr>
 <td class="org-left">Today&rsquo;s note</td>
 <td class="org-left"><kbd>SPC n r d t</kbd></td>
+<td class="org-left"><b>n</b>otes, <b>r</b>oam, <b>d</b>ate, <b>t</b>oday</td>
 </tr>
 </tbody>
 </table>

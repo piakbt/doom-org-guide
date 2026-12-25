@@ -6,6 +6,7 @@
 #+html_doctype: html5
 #+todo: NONE | NEVER
 #+macro: kbd @@html:<kbd>$1</kbd>@@
+#+macro: b @@html:<b>$1</b>@@
 #+macro: ikbd @@html:<kbd class="i" title="Insert state">$1</kbd><sup>i</sup>@@
 #+macro: vkbd @@html:<kbd class="v" title="Visual state">$1</kbd><sup>v</sup>@@
 #+macro: rkbd @@html:<kbd>$1</kbd>@@
@@ -181,87 +182,98 @@ The keys worth learning first.  They are meant for Normal state; the title of
 each table leads to the chapter that explains them.  If you forget the rest,
 {{{kbd(SPC m)}}} in an Org file and {{{kbd(SPC n)}}} anywhere open menus that list it.
 
+*Read the keys as words.*  Doom's menus are named, and most letters are the first
+letter of the name: {{{kbd(SPC n r f)}}} is /notes, roam, find/.  The last column
+spells this out.  {{{kbd(m)}}} opens the menu of the current major /mode/, here Org.
+The rules behind it are in
+[[https://piakbt.github.io/doom-emacs-guide/doom-emacs-reference.html#keys-as-words][Keys as words]].
+
+*Capture or scratch?*  {{{kbd(SPC X)}}} (capital) captures a note and /files/ it in
+your Org files.  {{{kbd(SPC x)}}} opens the /scratch buffer/, a draft pad that belongs to
+no file.  Its text is kept, but it is not among your notes, and the agenda does not
+see it.
+
 *[[*Capture, Refile, Archive][Write things down and find them]]*
 
-| What | Keys |
-|------+------|
-| Write down a task or a note, from anywhere | {{{kbd(SPC X)}}} |
-| Finish it / throw it away | {{{kbd(C-c C-c)}}} / {{{kbd(C-c C-k)}}} |
-| Open a file from your notes folder | {{{kbd(SPC n f)}}} |
-| Search the text of all notes | {{{kbd(SPC n s)}}} |
-| Move an entry to another heading or file | {{{kbd(SPC m r r)}}} |
-| Archive a finished tree | {{{kbd(SPC m A)}}} |
+| What | Keys | Remember |
+|------+------+----------|
+| Capture: write down a task or a note, from anywhere | {{{kbd(SPC X)}}} | not a word; small =x= is scratch |
+| Finish it / throw it away | {{{kbd(C-c C-c)}}} / {{{kbd(C-c C-k)}}} | Emacs' usual pair: do it / kill it |
+| Open a file from your notes folder | {{{kbd(SPC n f)}}} | {{{b(n)}}}otes, {{{b(f)}}}ind |
+| Search the text of all notes | {{{kbd(SPC n s)}}} | {{{b(n)}}}otes, {{{b(s)}}}earch |
+| Move an entry to another heading or file | {{{kbd(SPC m r r)}}} | {{{b(m)}}}ode, {{{b(r)}}}efile, {{{b(r)}}}efile |
+| Archive a finished tree | {{{kbd(SPC m A)}}} | {{{b(m)}}}ode, {{{b(A)}}}rchive |
 
 *[[#motion][Move and fold]]*
 
-| What | Keys |
-|------+------|
-| Fold or unfold a heading | {{{kbd(TAB)}}} |
-| Fold or unfold the whole file | {{{kbd(S-TAB)}}} |
-| Next / previous heading of the same level | {{{kbd(] h)}}} / {{{kbd([ h)}}} |
-| Up to the parent heading | {{{kbd(z u)}}} |
-| Go to a heading in this file / in all agenda files | {{{kbd(SPC m .)}}} / {{{kbd(SPC m /)}}} |
-| Back to where you were | {{{kbd(C-o)}}} |
+| What | Keys | Remember |
+|------+------+----------|
+| Fold or unfold a heading | {{{kbd(TAB)}}} |  |
+| Fold or unfold the whole file | {{{kbd(S-TAB)}}} | Shift: the whole file |
+| Next / previous heading of the same level | {{{kbd(] h)}}} / {{{kbd([ h)}}} | {{{b(h)}}}eading |
+| Up to the parent heading | {{{kbd(z u)}}} | {{{b(u)}}}p |
+| Go to a heading in this file / in all agenda files | {{{kbd(SPC m .)}}} / {{{kbd(SPC m /)}}} |  |
+| Back to where you were | {{{kbd(C-o)}}} | {{{b(o)}}}ld place |
 
 *[[*Structure Editing][Headings and lists]]*
 
-| What | Keys |
-|------+------|
-| New heading or item below / above | {{{kbd(C-RET)}}} / {{{kbd(C-S-RET)}}} |
-| Raise or lower the level of a heading | {{{kbd(M-h)}}} / {{{kbd(M-l)}}} |
-| The same with everything below it | {{{kbd(M-H)}}} / {{{kbd(M-L)}}} |
-| Move a tree, item or table row up / down | {{{kbd(M-k)}}} / {{{kbd(M-j)}}} |
-| Show only this tree / everything again | {{{kbd(SPC m s n)}}} / {{{kbd(SPC m s N)}}} |
+| What | Keys | Remember |
+|------+------+----------|
+| New heading or item below / above | {{{kbd(C-RET)}}} / {{{kbd(C-S-RET)}}} |  |
+| Raise or lower the level of a heading | {{{kbd(M-h)}}} / {{{kbd(M-l)}}} | Vim's left / right |
+| The same with everything below it | {{{kbd(M-H)}}} / {{{kbd(M-L)}}} | Shift: the whole tree |
+| Move a tree, item or table row up / down | {{{kbd(M-k)}}} / {{{kbd(M-j)}}} | Vim's up / down |
+| Show only this tree / everything again | {{{kbd(SPC m s n)}}} / {{{kbd(SPC m s N)}}} | {{{b(m)}}}ode, {{{b(s)}}}ubtree, {{{b(n)}}}arrow; capital: the opposite |
 
 *[[*TODO Items][Tasks]]*
 
-| What | Keys |
-|------+------|
-| Set the state of a task | {{{kbd(SPC m t)}}} |
-| Priority | {{{kbd(SPC m p p)}}} |
-| Tags | {{{kbd(SPC m q)}}} |
-| Tick a checkbox; do the obvious thing at the cursor | {{{kbd(SPC m x)}}} / {{{kbd(RET)}}} |
+| What | Keys | Remember |
+|------+------+----------|
+| Set the state of a task | {{{kbd(SPC m t)}}} | {{{b(m)}}}ode, {{{b(t)}}}odo |
+| Priority | {{{kbd(SPC m p p)}}} | {{{b(m)}}}ode, {{{b(p)}}}riority, {{{b(p)}}}riority |
+| Tags | {{{kbd(SPC m q)}}} | not a word; think {{{b(q)}}}uick labels |
+| Tick a checkbox; do the obvious thing at the cursor | {{{kbd(SPC m x)}}} / {{{kbd(RET)}}} | an *x* in the box |
 
 *[[*Dates and Times][Dates and time]]*
 
-| What | Keys |
-|------+------|
-| Plan for a day / set a deadline | {{{kbd(SPC m d s)}}} / {{{kbd(SPC m d d)}}} |
-| Insert a date / a date the agenda ignores | {{{kbd(SPC m d t)}}} / {{{kbd(SPC m d T)}}} |
-| Start / stop the clock on a task | {{{kbd(SPC m c i)}}} / {{{kbd(SPC m c o)}}} |
-| Go to the task that is being timed | {{{kbd(SPC n o)}}} |
+| What | Keys | Remember |
+|------+------+----------|
+| Plan for a day / set a deadline | {{{kbd(SPC m d s)}}} / {{{kbd(SPC m d d)}}} | {{{b(m)}}}ode, {{{b(d)}}}ate, {{{b(s)}}}chedule / {{{b(d)}}}eadline |
+| Insert a date / a date the agenda ignores | {{{kbd(SPC m d t)}}} / {{{kbd(SPC m d T)}}} | {{{b(m)}}}ode, {{{b(d)}}}ate, {{{b(t)}}}ime; capital: inactive |
+| Start / stop the clock on a task | {{{kbd(SPC m c i)}}} / {{{kbd(SPC m c o)}}} | {{{b(m)}}}ode, {{{b(c)}}}lock, {{{b(i)}}}n / {{{b(o)}}}ut |
+| Go to the task that is being timed | {{{kbd(SPC n o)}}} | {{{b(n)}}}otes, {{{b(o)}}}ngoing clock |
 
 *[[*Hyperlinks][Links, tables, code]]*
 
-| What | Keys |
-|------+------|
-| Remember a link to this place / insert a link | {{{kbd(SPC n l)}}} / {{{kbd(SPC m l l)}}} |
-| Follow a link, run a code block | {{{kbd(RET)}}} |
-| Edit a code block in its own buffer | {{{kbd(SPC m ')}}} |
-| Insert a table / tidy it up | {{{kbd(SPC m b c)}}} / {{{kbd(SPC m b a)}}} |
-| Insert a row / a column | {{{kbd(SPC m b i r)}}} / {{{kbd(SPC m b i c)}}} |
-| Export to HTML, PDF and others | {{{kbd(SPC m e)}}} |
+| What | Keys | Remember |
+|------+------+----------|
+| Remember a link to this place / insert a link | {{{kbd(SPC n l)}}} / {{{kbd(SPC m l l)}}} | {{{b(n)}}}otes, {{{b(l)}}}ink / {{{b(m)}}}ode, {{{b(l)}}}ink, {{{b(l)}}}ink |
+| Follow a link, run a code block | {{{kbd(RET)}}} |  |
+| Edit a code block in its own buffer | {{{kbd(SPC m ')}}} | the quote marks a block |
+| Insert a table / tidy it up | {{{kbd(SPC m b c)}}} / {{{kbd(SPC m b a)}}} | {{{b(m)}}}ode, ta{{{b(b)}}}le, {{{b(c)}}}reate / {{{b(a)}}}lign |
+| Insert a row / a column | {{{kbd(SPC m b i r)}}} / {{{kbd(SPC m b i c)}}} | {{{b(m)}}}ode, ta{{{b(b)}}}le, {{{b(i)}}}nsert, {{{b(r)}}}ow / {{{b(c)}}}olumn |
+| Export to HTML, PDF and others | {{{kbd(SPC m e)}}} | {{{b(m)}}}ode, {{{b(e)}}}xport |
 
 *[[*Agenda Views][The agenda]]*
 
-| What | Keys |
-|------+------|
-| Open the agenda menu, from anywhere | {{{kbd(SPC n a)}}} |
-| Open the task under the cursor | {{{kbd(RET)}}} |
-| Set its state | {{{kbd(t)}}} |
-| One day later / earlier | {{{kbd(L)}}} / {{{kbd(H)}}} |
-| Next / previous week or day | {{{kbd(])}}} / {{{kbd([)}}} |
-| Go to today | {{{kbd(.)}}} |
-| Refresh / leave | {{{kbd(g r)}}} / {{{kbd(q)}}} |
+| What | Keys | Remember |
+|------+------+----------|
+| Open the agenda menu, from anywhere | {{{kbd(SPC n a)}}} | {{{b(n)}}}otes, {{{b(a)}}}genda |
+| Open the task under the cursor | {{{kbd(RET)}}} |  |
+| Set its state | {{{kbd(t)}}} | {{{b(t)}}}odo |
+| One day later / earlier | {{{kbd(L)}}} / {{{kbd(H)}}} | Vim's right / left |
+| Next / previous week or day | {{{kbd(])}}} / {{{kbd([)}}} |  |
+| Go to today | {{{kbd(.)}}} |  |
+| Refresh / leave | {{{kbd(g r)}}} / {{{kbd(q)}}} | {{{b(r)}}}efresh / {{{b(q)}}}uit |
 
 *[[*Org-roam][Org-roam]]*
 
-| What | Keys |
-|------+------|
-| Find a note or create it | {{{kbd(SPC n r f)}}} |
-| Insert a link to a note | {{{kbd(SPC n r i)}}} |
-| Show what links here | {{{kbd(SPC n r r)}}} |
-| Today's note | {{{kbd(SPC n r d t)}}} |
+| What | Keys | Remember |
+|------+------+----------|
+| Find a note or create it | {{{kbd(SPC n r f)}}} | {{{b(n)}}}otes, {{{b(r)}}}oam, {{{b(f)}}}ind |
+| Insert a link to a note | {{{kbd(SPC n r i)}}} | {{{b(n)}}}otes, {{{b(r)}}}oam, {{{b(i)}}}nsert |
+| Show what links here | {{{kbd(SPC n r r)}}} | {{{b(n)}}}otes, {{{b(r)}}}oam, {{{b(r)}}}oam |
+| Today's note | {{{kbd(SPC n r d t)}}} | {{{b(n)}}}otes, {{{b(r)}}}oam, {{{b(d)}}}ate, {{{b(t)}}}oday |
 
 * Document Structure
 :PROPERTIES:

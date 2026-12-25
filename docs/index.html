@@ -351,6 +351,21 @@ each table leads to the chapter that explains them.  If you forget the rest,
 </p>
 
 <p>
+<b>Read the keys as words.</b>  Doom&rsquo;s menus are named, and most letters are the first
+letter of the name: <kbd>SPC n r f</kbd> is <i>notes, roam, find</i>.  The last column
+spells this out.  <kbd>m</kbd> opens the menu of the current major <i>mode</i>, here Org.
+The rules behind it are in
+<a href="https://piakbt.github.io/doom-emacs-guide/doom-emacs-reference.html#keys-as-words">Keys as words</a>.
+</p>
+
+<p>
+<b>Capture or scratch?</b>  <kbd>SPC X</kbd> (capital) captures a note and <i>files</i> it in
+your Org files.  <kbd>SPC x</kbd> opens the <i>scratch buffer</i>, a draft pad that belongs to
+no file.  Its text is kept, but it is not among your notes, and the agenda does not
+see it.
+</p>
+
+<p>
 <b><a href="#capture-refile-archive">Write things down and find them</a></b>
 </p>
 
@@ -361,42 +376,51 @@ each table leads to the chapter that explains them.  If you forget the rest,
 <col  class="org-left">
 
 <col  class="org-left">
+
+<col  class="org-left">
 </colgroup>
 <thead>
 <tr>
 <th scope="col" class="org-left">What</th>
 <th scope="col" class="org-left">Keys</th>
+<th scope="col" class="org-left">Remember</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="org-left">Write down a task or a note, from anywhere</td>
+<td class="org-left">Capture: write down a task or a note, from anywhere</td>
 <td class="org-left"><kbd>SPC X</kbd></td>
+<td class="org-left">not a word; small <code>x</code> is scratch</td>
 </tr>
 
 <tr>
 <td class="org-left">Finish it / throw it away</td>
 <td class="org-left"><kbd>C-c C-c</kbd> / <kbd>C-c C-k</kbd></td>
+<td class="org-left">Emacs&rsquo; usual pair: do it / kill it</td>
 </tr>
 
 <tr>
 <td class="org-left">Open a file from your notes folder</td>
 <td class="org-left"><kbd>SPC n f</kbd></td>
+<td class="org-left"><b>n</b>otes, <b>f</b>ind</td>
 </tr>
 
 <tr>
 <td class="org-left">Search the text of all notes</td>
 <td class="org-left"><kbd>SPC n s</kbd></td>
+<td class="org-left"><b>n</b>otes, <b>s</b>earch</td>
 </tr>
 
 <tr>
 <td class="org-left">Move an entry to another heading or file</td>
 <td class="org-left"><kbd>SPC m r r</kbd></td>
+<td class="org-left"><b>m</b>ode, <b>r</b>efile, <b>r</b>efile</td>
 </tr>
 
 <tr>
 <td class="org-left">Archive a finished tree</td>
 <td class="org-left"><kbd>SPC m A</kbd></td>
+<td class="org-left"><b>m</b>ode, <b>A</b>rchive</td>
 </tr>
 </tbody>
 </table>
@@ -412,42 +436,51 @@ each table leads to the chapter that explains them.  If you forget the rest,
 <col  class="org-left">
 
 <col  class="org-left">
+
+<col  class="org-left">
 </colgroup>
 <thead>
 <tr>
 <th scope="col" class="org-left">What</th>
 <th scope="col" class="org-left">Keys</th>
+<th scope="col" class="org-left">Remember</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td class="org-left">Fold or unfold a heading</td>
 <td class="org-left"><kbd>TAB</kbd></td>
+<td class="org-left">&nbsp;</td>
 </tr>
 
 <tr>
 <td class="org-left">Fold or unfold the whole file</td>
 <td class="org-left"><kbd>S-TAB</kbd></td>
+<td class="org-left">Shift: the whole file</td>
 </tr>
 
 <tr>
 <td class="org-left">Next / previous heading of the same level</td>
 <td class="org-left"><kbd>] h</kbd> / <kbd>[ h</kbd></td>
+<td class="org-left"><b>h</b>eading</td>
 </tr>
 
 <tr>
 <td class="org-left">Up to the parent heading</td>
 <td class="org-left"><kbd>z u</kbd></td>
+<td class="org-left"><b>u</b>p</td>
 </tr>
 
 <tr>
 <td class="org-left">Go to a heading in this file / in all agenda files</td>
 <td class="org-left"><kbd>SPC m .</kbd> / <kbd>SPC m /</kbd></td>
+<td class="org-left">&nbsp;</td>
 </tr>
 
 <tr>
 <td class="org-left">Back to where you were</td>
 <td class="org-left"><kbd>C-o</kbd></td>
+<td class="org-left"><b>o</b>ld place</td>
 </tr>
 </tbody>
 </table>
@@ -463,37 +496,45 @@ each table leads to the chapter that explains them.  If you forget the rest,
 <col  class="org-left">
 
 <col  class="org-left">
+
+<col  class="org-left">
 </colgroup>
 <thead>
 <tr>
 <th scope="col" class="org-left">What</th>
 <th scope="col" class="org-left">Keys</th>
+<th scope="col" class="org-left">Remember</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td class="org-left">New heading or item below / above</td>
 <td class="org-left"><kbd>C-RET</kbd> / <kbd>C-S-RET</kbd></td>
+<td class="org-left">&nbsp;</td>
 </tr>
 
 <tr>
 <td class="org-left">Raise or lower the level of a heading</td>
 <td class="org-left"><kbd>M-h</kbd> / <kbd>M-l</kbd></td>
+<td class="org-left">Vim&rsquo;s left / right</td>
 </tr>
 
 <tr>
 <td class="org-left">The same with everything below it</td>
 <td class="org-left"><kbd>M-H</kbd> / <kbd>M-L</kbd></td>
+<td class="org-left">Shift: the whole tree</td>
 </tr>
 
 <tr>
 <td class="org-left">Move a tree, item or table row up / down</td>
 <td class="org-left"><kbd>M-k</kbd> / <kbd>M-j</kbd></td>
+<td class="org-left">Vim&rsquo;s up / down</td>
 </tr>
 
 <tr>
 <td class="org-left">Show only this tree / everything again</td>
 <td class="org-left"><kbd>SPC m s n</kbd> / <kbd>SPC m s N</kbd></td>
+<td class="org-left"><b>m</b>ode, <b>s</b>ubtree, <b>n</b>arrow; capital: the opposite</td>
 </tr>
 </tbody>
 </table>
@@ -509,32 +550,39 @@ each table leads to the chapter that explains them.  If you forget the rest,
 <col  class="org-left">
 
 <col  class="org-left">
+
+<col  class="org-left">
 </colgroup>
 <thead>
 <tr>
 <th scope="col" class="org-left">What</th>
 <th scope="col" class="org-left">Keys</th>
+<th scope="col" class="org-left">Remember</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td class="org-left">Set the state of a task</td>
 <td class="org-left"><kbd>SPC m t</kbd></td>
+<td class="org-left"><b>m</b>ode, <b>t</b>odo</td>
 </tr>
 
 <tr>
 <td class="org-left">Priority</td>
 <td class="org-left"><kbd>SPC m p p</kbd></td>
+<td class="org-left"><b>m</b>ode, <b>p</b>riority, <b>p</b>riority</td>
 </tr>
 
 <tr>
 <td class="org-left">Tags</td>
 <td class="org-left"><kbd>SPC m q</kbd></td>
+<td class="org-left">not a word; think <b>q</b>uick labels</td>
 </tr>
 
 <tr>
 <td class="org-left">Tick a checkbox; do the obvious thing at the cursor</td>
 <td class="org-left"><kbd>SPC m x</kbd> / <kbd>RET</kbd></td>
+<td class="org-left">an <b>x</b> in the box</td>
 </tr>
 </tbody>
 </table>
@@ -550,32 +598,39 @@ each table leads to the chapter that explains them.  If you forget the rest,
 <col  class="org-left">
 
 <col  class="org-left">
+
+<col  class="org-left">
 </colgroup>
 <thead>
 <tr>
 <th scope="col" class="org-left">What</th>
 <th scope="col" class="org-left">Keys</th>
+<th scope="col" class="org-left">Remember</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td class="org-left">Plan for a day / set a deadline</td>
 <td class="org-left"><kbd>SPC m d s</kbd> / <kbd>SPC m d d</kbd></td>
+<td class="org-left"><b>m</b>ode, <b>d</b>ate, <b>s</b>chedule / <b>d</b>eadline</td>
 </tr>
 
 <tr>
 <td class="org-left">Insert a date / a date the agenda ignores</td>
 <td class="org-left"><kbd>SPC m d t</kbd> / <kbd>SPC m d T</kbd></td>
+<td class="org-left"><b>m</b>ode, <b>d</b>ate, <b>t</b>ime; capital: inactive</td>
 </tr>
 
 <tr>
 <td class="org-left">Start / stop the clock on a task</td>
 <td class="org-left"><kbd>SPC m c i</kbd> / <kbd>SPC m c o</kbd></td>
+<td class="org-left"><b>m</b>ode, <b>c</b>lock, <b>i</b>n / <b>o</b>ut</td>
 </tr>
 
 <tr>
 <td class="org-left">Go to the task that is being timed</td>
 <td class="org-left"><kbd>SPC n o</kbd></td>
+<td class="org-left"><b>n</b>otes, <b>o</b>ngoing clock</td>
 </tr>
 </tbody>
 </table>
@@ -591,42 +646,51 @@ each table leads to the chapter that explains them.  If you forget the rest,
 <col  class="org-left">
 
 <col  class="org-left">
+
+<col  class="org-left">
 </colgroup>
 <thead>
 <tr>
 <th scope="col" class="org-left">What</th>
 <th scope="col" class="org-left">Keys</th>
+<th scope="col" class="org-left">Remember</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td class="org-left">Remember a link to this place / insert a link</td>
 <td class="org-left"><kbd>SPC n l</kbd> / <kbd>SPC m l l</kbd></td>
+<td class="org-left"><b>n</b>otes, <b>l</b>ink / <b>m</b>ode, <b>l</b>ink, <b>l</b>ink</td>
 </tr>
 
 <tr>
 <td class="org-left">Follow a link, run a code block</td>
 <td class="org-left"><kbd>RET</kbd></td>
+<td class="org-left">&nbsp;</td>
 </tr>
 
 <tr>
 <td class="org-left">Edit a code block in its own buffer</td>
 <td class="org-left"><kbd>SPC m '</kbd></td>
+<td class="org-left">the quote marks a block</td>
 </tr>
 
 <tr>
 <td class="org-left">Insert a table / tidy it up</td>
 <td class="org-left"><kbd>SPC m b c</kbd> / <kbd>SPC m b a</kbd></td>
+<td class="org-left"><b>m</b>ode, ta<b>b</b>le, <b>c</b>reate / <b>a</b>lign</td>
 </tr>
 
 <tr>
 <td class="org-left">Insert a row / a column</td>
 <td class="org-left"><kbd>SPC m b i r</kbd> / <kbd>SPC m b i c</kbd></td>
+<td class="org-left"><b>m</b>ode, ta<b>b</b>le, <b>i</b>nsert, <b>r</b>ow / <b>c</b>olumn</td>
 </tr>
 
 <tr>
 <td class="org-left">Export to HTML, PDF and others</td>
 <td class="org-left"><kbd>SPC m e</kbd></td>
+<td class="org-left"><b>m</b>ode, <b>e</b>xport</td>
 </tr>
 </tbody>
 </table>
@@ -642,47 +706,57 @@ each table leads to the chapter that explains them.  If you forget the rest,
 <col  class="org-left">
 
 <col  class="org-left">
+
+<col  class="org-left">
 </colgroup>
 <thead>
 <tr>
 <th scope="col" class="org-left">What</th>
 <th scope="col" class="org-left">Keys</th>
+<th scope="col" class="org-left">Remember</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td class="org-left">Open the agenda menu, from anywhere</td>
 <td class="org-left"><kbd>SPC n a</kbd></td>
+<td class="org-left"><b>n</b>otes, <b>a</b>genda</td>
 </tr>
 
 <tr>
 <td class="org-left">Open the task under the cursor</td>
 <td class="org-left"><kbd>RET</kbd></td>
+<td class="org-left">&nbsp;</td>
 </tr>
 
 <tr>
 <td class="org-left">Set its state</td>
 <td class="org-left"><kbd>t</kbd></td>
+<td class="org-left"><b>t</b>odo</td>
 </tr>
 
 <tr>
 <td class="org-left">One day later / earlier</td>
 <td class="org-left"><kbd>L</kbd> / <kbd>H</kbd></td>
+<td class="org-left">Vim&rsquo;s right / left</td>
 </tr>
 
 <tr>
 <td class="org-left">Next / previous week or day</td>
 <td class="org-left"><kbd>]</kbd> / <kbd>[</kbd></td>
+<td class="org-left">&nbsp;</td>
 </tr>
 
 <tr>
 <td class="org-left">Go to today</td>
 <td class="org-left"><kbd>.</kbd></td>
+<td class="org-left">&nbsp;</td>
 </tr>
 
 <tr>
 <td class="org-left">Refresh / leave</td>
 <td class="org-left"><kbd>g r</kbd> / <kbd>q</kbd></td>
+<td class="org-left"><b>r</b>efresh / <b>q</b>uit</td>
 </tr>
 </tbody>
 </table>
@@ -698,32 +772,39 @@ each table leads to the chapter that explains them.  If you forget the rest,
 <col  class="org-left">
 
 <col  class="org-left">
+
+<col  class="org-left">
 </colgroup>
 <thead>
 <tr>
 <th scope="col" class="org-left">What</th>
 <th scope="col" class="org-left">Keys</th>
+<th scope="col" class="org-left">Remember</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td class="org-left">Find a note or create it</td>
 <td class="org-left"><kbd>SPC n r f</kbd></td>
+<td class="org-left"><b>n</b>otes, <b>r</b>oam, <b>f</b>ind</td>
 </tr>
 
 <tr>
 <td class="org-left">Insert a link to a note</td>
 <td class="org-left"><kbd>SPC n r i</kbd></td>
+<td class="org-left"><b>n</b>otes, <b>r</b>oam, <b>i</b>nsert</td>
 </tr>
 
 <tr>
 <td class="org-left">Show what links here</td>
 <td class="org-left"><kbd>SPC n r r</kbd></td>
+<td class="org-left"><b>n</b>otes, <b>r</b>oam, <b>r</b>oam</td>
 </tr>
 
 <tr>
 <td class="org-left">Today&rsquo;s note</td>
 <td class="org-left"><kbd>SPC n r d t</kbd></td>
+<td class="org-left"><b>n</b>otes, <b>r</b>oam, <b>d</b>ate, <b>t</b>oday</td>
 </tr>
 </tbody>
 </table>
@@ -751,7 +832,7 @@ Org start on the left margin<sup><a id="fnr.1" class="footref" href="#fn.1" role
 a space.  For example:
 </p>
 
-<pre class="example" id="orgbf1eec8">
+<pre class="example" id="org6e5f9bc">
 * First (top) level headline
 ** Second level
 *** Third level
@@ -1052,7 +1133,7 @@ its bullet/number, or less.  A list ends when all items are closed, or
 before two blank lines.  An example:
 </p>
 
-<pre class="example" id="org086c875">
+<pre class="example" id="orgbe25442">
 * Lord of the Rings
   My favorite scenes are (in this order)
   1. The attack of the Rohirrim
@@ -1118,7 +1199,7 @@ as the first non-whitespace character is considered part of a table.
 <code>|</code> is also the column separator.  A table might look like this:
 </p>
 
-<pre class="example" id="orgf281756">
+<pre class="example" id="org8c8afd6">
 | Name  | Phone | Age |
 |-------+-------+-----|
 | Peter |  1234 |  17 |
@@ -1633,7 +1714,7 @@ To define TODO keywords that are valid only in a single file, use the
 following text anywhere in the file.
 </p>
 
-<pre class="example" id="org0c755f6">
+<pre class="example" id="org4c3fedf">
 #+TODO: TODO(t) | DONE(d)
 #+TODO: REPORT(r) BUG(b) KNOWNCAUSE(k) | FIXED(f)
 #+TODO: | CANCELED(c)
@@ -1776,7 +1857,7 @@ cookies are updated each time the TODO status of a child changes, or
 when pressing <kbd>RET</kbd> on the cookie.  For example:
 </p>
 
-<pre class="example" id="org9170085">
+<pre class="example" id="org3085855">
 * Organize Party [33%]
 ** TODO Call people [1/2]
 *** TODO Peter
@@ -1800,7 +1881,7 @@ a task into a number of simple steps.
 Here is an example of a checkbox list.
 </p>
 
-<pre class="example" id="orgc7cabd9">
+<pre class="example" id="orgc6c056f">
 * TODO Organize party [2/4]
   - [-] call people [1/2]
     - [ ] Peter
@@ -1858,7 +1939,7 @@ a heading has a certain tag, all subheadings inherit the tag as well.
 For example, in the list
 </p>
 
-<pre class="example" id="org84ddf53">
+<pre class="example" id="org699987d">
 * Meeting with the French group      :work:
 ** Summary by Frank                  :boss:notes:
 *** TODO Prepare slides for him      :action:
@@ -2012,7 +2093,7 @@ specified on a single line, with the key (surrounded by colons) first,
 and the value after it:
 </p>
 
-<pre class="example" id="orgd9d0649">
+<pre class="example" id="org3d3aed9">
 * CD collection
 ** Classic
 *** Goldberg Variations
@@ -2034,7 +2115,7 @@ with the CD collection, we can pre-define publishers and the number of
 disks in a box like this:
 </p>
 
-<pre class="example" id="org64e07ed">
+<pre class="example" id="org3a00576">
 * CD collection
   :PROPERTIES:
   :NDisks_ALL:  1 2 3 4
@@ -2107,7 +2188,7 @@ just like writing down an appointment or event in a paper agenda.
 There can be multiple timestamps in an item.
 </p>
 
-<pre class="example" id="org49b747e">
+<pre class="example" id="org26dfb16">
 * Meet Peter at the movies
   &lt;2006-11-01 Wed 19:15&gt;
 * Discussion on climate change
@@ -2124,7 +2205,7 @@ a certain interval of N hours (h), days (d), weeks (w), months (m),
 or years (y).  The following shows up in the agenda every Wednesday:
 </p>
 
-<pre class="example" id="org33725fd">
+<pre class="example" id="org648d2be">
 * Pick up Sam at school
   &lt;2007-05-16 Wed 12:30 +1w&gt;
 </pre></dd>
@@ -2135,7 +2216,7 @@ special expression diary entries implemented in the Emacs Calendar
 package.  For example, with optional time:
 </p>
 
-<pre class="example" id="orgc72cfca">
+<pre class="example" id="org97a08ce">
 * 22:00-23:00 The nerd meeting on every 2nd Thursday of the month
   &lt;%%(diary-float t 4 2)&gt;
 </pre></dd>
@@ -2144,7 +2225,7 @@ package.  For example, with optional time:
 Time range is a timestamp having two time units connected by <code>-</code>
 </p>
 
-<pre class="example" id="orgf3f9f07">
+<pre class="example" id="org05f8b04">
 * Discussion on climate change
   &lt;2006-11-02 Thu 10:00-12:00&gt;
 </pre></dd>
@@ -2157,7 +2238,7 @@ specifies just the dates of the range while the second example
 specifies a time range for each date.
 </p>
 
-<pre class="example" id="orgc59e6cd">
+<pre class="example" id="orgd747018">
 ** Meeting in Amsterdam
    &lt;2004-08-23 Mon&gt;--&lt;2004-08-26 Thu&gt;
 ** This weeks committee meetings
@@ -2170,7 +2251,7 @@ angular ones.  These timestamps are inactive in the sense that they
 do <i>not</i> trigger an entry to show up in the agenda.
 </p>
 
-<pre class="example" id="orga467534">
+<pre class="example" id="org84f636d">
 * Gillian comes late for the fifth time
   [2006-11-01 Wed]
 </pre></dd>
@@ -2294,7 +2375,7 @@ before the due date, and continuing until the entry is marked as
 done.  An example:
 </p>
 
-<pre class="example" id="org7ddfd42">
+<pre class="example" id="orge7e37ef">
 *** TODO write article about the Earth for the Guide
     DEADLINE: &lt;2004-02-29 Sun&gt;
     The editor in charge is [[bbdb:Ford Prefect]]
@@ -2317,7 +2398,7 @@ compilation for <i>today</i>, until the entry is marked as done, i.e.,
 the task is automatically forwarded until completed.
 </p>
 
-<pre class="example" id="org6ea9117">
+<pre class="example" id="org244deec">
 *** TODO Call Trillian for a date on New Years Eve.
     SCHEDULED: &lt;2004-12-25 Sat&gt;
 </pre></dd>
@@ -2329,7 +2410,7 @@ organize such tasks using a so-called repeater in a <code>DEADLINE</code>,
 <code>SCHEDULED</code>, or plain timestamps.  In the following example:
 </p>
 
-<pre class="example" id="org12b5a0b">
+<pre class="example" id="org0d8b645">
 ** TODO Pay the rent
    DEADLINE: &lt;2005-10-01 Sat +1m&gt;
 </pre>
@@ -2759,7 +2840,7 @@ Org mode understands the syntax of the diary and allows you to use
 diary expression entries directly in Org files:
 </p>
 
-<pre class="example" id="orgae7cd2d">
+<pre class="example" id="orge92a170">
 * Holidays
   :PROPERTIES:
   :CATEGORY: Holiday
@@ -3095,7 +3176,7 @@ but otherwise use normal formatting, you can use this construct, which
 can also be used to format poetry.
 </p>
 
-<pre class="example" id="orgb352b03">
+<pre class="example" id="orgcfde3a1">
 #+BEGIN_VERSE
  Great clouds overhead
  Tiny black birds rise and fall
@@ -3111,7 +3192,7 @@ format this as a paragraph that is indented on both the left and the
 right margin.  You can include quotations in Org documents like this:
 </p>
 
-<pre class="example" id="org3b590a9">
+<pre class="example" id="org6d45016">
 #+BEGIN_QUOTE
 Everything should be made as simple as possible,
 but not any simpler ---Albert Einstein
@@ -3122,7 +3203,7 @@ but not any simpler ---Albert Einstein
 If you would like to center some text, do it like this:
 </p>
 
-<pre class="example" id="org7bf491f">
+<pre class="example" id="orge27b18d">
 #+BEGIN_CENTER
 Everything should be made as simple as possible, \\
 but not any simpler
@@ -3151,7 +3232,7 @@ code into its files.  You can directly use TeX-like syntax for special
 symbols, enter formulas and entire LaTeX environments.
 </p>
 
-<pre class="example" id="orgd1e7c5f">
+<pre class="example" id="org421e61b">
 The radius of the sun is R_sun = 6.96 x 10^8 m.  On the other hand,
 the radius of Alpha Centauri is R_{Alpha Centauri} = 1.28 x R_{sun}.
 
@@ -3173,7 +3254,7 @@ markup.  Such examples are typeset in monospace, so this is well
 suited for source code and similar examples.
 </p>
 
-<pre class="example" id="orgb9ae1b3">
+<pre class="example" id="org6e520fb">
 #+BEGIN_EXAMPLE
   Some example from a text file.
 #+END_EXAMPLE
@@ -3185,7 +3266,7 @@ example lines with a colon followed by a space.  There may also be
 additional whitespace before the colon:
 </p>
 
-<pre class="example" id="org20c332f">
+<pre class="example" id="orgf13035c">
 Here is an example
    : Some example from a text file.
 </pre>
@@ -3196,7 +3277,7 @@ other text that can be marked up by Font Lock in Emacs, you can ask
 for the example to look like the fontified Emacs buffer.
 </p>
 
-<pre class="example" id="org5b9f9fa">
+<pre class="example" id="org4a6baea">
 #+BEGIN_SRC emacs-lisp
   (defun org-xor (a b)
     "Exclusive or."
@@ -3230,7 +3311,7 @@ link is on a line by itself and precede it with <code>CAPTION</code> and <code>N
 keywords as follows:
 </p>
 
-<pre class="example" id="orgd1bb8d8">
+<pre class="example" id="org572ff13">
 #+CAPTION: This is the caption for the next figure link (or table)
 #+NAME:   fig:SED-HR4049
 [[./img/a.jpg]]
@@ -3252,7 +3333,7 @@ footnote reference is simply the marker in square brackets, inside
 text.  For example:
 </p>
 
-<pre class="example" id="org74b916a">
+<pre class="example" id="orge8b05d9">
 The Org website[fn:1] now looks a lot better than it used to.
 ...
 [fn:1] The link is: https://orgmode.org
@@ -3380,7 +3461,7 @@ on a per file basis, using the following <code>toc</code> item in <code>OPTIONS<
 keyword:
 </p>
 
-<pre class="example" id="org82f1744">
+<pre class="example" id="org47756a4">
 #+OPTIONS: toc:2          (only include two levels in TOC)
 #+OPTIONS: toc:nil        (no default TOC at all)
 </pre>
@@ -3487,7 +3568,7 @@ can insert that HTML code in the output, use this inline syntax:
 For larger raw HTML code blocks, use these HTML export code blocks:
 </p>
 
-<pre class="example" id="org9198668">
+<pre class="example" id="org8555697">
 #+HTML: Literal HTML code for export
 
 #+BEGIN_EXPORT html
@@ -3550,7 +3631,7 @@ Inserting as an export block in the Org file, where the backend
 exports any code between begin and end markers:
 </p>
 
-<pre class="example" id="org1c48dc7">
+<pre class="example" id="org9ebf1f0">
 #+BEGIN_EXPORT latex
   any arbitrary LaTeX code
 #+END_EXPORT
@@ -3648,7 +3729,7 @@ blocks and their results in several formats.
 A source code block conforms to this structure:
 </p>
 
-<pre class="example" id="org76a6a88">
+<pre class="example" id="org07e5587">
 #+NAME: &lt;name&gt;
 #+BEGIN_SRC &lt;language&gt; &lt;switches&gt; &lt;header arguments&gt;
   &lt;body&gt;
@@ -3708,7 +3789,7 @@ Header arguments are most commonly set at the source code block
 level, on the <code>BEGIN_SRC</code> line:
 </p>
 
-<pre class="example" id="org6d4b7e9">
+<pre class="example" id="orgd0a12a3">
 #+NAME: factorial
 #+BEGIN_SRC haskell :results silent :exports code :var n=0
   fac 0 = 1
@@ -3756,7 +3837,7 @@ languages see the <a href="https://orgmode.org/manual/Languages.html">manual</a>
 results.
 </p>
 
-<pre class="example" id="org5a7d71e">
+<pre class="example" id="org0e65226">
 #+BEGIN_SRC emacs-lisp
   (+ 1 2 3 4)
 #+END_SRC
@@ -3904,7 +3985,7 @@ indentation scheme, as shown on the right in the following table.  It
 uses only one star and indents text to line with the heading:
 </p>
 
-<pre class="example" id="org95f0b8f">
+<pre class="example" id="org38268dc">
 * Top level headline             |    * Top level headline
 ** Second level                  |      * Second level
 *** Third level                  |        * Third level
@@ -3986,7 +4067,7 @@ usually a whole file, but it can also be a single headline.  A new file
 looks like this:
 </p>
 
-<pre class="example" id="orga45399b">
+<pre class="example" id="org74d1787">
 :PROPERTIES:
 :ID:       3c86a29e-a670-4839-88a0-9bf85f554469
 :END:
